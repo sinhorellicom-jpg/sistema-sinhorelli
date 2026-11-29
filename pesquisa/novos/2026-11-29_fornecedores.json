@@ -1,0 +1,434 @@
+[
+ {
+  "empresa": "CURTIEMBRES BUFALO S.A.S. (C.I. Curtiembres Búfalo)",
+  "nome_fantasia": null,
+  "pais": "COLOMBIA",
+  "cidade": "Barranquilla",
+  "id_fiscal": "890101058",
+  "site": null,
+  "contato": null,
+  "segmento": "curtume",
+  "produtos": "Curtume exportador de couro bovino acabado (HS 4107), wet blue; importa químicos, plásticos, máquinas",
+  "porte": "grande (exporta FOB US$7,7M; importa CIF US$3,1M 2020-24)",
+  "ncms_provaveis": [
+   "4104.11",
+   "4104.19",
+   "4107.99"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Couro bovino wet blue (\"Cueros y...\"), 3.155,01 m2; total de 11 embarques/240.880 kg deste fornecedor",
+    "ncm": "4104110000",
+    "origem": "Brasil",
+    "fornecedor": "Curtume Incopol Ltda.",
+    "periodo": "23/10/2017 (embarques de 03/09/2016 a 23/10/2017)",
+    "valor": "FOB USD 29.423,62 / CIF USD 31.083,92 (embarque de 23/10/2017)",
+    "unidade": "20.570 kg",
+    "fonte": "https://www.importgenius.com/colombia/suppliers/curtume-incopol-ltda"
+   },
+   {
+    "descricao": "Insumos químicos para curtume de fornecedor brasileiro (produto não detalhado na página); 991.960 kg acumulados (Bufalo S.A.) e 660.760 kg (Bufalo S.A.S)",
+    "ncm": "não informado",
+    "origem": "Brasil",
+    "fornecedor": "Eurochemical Industries Inc, Ltda.",
+    "periodo": "último embarque 16/12/2021 (S.A.) e 09/11/2017 (S.A.S)",
+    "valor": null,
+    "unidade": "991.960 kg + 660.760 kg acumulados",
+    "fonte": "https://www.importgenius.com/colombia/suppliers/eurochemical-industries-inc-ltda"
+   },
+   {
+    "descricao": "Químicos para curtume (Getti Química, Novo Hamburgo-RS); 32.255 kg acumulados",
+    "ncm": "não informado",
+    "origem": "Brasil",
+    "fornecedor": "Getti Quimica Ltda",
+    "periodo": "último embarque 05/04/2018",
+    "valor": null,
+    "unidade": "32.255 kg acumulados",
+    "fonte": "https://es.importgenius.com/colombia/suppliers/getti-quimica-ltda"
+   },
+   {
+    "descricao": "Químicos para curtume (Noko Química); 760 kg acumulados",
+    "ncm": "não informado",
+    "origem": "Brasil",
+    "fornecedor": "Noko Quimica Ltda",
+    "periodo": "último embarque 03/08/2011",
+    "valor": null,
+    "unidade": "760 kg",
+    "fonte": "https://www.importgenius.com/colombia/suppliers/noko-quimica-ltda"
+   }
+  ],
+  "fornecedores_conhecidos": "Curtume Incopol Ltda. (Brasil, wet blue); Eurochemical Industries (Brasil); Getti Química (Brasil); Noko Química (Brasil)",
+  "por_que_e_prospect": "Já importou wet blue brasileiro (Curtume Incopol, 4104.11) — concorrente direto do wet blue JBS que representamos.",
+  "confianca": "alta",
+  "fontes": [
+   "https://es.importgenius.com/colombia/suppliers/getti-quimica-ltda",
+   "https://www.importgenius.com/colombia/suppliers/curtume-incopol-ltda",
+   "https://www.importgenius.com/colombia/suppliers/eurochemical-industries-inc-ltda",
+   "https://www.importgenius.com/colombia/suppliers/noko-quimica-ltda"
+  ],
+  "atualiza_existente": true
+ },
+ {
+  "empresa": "CURTIMBRES DE ITAGÜÍ S.A.",
+  "nome_fantasia": null,
+  "pais": "COLOMBIA",
+  "cidade": "Itagüí (Antioquia)",
+  "id_fiscal": null,
+  "site": "http://www.curtitagui.com",
+  "contato": null,
+  "segmento": "curtume",
+  "produtos": "Curtume: couro acabado (exporta HS 4107 aos EUA, ex.: Moore & Giles)",
+  "porte": "médio",
+  "ncms_provaveis": [
+   "4104.11",
+   "4104.19",
+   "4104.41"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Químicos para curtume de fornecedor brasileiro (produto não detalhado); 1.853.061 kg acumulados",
+    "ncm": "não informado",
+    "origem": "Brasil",
+    "fornecedor": "Eurochemical Industries Inc, Ltda.",
+    "periodo": "último embarque 21/08/2014",
+    "valor": null,
+    "unidade": "1.853.061 kg acumulados",
+    "fonte": "https://www.importgenius.com/colombia/suppliers/eurochemical-industries-inc-ltda"
+   },
+   {
+    "descricao": "Químicos para curtume (Noko Química); 247.005 kg (S.A.) + 30.400 kg (S.A.S.) acumulados",
+    "ncm": "não informado",
+    "origem": "Brasil",
+    "fornecedor": "Noko Quimica Ltda",
+    "periodo": "último embarque 11/09/2014 (S.A.) e 14/01/2015 (S.A.S.)",
+    "valor": null,
+    "unidade": "277.405 kg acumulados",
+    "fonte": "https://www.importgenius.com/colombia/suppliers/noko-quimica-ltda"
+   },
+   {
+    "descricao": "Químicos (Getti Química); 900 kg",
+    "ncm": "não informado",
+    "origem": "Brasil",
+    "fornecedor": "Getti Quimica Ltda",
+    "periodo": "último embarque 01/12/2011",
+    "valor": null,
+    "unidade": "900 kg",
+    "fonte": "https://es.importgenius.com/colombia/suppliers/getti-quimica-ltda"
+   },
+   {
+    "descricao": "Corantes/químicos (Neocolor, Lonate Pozzolo); 1.050 kg",
+    "ncm": "não informado",
+    "origem": "Itália",
+    "fornecedor": "Neocolor S.R.L.",
+    "periodo": "último embarque 09/12/2008",
+    "valor": null,
+    "unidade": "1.050 kg",
+    "fonte": "https://www.importgenius.com/colombia/suppliers/neocolor-s-r-l"
+   }
+  ],
+  "fornecedores_conhecidos": "Eurochemical Industries (Brasil); Noko Química (Brasil); Getti Química (Brasil); Neocolor S.R.L. (Itália)",
+  "por_que_e_prospect": "Curtume com grande volume histórico de químicos brasileiros (1,85 mil t) — processa couro em escala; registros vistos são até 2015.",
+  "confianca": "baixa",
+  "fontes": [
+   "https://es.importgenius.com/colombia/suppliers/getti-quimica-ltda",
+   "https://www.importgenius.com/colombia/suppliers/eurochemical-industries-inc-ltda",
+   "https://www.importgenius.com/colombia/suppliers/neocolor-s-r-l",
+   "https://www.importgenius.com/colombia/suppliers/noko-quimica-ltda"
+  ],
+  "atualiza_existente": true
+ },
+ {
+  "empresa": "CONCUERO S.A.",
+  "nome_fantasia": null,
+  "pais": "COLOMBIA",
+  "cidade": "Antioquia (NIT 890900)",
+  "id_fiscal": "890900107",
+  "site": null,
+  "contato": null,
+  "segmento": "curtume",
+  "produtos": "Artigos de couro (cintos/acessórios); importa via Ipiales",
+  "porte": "pequeno/médio",
+  "ncms_provaveis": [
+   "4104.19",
+   "4107.99",
+   "3921.13"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Tinta ou pintura (\"Tinte o pintura\") para couro; 6 embarques 2018-2024",
+    "ncm": "3210002000",
+    "origem": "China",
+    "fornecedor": "Shanghai Jieshi Polymer Material Co., Ltd",
+    "periodo": "08/07/2024 (anteriores 28/02/2023, 10/12/2021, 22/08/2019, 04/09/2018)",
+    "valor": "FOB USD 3.749 / CIF USD 4.152,75 (08/07/2024)",
+    "unidade": "320 kg",
+    "fonte": "https://www.importgenius.com/colombia/suppliers/shanghai-jieshi-polymer-material-co-ltd"
+   }
+  ],
+  "fornecedores_conhecidos": "Shanghai Jieshi Polymer Material Co., Ltd (China)",
+  "por_que_e_prospect": "Compra acabamento químico da China em 2024 — já tem cadeia de importação chinesa; prospect para couro/sintético.",
+  "confianca": "média",
+  "fontes": [
+   "https://www.importgenius.com/colombia/suppliers/shanghai-jieshi-polymer-material-co-ltd"
+  ],
+  "atualiza_existente": true
+ },
+ {
+  "empresa": "CAVICUEROS S.A.S.",
+  "nome_fantasia": null,
+  "pais": "COLOMBIA",
+  "cidade": null,
+  "id_fiscal": "800155116",
+  "site": null,
+  "contato": null,
+  "segmento": "curtume",
+  "produtos": "Couros (detalhe de produtos não visível)",
+  "porte": null,
+  "ncms_provaveis": [
+   "4104.19",
+   "4104.41",
+   "4107"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Não-tecido (HS 5603.92), 16.000 m",
+    "ncm": "5603920000",
+    "origem": "China",
+    "fornecedor": "Kunshan Sheng Yu Trading Co Ltd",
+    "periodo": "12/11/2024",
+    "valor": "FOB USD 8.100 / CIF USD 8.395,56",
+    "unidade": "640 kg / 16.000 m",
+    "fonte": "https://www.importgenius.com/colombia/suppliers/kunshan-sheng-yu-trading-co-ltd"
+   },
+   {
+    "descricao": "Linha de bordar poliéster; mesmo dia: linha de rayon (350 kg) e têxtil 21.916 m2 (998 kg); 10/2024: organza 8.229,6 m2",
+    "ncm": "5402330000",
+    "origem": "China (fornecedor Populax Company Limited)",
+    "fornecedor": "Populax Company Limited",
+    "periodo": "23/06/2026 (e 31/10/2024)",
+    "valor": "FOB USD 13.185 / CIF USD 13.429,81 (linha poliéster)",
+    "unidade": "1.800 kg",
+    "fonte": "https://www.importgenius.com/colombia/suppliers/populax-company-limited"
+   },
+   {
+    "descricao": "Tecido tafetá (630 m2) e outra linha de 12.445 kg",
+    "ncm": "não informado",
+    "origem": "China",
+    "fornecedor": "Lishui Haihe International Enterprise Co, Ltd",
+    "periodo": "21/08/2025",
+    "valor": null,
+    "unidade": "630 kg + 12.445 kg",
+    "fonte": "https://www.importgenius.com/colombia/suppliers/lishui-haihe-international-enterprise-co-ltd"
+   }
+  ],
+  "fornecedores_conhecidos": "Kunshan Sheng Yu Trading (China, não-tecido 5603.92); Populax Company Limited (China/HK, linhas e têxteis); Lishui Haihe International (China, tecidos)",
+  "por_que_e_prospect": "Importa não-tecido 5603 da China (USD 8,1 mil em 11/2024) — mesma NCM do não-tecido Yantai que representamos.",
+  "confianca": "alta",
+  "fontes": [
+   "https://www.importgenius.com/colombia/suppliers/kunshan-sheng-yu-trading-co-ltd",
+   "https://www.importgenius.com/colombia/suppliers/lishui-haihe-international-enterprise-co-ltd",
+   "https://www.importgenius.com/colombia/suppliers/populax-company-limited"
+  ],
+  "atualiza_existente": true
+ },
+ {
+  "empresa": "INTERPELLI S.A.S.",
+  "nome_fantasia": null,
+  "pais": "COLOMBIA",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "curtume",
+  "produtos": "Comercialização/exportação de couro bovino wet blue",
+  "porte": null,
+  "ncms_provaveis": [
+   "4104.11",
+   "4104.19"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Insumos químicos de fornecedor brasileiro (pedido CTG2025I21221, 4 declarações: 10.500+1.400+1.400+800 kg); 187.567 kg acumulados",
+    "ncm": "não informado",
+    "origem": "Brasil",
+    "fornecedor": "MK Quimica do Brasil Ltda-RS",
+    "periodo": "23/01/2026",
+    "valor": null,
+    "unidade": "14.100 kg no embarque; 187.567 kg acumulados",
+    "fonte": "https://www.importgenius.com/colombia/importers/interpelli-s-a-s"
+   },
+   {
+    "descricao": "Fornecedor alemão, 1.015.945 kg acumulados (produto não detalhado; provável couro/pele)",
+    "ncm": "não informado",
+    "origem": "Alemanha",
+    "fornecedor": "VL Import-Export S.A.",
+    "periodo": "último embarque 27/12/2023",
+    "valor": null,
+    "unidade": "1.015.945 kg acumulados",
+    "fonte": "https://www.importgenius.com/colombia/importers/interpelli-s-a-s"
+   },
+   {
+    "descricao": "Fornecedor turco, 1.120.000 kg acumulados (Sisecam = cromo/químicos para curtume)",
+    "ncm": "não informado",
+    "origem": "Turquia",
+    "fornecedor": "Sisecam Dis Ticaret A.S.",
+    "periodo": "último embarque 04/11/2021",
+    "valor": null,
+    "unidade": "1.120.000 kg acumulados",
+    "fonte": "https://www.importgenius.com/colombia/importers/interpelli-s-a-s"
+   },
+   {
+    "descricao": "Peles (HS 4302.19), pedido CTG2026I07030",
+    "ncm": "4302190000",
+    "origem": "China",
+    "fornecedor": "Hebei Zongking Fur and Leather Co., Ltd",
+    "periodo": "18/08/2026",
+    "valor": "FOB USD 9.275 / CIF USD 10.606,15",
+    "unidade": "420 kg",
+    "fonte": "https://www.importgenius.com/colombia/importers/interpelli-s-a-s"
+   }
+  ],
+  "fornecedores_conhecidos": "MK Química do Brasil (Brasil); VL Import-Export S.A. (Alemanha); Sisecam (Turquia); Hebei Zongking Fur and Leather (China); Kymera SRL (Itália); Stamford Scientific (EUA)",
+  "por_que_e_prospect": "Curtume ativo em 2026 com 742 registros de importação (químicos BR, cromo turco, matéria-prima alemã) — prospect para wet blue JBS.",
+  "confianca": "alta",
+  "fontes": [
+   "https://www.importgenius.com/colombia/importers/interpelli-s-a-s"
+  ],
+  "atualiza_existente": true
+ },
+ {
+  "empresa": "GASACO IMP EXP S.A.S.",
+  "nome_fantasia": null,
+  "pais": "COLOMBIA",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "curtume",
+  "produtos": "Comercialização de couro wet blue (HS 4104.11)",
+  "porte": null,
+  "ncms_provaveis": [
+   "4104.11"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Couro/pele bovina em bruto (HS 4101.50), mercadoria nova de primeira qualidade; 71 embarques no total",
+    "ncm": "4101500000",
+    "origem": "Espanha",
+    "fornecedor": "Comercial e Industrial Garcia Sanchez S.A. (Coingasa)",
+    "periodo": "06/05/2024 (também 20/03/2024, 13/02/2024, 20/01/2024, 16/08/2023)",
+    "valor": "FOB USD 42.840 / CIF USD 47.780 (06/05/2024)",
+    "unidade": "50.705 kg; 1.990.409 kg acumulados do fornecedor",
+    "fonte": "https://www.importgenius.com/colombia/importers/c-i-gasaco-imp-exp-s-a-s"
+   },
+   {
+    "descricao": "Fornecedor italiano (produto não detalhado; Mosconi = químicos/couro)",
+    "ncm": "não informado",
+    "origem": "Itália",
+    "fornecedor": "Mosconi SPA",
+    "periodo": "último embarque 13/07/2023",
+    "valor": null,
+    "unidade": "22.860 kg acumulados",
+    "fonte": "https://www.importgenius.com/colombia/importers/c-i-gasaco-imp-exp-s-a-s"
+   },
+   {
+    "descricao": "Fornecedor chinês (Boqi = químicos)",
+    "ncm": "não informado",
+    "origem": "China",
+    "fornecedor": "Boqi Chemicals (Shanghai) Company Limited",
+    "periodo": "último embarque 21/03/2023",
+    "valor": null,
+    "unidade": "84.000 kg acumulados",
+    "fonte": "https://www.importgenius.com/colombia/importers/c-i-gasaco-imp-exp-s-a-s"
+   }
+  ],
+  "fornecedores_conhecidos": "Comercial e Industrial Garcia Sanchez S.A. – Coingasa (Espanha, couro bruto 4101.50); Mosconi SPA (Itália); Boqi Chemicals Shanghai (China)",
+  "por_que_e_prospect": "Compra ~50 t/mês de couro bovino bruto da Espanha (USD 42,8 mil FOB por embarque em 2024) — pode trocar/complementar com wet blue JBS.",
+  "confianca": "alta",
+  "fontes": [
+   "https://www.importgenius.com/colombia/importers/c-i-gasaco-imp-exp-s-a-s"
+  ],
+  "atualiza_existente": true
+ },
+ {
+  "empresa": "PROQUINAL S.A. (Spradling)",
+  "nome_fantasia": null,
+  "pais": "COLOMBIA",
+  "cidade": "Bogotá",
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "distribuidor de insumos",
+  "produtos": "Fabricante de tecidos revestidos PVC/PU (couro sintético) para calçado, estofados e automotivo",
+  "porte": "grande",
+  "ncms_provaveis": [
+   "3921.13",
+   "3921.12",
+   "5903.20",
+   "6006"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Resina PVC (HS 3904.10); 381 embarques do fornecedor para a Colômbia",
+    "ncm": "3904101000",
+    "origem": "Espanha",
+    "fornecedor": "Kem One",
+    "periodo": "26/08/2026 (também 31/07/2026, 26/06/2026)",
+    "valor": "FOB USD 158.015,77 / CIF USD 177.417,92",
+    "unidade": "116.875 kg; 7.783.925 kg acumulados",
+    "fonte": "https://www.importgenius.com/colombia/suppliers/kem-one"
+   },
+   {
+    "descricao": "Tecido revestido/impregnado (HS 5903.90), 32.537,5 m2",
+    "ncm": "5903900000",
+    "origem": "Coreia do Sul",
+    "fornecedor": "Nova International",
+    "periodo": "31/08/2026 (também 26/09/2025, 20/06/2025, 09/04/2025)",
+    "valor": "FOB USD 45.125 / CIF USD 49.602,70",
+    "unidade": "3.201 kg; 25.619 kg acumulados",
+    "fonte": "https://www.importgenius.com/colombia/suppliers/nova-international"
+   },
+   {
+    "descricao": "Químicos (fornecedor coreano; embarques com origem Coreia/China); 2.043.030 kg acumulados",
+    "ncm": "não informado",
+    "origem": "Coreia do Sul",
+    "fornecedor": "Sami Inc",
+    "periodo": "último embarque 02/05/2024",
+    "valor": null,
+    "unidade": "2.043.030 kg acumulados",
+    "fonte": "https://www.importgenius.com/colombia/suppliers/sami-inc"
+   },
+   {
+    "descricao": "Preparação química (HS 3824.99)",
+    "ncm": "3824999900",
+    "origem": "China",
+    "fornecedor": "Andujan International Corp",
+    "periodo": "23/02/2026",
+    "valor": "FOB USD 6.170 / CIF USD 12.143,83",
+    "unidade": "500 kg",
+    "fonte": "https://www.importgenius.com/colombia/suppliers/andujan-international-corp"
+   },
+   {
+    "descricao": "Químicos por via aérea (amostra HS 2921.30)",
+    "ncm": "2921300000",
+    "origem": "Itália",
+    "fornecedor": "Ima S.R.L.",
+    "periodo": "02/06/2026",
+    "valor": null,
+    "unidade": "1.239 kg acumulados",
+    "fonte": "https://www.importgenius.com/colombia/suppliers/ima-s-r-l"
+   }
+  ],
+  "fornecedores_conhecidos": "Kem One (Espanha, resina PVC); Nova International (Coreia do Sul, tecido revestido 5903.90); Sami Inc (Coreia do Sul, químicos); Andujan International (China); Ima S.R.L. (Itália)",
+  "por_que_e_prospect": "Maior fabricante de sintético PVC/PU da Colômbia, importa em 2026 resina PVC (USD 158 mil/embarque) e tecido revestido coreano — prospect para microfibra/PU Yantai.",
+  "confianca": "alta",
+  "fontes": [
+   "https://www.importgenius.com/colombia/suppliers/andujan-international-corp",
+   "https://www.importgenius.com/colombia/suppliers/ima-s-r-l",
+   "https://www.importgenius.com/colombia/suppliers/kem-one",
+   "https://www.importgenius.com/colombia/suppliers/nova-international",
+   "https://www.importgenius.com/colombia/suppliers/sami-inc"
+  ],
+  "atualiza_existente": true
+ }
+]

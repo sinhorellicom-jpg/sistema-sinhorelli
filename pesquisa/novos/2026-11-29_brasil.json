@@ -1,0 +1,635 @@
+[
+  {
+    "empresa": "CALCADOS BOTTERO LTDA",
+    "nome_fantasia": null,
+    "pais": "BRASIL",
+    "cidade": "Parobé/RS",
+    "id_fiscal": null,
+    "site": null,
+    "contato": null,
+    "segmento": "calçado geral",
+    "produtos": "Calçados femininos (couro/sintético) com solados PU próprios",
+    "porte": "grande",
+    "ncms_provaveis": [
+      "3907.99",
+      "3909.50",
+      "3921.13",
+      "4104.41",
+      "3506.91"
+    ],
+    "evidencias": [
+      {
+        "descricao": "POLYURETHANE SYSTEM FOR SHOE SOLE (sistema PU para solado); 26.414 kg; porto de descarga Rio Grande/RS. Endereço do importador: Rua Armindo Schmidt 676, Parobé/RS",
+        "ncm": "não informado na fonte (sistema PU p/ solado: 3907.99/3909.50)",
+        "origem": "China",
+        "fornecedor": "Xuchuan Chemical Suzhou Co Ltd",
+        "periodo": "18/05/2023",
+        "valor": null,
+        "unidade": "26.414 kg",
+        "fonte": "https://www.trademo.com/companies/calcados-botero-ltda/28383692"
+      }
+    ],
+    "fornecedores_conhecidos": "Xuchuan Chemical Suzhou Co Ltd (China) – sistema PU para solado",
+    "por_que_e_prospect": "Já importa sistema PU para solado da Xuchuan (fornecedor que representamos): cliente direto a atender/recuperar via Sinhorelli.",
+    "confianca": "média",
+    "fontes": [
+      "https://www.trademo.com/companies/calcados-botero-ltda/28383692"
+    ],
+    "atualiza_existente": true
+  },
+  {
+    "empresa": "TEKSTIL SINTETICOS LTDA",
+    "nome_fantasia": null,
+    "pais": "BRASIL",
+    "cidade": "Colombo/PR",
+    "id_fiscal": null,
+    "site": null,
+    "contato": null,
+    "segmento": "couro sintético/tecido revestido",
+    "produtos": "Laminados sintéticos (PVC sobre malha/não-tecido)",
+    "porte": "médio",
+    "ncms_provaveis": [
+      "5603.14",
+      "3921.12",
+      "3921.13",
+      "6005.37"
+    ],
+    "evidencias": [
+      {
+        "descricao": "Não-tecidos sintéticos",
+        "ncm": "56031330",
+        "origem": "Paraguai",
+        "fornecedor": "Mega Plastics B.V. (Mega Plásticos, Paraguai)",
+        "periodo": "01/07/2025",
+        "valor": "16.837,20 (moeda não indicada; provável US$)",
+        "unidade": "7.803 kg",
+        "fonte": "https://en.52wmb.com/buyer/203610299"
+      },
+      {
+        "descricao": "Não-tecidos sintéticos",
+        "ncm": "56031330",
+        "origem": "Paraguai",
+        "fornecedor": "Mega Plastics B.V. (Mega Plásticos, Paraguai)",
+        "periodo": "01/06/2025",
+        "valor": "11.672,64 (moeda não indicada; provável US$)",
+        "unidade": "5.339 kg",
+        "fonte": "https://en.52wmb.com/buyer/203610299"
+      },
+      {
+        "descricao": "Outros tecidos de malha (base para laminado)",
+        "ncm": "60063120",
+        "origem": "Paraguai",
+        "fornecedor": "Roca Laminados Sintéticos S.A.",
+        "periodo": "01/10/2025",
+        "valor": "21.717 (moeda não indicada; provável US$)",
+        "unidade": "12.065 kg",
+        "fonte": "https://en.52wmb.com/buyer/203610299"
+      },
+      {
+        "descricao": "Outros tecidos de malha (base para laminado)",
+        "ncm": "60063120",
+        "origem": "Paraguai",
+        "fornecedor": "Roca Laminados Sintéticos S.A.",
+        "periodo": "01/09/2025",
+        "valor": "22.356 (moeda não indicada; provável US$)",
+        "unidade": "12.420 kg",
+        "fonte": "https://en.52wmb.com/buyer/203610299"
+      },
+      {
+        "descricao": "PVC em forma primária",
+        "ncm": "39041010",
+        "origem": "Colômbia",
+        "fornecedor": "Mexichem Resinas Colombia S.A.",
+        "periodo": "01/09/2025",
+        "valor": "50.540 (moeda não indicada; provável US$)",
+        "unidade": "52.000 kg",
+        "fonte": "https://en.52wmb.com/buyer/203610299"
+      },
+      {
+        "descricao": "Ftalato de dioctila (plastificante)",
+        "ncm": "29173200",
+        "origem": "Colômbia",
+        "fornecedor": "Carboquimica S.A.",
+        "periodo": "01/10/2025",
+        "valor": "66.754 (moeda não indicada; provável US$)",
+        "unidade": "47.200 kg",
+        "fonte": "https://en.52wmb.com/buyer/203610299"
+      },
+      {
+        "descricao": "Malha em rolos 80 g/m², 1,5 m",
+        "ncm": "60063120",
+        "origem": "Singapura",
+        "fornecedor": "Colombo International Pte. Ltd.",
+        "periodo": "01/05/2025",
+        "valor": "23.756,88 (moeda não indicada; provável US$)",
+        "unidade": "12.982 kg",
+        "fonte": "https://en.52wmb.com/buyer/203610299"
+      }
+    ],
+    "fornecedores_conhecidos": "Mega Plastics B.V./Mega Plásticos (PY) – não-tecido; Roca Laminados Sintéticos (PY) – malha; Mexichem Resinas Colombia – PVC; Carboquimica (CO) – DOP; Colombo International (SG) – malha; Zhejiang Wangtai Special Paper (CN) – papel revestido",
+    "por_que_e_prospect": "Fabricante de laminado sintético que importa não-tecido 5603 e malha regularmente em 2025: alvo para não-tecido, mesh e microfibra/PU da Yantai.",
+    "confianca": "alta",
+    "fontes": [
+      "https://en.52wmb.com/buyer/203610299"
+    ],
+    "atualiza_existente": false
+  },
+  {
+    "empresa": "SMART GROUP INDUSTRIA DE LAMINADOS SINTETICOS LTDA.",
+    "nome_fantasia": "SMART GROUP",
+    "pais": "BRASIL",
+    "cidade": "Nova Hartz/RS",
+    "id_fiscal": "19.551.393/0001-50",
+    "site": null,
+    "contato": null,
+    "segmento": "couro sintético/tecido revestido",
+    "produtos": "Laminados planos de material plástico (laminado sintético para calçado) – CNAE 22.21-8-00",
+    "porte": null,
+    "ncms_provaveis": [
+      "3921.13",
+      "3921.12",
+      "5603.14",
+      "6005.37"
+    ],
+    "evidencias": [
+      {
+        "descricao": "Comprador brasileiro de exportações da Roca Laminados Sintéticos S.A. (Paraguai) – laminados/tecidos sintéticos; total ~38.315 kg; último embarque 26/11/2024",
+        "ncm": "não informado na fonte (exportador exporta p.ex. 56031330)",
+        "origem": "Paraguai",
+        "fornecedor": "Roca Laminados Sintéticos S.A.",
+        "periodo": "26/11/2024 (último)",
+        "valor": null,
+        "unidade": "~38.315 kg (acumulado)",
+        "fonte": "https://es.importgenius.com/paraguay/exporters/roca-laminados-sinteticos-s-a"
+      },
+      {
+        "descricao": "Cadastro CNPJ: fabricação de laminados planos e tubulares de material plástico; Av. Vinte de Setembro 262, Campo Vicente, Nova Hartz/RS; ativa desde 2014",
+        "ncm": "—",
+        "origem": "Brasil",
+        "fornecedor": null,
+        "periodo": "2026",
+        "valor": null,
+        "unidade": null,
+        "fonte": "https://cnpj-api.com/en/cnpj/19551393000150"
+      }
+    ],
+    "fornecedores_conhecidos": "Roca Laminados Sintéticos S.A. (Paraguai)",
+    "por_que_e_prospect": "Laminadora de sintéticos no Vale dos Sinos que já importa laminados/insumos do Paraguai: alvo para microfibra/PU, não-tecido e mesh da Yantai.",
+    "confianca": "média",
+    "fontes": [
+      "https://cnpj-api.com/en/cnpj/19551393000150",
+      "https://es.importgenius.com/paraguay/exporters/roca-laminados-sinteticos-s-a"
+    ],
+    "atualiza_existente": false
+  },
+  {
+    "empresa": "MEGA PLASTICOS BRASIL LTDA",
+    "nome_fantasia": null,
+    "pais": "BRASIL",
+    "cidade": "Foz do Iguaçu/PR",
+    "id_fiscal": "09.247.055/0001-75",
+    "site": null,
+    "contato": null,
+    "segmento": "distribuidor de insumos",
+    "produtos": "Importação/distribuição de não-tecidos e laminados sintéticos da Mega Plásticos (Paraguai)",
+    "porte": "médio",
+    "ncms_provaveis": [
+      "5603.14",
+      "3921.12",
+      "3921.13"
+    ],
+    "evidencias": [
+      {
+        "descricao": "Não-tecidos (nonwovens)",
+        "ncm": "56031240",
+        "origem": "Paraguai",
+        "fornecedor": "Mega Plasticos Industria de Laminados Sinteticos S.A.",
+        "periodo": "30/10/2026",
+        "valor": "25.787,52 (moeda não indicada; provável US$)",
+        "unidade": "11.439 kg",
+        "fonte": "https://en.52wmb.com/supplier/24217289"
+      },
+      {
+        "descricao": "Não-tecidos (nonwovens)",
+        "ncm": "56031240",
+        "origem": "Paraguai",
+        "fornecedor": "Mega Plasticos Industria de Laminados Sinteticos S.A.",
+        "periodo": "28/10/2026",
+        "valor": "24.393,60 (moeda não indicada; provável US$)",
+        "unidade": "10.944 kg",
+        "fonte": "https://en.52wmb.com/supplier/24217289"
+      },
+      {
+        "descricao": "Não-tecidos (4 embarques: 1.200 + 4.809,60 + 5.289,60 + 7.200)",
+        "ncm": "56031420",
+        "origem": "Paraguai",
+        "fornecedor": "Mega Plasticos Industria de Laminados Sinteticos S.A.",
+        "periodo": "29/10/2026",
+        "valor": "18.499,20 somados (moeda não indicada; provável US$)",
+        "unidade": "9.758 kg somados",
+        "fonte": "https://en.52wmb.com/supplier/24217289"
+      },
+      {
+        "descricao": "Comprador da Roca Laminados Sintéticos S.A. (Paraguai); total ~29.820 kg; último 20/11/2024",
+        "ncm": "não informado na fonte",
+        "origem": "Paraguai",
+        "fornecedor": "Roca Laminados Sintéticos S.A.",
+        "periodo": "20/11/2024 (último)",
+        "valor": null,
+        "unidade": "~29.820 kg",
+        "fonte": "https://es.importgenius.com/paraguay/exporters/roca-laminados-sinteticos-s-a"
+      }
+    ],
+    "fornecedores_conhecidos": "Mega Plasticos Industria de Laminados Sinteticos S.A. (Paraguai, parte relacionada) – não-tecido 5603.12/5603.14; Roca Laminados Sintéticos S.A. (Paraguai)",
+    "por_que_e_prospect": "Importador recorrente (out/2026) de não-tecido 5603.14 para o mercado brasileiro: alvo para não-tecido/strobel e laminados da Yantai como segunda fonte.",
+    "confianca": "alta",
+    "fontes": [
+      "https://en.52wmb.com/supplier/24217289",
+      "https://es.importgenius.com/paraguay/exporters/roca-laminados-sinteticos-s-a",
+      "https://www.importgenius.com/paraguay/exporters/mega-plasticos-sa"
+    ],
+    "atualiza_existente": false
+  },
+  {
+    "empresa": "LUPIN IMPORTACAO E EXPORTACAO LTDA",
+    "nome_fantasia": null,
+    "pais": "BRASIL",
+    "cidade": null,
+    "id_fiscal": null,
+    "site": null,
+    "contato": null,
+    "segmento": "distribuidor de insumos",
+    "produtos": "Trading/importadora (não-tecidos)",
+    "porte": null,
+    "ncms_provaveis": [
+      "5603.14"
+    ],
+    "evidencias": [
+      {
+        "descricao": "Não-tecidos (nonwovens)",
+        "ncm": "56031340",
+        "origem": "Paraguai",
+        "fornecedor": "Mega Plasticos Industria de Laminados Sinteticos S.A.",
+        "periodo": "29/10/2026",
+        "valor": "32.164 (moeda não indicada; provável US$)",
+        "unidade": "14.426 kg",
+        "fonte": "https://en.52wmb.com/supplier/24217289"
+      }
+    ],
+    "fornecedores_conhecidos": "Mega Plasticos Industria de Laminados Sinteticos S.A. (Paraguai)",
+    "por_que_e_prospect": "Importou ~14 t de não-tecido 5603.13 em out/2026: comprador ativo de não-tecido, a qualificar (cidade/CNPJ não confirmados).",
+    "confianca": "média",
+    "fontes": [
+      "https://en.52wmb.com/supplier/24217289"
+    ],
+    "atualiza_existente": false
+  },
+  {
+    "empresa": "VIPOSA S.A.",
+    "nome_fantasia": null,
+    "pais": "BRASIL",
+    "cidade": "Caçador/SC (também Nova Andradina/MS)",
+    "id_fiscal": null,
+    "site": null,
+    "contato": null,
+    "segmento": "curtume",
+    "produtos": "Couro bovino acabado (exporta 4107.12, inclusive couro automotivo); HS 64, 39, 56 e 35 também no perfil",
+    "porte": "grande",
+    "ncms_provaveis": [
+      "4104.11",
+      "4104.41",
+      "4107",
+      "3921.13",
+      "5603.14"
+    ],
+    "evidencias": [
+      {
+        "descricao": "Comprador brasileiro da Roca Laminados Sintéticos S.A. (Paraguai) – laminados/tecidos sintéticos; total ~63.113 kg; último 07/11/2024",
+        "ncm": "não informado na fonte",
+        "origem": "Paraguai",
+        "fornecedor": "Roca Laminados Sintéticos S.A.",
+        "periodo": "07/11/2024 (último)",
+        "valor": null,
+        "unidade": "~63.113 kg",
+        "fonte": "https://es.importgenius.com/paraguay/exporters/roca-laminados-sinteticos-s-a"
+      },
+      {
+        "descricao": "Perfil Panjiva: endereços em Caçador/SC e Nova Andradina/MS; HS principais 41, 64, 39, 56, 35; exporta couro (HTS 4107.12) p.ex. para Lear Mexican Trim Operations (2025)",
+        "ncm": "4107.12 (exportação)",
+        "origem": "Brasil",
+        "fornecedor": null,
+        "periodo": "2025",
+        "valor": null,
+        "unidade": null,
+        "fonte": "https://panjiva.com/Viposa-S-A/36486348"
+      }
+    ],
+    "fornecedores_conhecidos": "Roca Laminados Sintéticos S.A. (Paraguai)",
+    "por_que_e_prospect": "Curtume grande com plantas em SC e MS que também compra laminados sintéticos: alvo para wet blue/crust da JBS e sintéticos da Yantai.",
+    "confianca": "média",
+    "fontes": [
+      "https://es.importgenius.com/paraguay/exporters/roca-laminados-sinteticos-s-a",
+      "https://panjiva.com/Viposa-S-A/36486348"
+    ],
+    "atualiza_existente": false
+  },
+  {
+    "empresa": "KBS INDUSTRIA DE CALCADOS LTDA",
+    "nome_fantasia": null,
+    "pais": "BRASIL",
+    "cidade": "Novo Hamburgo/RS",
+    "id_fiscal": null,
+    "site": null,
+    "contato": null,
+    "segmento": "calçado geral",
+    "produtos": "Calçados",
+    "porte": null,
+    "ncms_provaveis": [
+      "3921.13",
+      "3921.12"
+    ],
+    "evidencias": [
+      {
+        "descricao": "Tecido revestido de poliuretano (imitação de couro); trademo também lista HS 392100/392113 sem valor",
+        "ncm": "590320",
+        "origem": "Vietnã (inferido pela fonte; não explícito)",
+        "fornecedor": "Osiv",
+        "periodo": "26/03/2025",
+        "valor": "US$ 8,79 mil",
+        "unidade": "—",
+        "fonte": "https://www.trademo.com/companies/kbs-industria-de-calcados-ltda/25370367"
+      }
+    ],
+    "fornecedores_conhecidos": "Osiv (provável Vietnã) – tecido revestido PU; Euroitalia Srl (Itália, 2022)",
+    "por_que_e_prospect": "Fábrica de Novo Hamburgo que importa sintético PU (5903.20/3921.13) em 2025: alvo para microfibra/PU da Yantai.",
+    "confianca": "média",
+    "fontes": [
+      "https://www.trademo.com/companies/kbs-industria-de-calcados-ltda/25370367"
+    ],
+    "atualiza_existente": false
+  },
+  {
+    "empresa": "FERRICELLI INDUSTRIA E COMERCIO DE CALCADOS LTDA",
+    "nome_fantasia": null,
+    "pais": "BRASIL",
+    "cidade": "Franca/SP",
+    "id_fiscal": null,
+    "site": null,
+    "contato": null,
+    "segmento": "calçado geral",
+    "produtos": "Calçados masculinos de couro (grande exportador: 2.512 embarques de exportação no trademo)",
+    "porte": "médio",
+    "ncms_provaveis": [
+      "3907.99",
+      "3909.50",
+      "4104.41",
+      "3506.91"
+    ],
+    "evidencias": [
+      {
+        "descricao": "RESIN ET ME 3 CATALYST B (resina PU + catalisador); 25.822 kg; descarga Santos",
+        "ncm": "não informado na fonte (provável 3907/3909)",
+        "origem": "Itália (inferido pela fonte)",
+        "fornecedor": "Epaflex Polyurethanes SpA",
+        "periodo": "04/02/2022",
+        "valor": null,
+        "unidade": "25.822 kg",
+        "fonte": "https://www.trademo.com/companies/ferricelli-industria-e-comercio-de-calcados-ltda/25363327"
+      }
+    ],
+    "fornecedores_conhecidos": "Epaflex Polyurethanes SpA (Itália) – sistema/resina PU",
+    "por_que_e_prospect": "Fábrica de Franca que importa sistema PU (Epaflex) para solado: alvo direto para o sistema PU da Xuchuan e couro crust.",
+    "confianca": "média",
+    "fontes": [
+      "https://www.trademo.com/companies/ferricelli-industria-e-comercio-de-calcados-ltda/25363327"
+    ],
+    "atualiza_existente": false
+  },
+  {
+    "empresa": "ZZSAP INDUSTRIA E COMERCIO DE CALCADOS LTDA",
+    "nome_fantasia": null,
+    "pais": "BRASIL",
+    "cidade": "Campo Bom/RS",
+    "id_fiscal": null,
+    "site": null,
+    "contato": null,
+    "segmento": "calçado geral",
+    "produtos": "Calçados",
+    "porte": null,
+    "ncms_provaveis": [
+      "4104.41",
+      "4107"
+    ],
+    "evidencias": [
+      {
+        "descricao": "LEATHER FOR SOLE (couro para sola); 5.264 kg; descarga Rio Grande/RS",
+        "ncm": "411400 (como na fonte)",
+        "origem": "Itália",
+        "fornecedor": "Euroitalia Srl",
+        "periodo": "03/05/2023",
+        "valor": "US$ 0 (valor não informado)",
+        "unidade": "5.264 kg",
+        "fonte": "https://www.trademo.com/companies/zzsap-industria-comercio-de-calcados-ltda/25362822"
+      }
+    ],
+    "fornecedores_conhecidos": "Euroitalia Srl (Itália) – couro para sola",
+    "por_que_e_prospect": "Importa couro da Itália para sola: alvo para couro crust/acabado da JBS.",
+    "confianca": "média",
+    "fontes": [
+      "https://www.trademo.com/companies/zzsap-industria-comercio-de-calcados-ltda/25362822"
+    ],
+    "atualiza_existente": false
+  },
+  {
+    "empresa": "COUROVALE INDUSTRIA DE COUROS LTDA",
+    "nome_fantasia": null,
+    "pais": "BRASIL",
+    "cidade": "Portão/RS",
+    "id_fiscal": null,
+    "site": null,
+    "contato": null,
+    "segmento": "curtume",
+    "produtos": "Curtume (processa couro cru importado)",
+    "porte": null,
+    "ncms_provaveis": [
+      "4104.11",
+      "4104.19",
+      "4104.41"
+    ],
+    "evidencias": [
+      {
+        "descricao": "Couros bovinos salgados úmidos (wet salted hides); 20.640 kg; descarga Rio Grande/RS",
+        "ncm": "410150",
+        "origem": "Austrália",
+        "fornecedor": "Loris H Hassall Pty Ltd",
+        "periodo": "03/12/2022",
+        "valor": "US$ 27,2 mil",
+        "unidade": "20.640 kg",
+        "fonte": "https://www.trademo.com/companies/courovale-industria-de-couros-limited/17662799"
+      }
+    ],
+    "fornecedores_conhecidos": "Loris H Hassall Pty Ltd (Austrália) – couro salgado",
+    "por_que_e_prospect": "Curtume do Vale dos Sinos que já importa matéria-prima de couro: alvo para wet blue JBS (BR/AR/UY).",
+    "confianca": "média",
+    "fontes": [
+      "https://www.trademo.com/companies/courovale-industria-de-couros-limited/17662799"
+    ],
+    "atualiza_existente": false
+  },
+  {
+    "empresa": "COUROS HIDRO INDUSTRIA E COMERCIO LTDA",
+    "nome_fantasia": null,
+    "pais": "BRASIL",
+    "cidade": "Portão/RS",
+    "id_fiscal": null,
+    "site": null,
+    "contato": null,
+    "segmento": "curtume",
+    "produtos": "Curtume",
+    "porte": null,
+    "ncms_provaveis": [
+      "4104.11",
+      "4104.41"
+    ],
+    "evidencias": [
+      {
+        "descricao": "Ácido fórmico 85% (químico de curtimento); 22.572 kg; descarga Rio Grande/RS",
+        "ncm": "291500",
+        "origem": "Estados Unidos",
+        "fornecedor": "BASF Corporation",
+        "periodo": "16/08/2023",
+        "valor": "US$ 24,6 mil (2023)",
+        "unidade": "22.572 kg",
+        "fonte": "https://www.trademo.com/companies/couros-hidro-industria-e-comercio-ltda/31637823"
+      }
+    ],
+    "fornecedores_conhecidos": "BASF Corporation (EUA) – ácido fórmico",
+    "por_que_e_prospect": "Curtume ativo em Portão/RS que importa químicos de curtimento: alvo para wet blue/crust JBS.",
+    "confianca": "baixa",
+    "fontes": [
+      "https://www.trademo.com/companies/couros-hidro-industria-e-comercio-ltda/31637823"
+    ],
+    "atualiza_existente": false
+  },
+  {
+    "empresa": "CURTUME TOINZINHO LTDA",
+    "nome_fantasia": null,
+    "pais": "BRASIL",
+    "cidade": "Claraval/MG (polo de Franca)",
+    "id_fiscal": null,
+    "site": null,
+    "contato": null,
+    "segmento": "curtume",
+    "produtos": "Curtume (couro para calçado)",
+    "porte": null,
+    "ncms_provaveis": [
+      "4104.11",
+      "4104.41",
+      "4107"
+    ],
+    "evidencias": [
+      {
+        "descricao": "Corante orgânico sintético SELLA FAST BLACK HMR CONC; 23.609 kg; descarga Santos",
+        "ncm": "320412",
+        "origem": "não explícito (fonte lista Índia como principal origem)",
+        "fornecedor": "TFL",
+        "periodo": "13/05/2023",
+        "valor": "US$ 440 mil (2023)",
+        "unidade": "23.609 kg",
+        "fonte": "https://www.trademo.com/companies/curtume-toinzinho-ltda/25361800"
+      }
+    ],
+    "fornecedores_conhecidos": "TFL – corantes para couro",
+    "por_que_e_prospect": "Curtume do polo de Franca com compras relevantes de insumo importado (US$ 440 mil): alvo para wet blue/crust JBS.",
+    "confianca": "média",
+    "fontes": [
+      "https://www.trademo.com/companies/curtume-toinzinho-ltda/25361800"
+    ],
+    "atualiza_existente": false
+  },
+  {
+    "empresa": "INDUSTRIA DE CALCADOS WIRTH LTDA",
+    "nome_fantasia": null,
+    "pais": "BRASIL",
+    "cidade": "Dois Irmãos/RS",
+    "id_fiscal": null,
+    "site": null,
+    "contato": null,
+    "segmento": "calçado geral",
+    "produtos": "Calçados (injetados em PVC)",
+    "porte": null,
+    "ncms_provaveis": [
+      "3921.12",
+      "3921.13",
+      "3506.91",
+      "6406.20"
+    ],
+    "evidencias": [
+      {
+        "descricao": "TOP PVC PLASTICIZED POLYVINYL CHLORIDE 001 (composto de PVC plastificado); 30.000 kg",
+        "ncm": "390422",
+        "origem": "não explícito (fonte indica 'Brazil'; Mega Plasticos é paraguaia)",
+        "fornecedor": "Mega Plasticos SA",
+        "periodo": "08/07/2022",
+        "valor": "US$ 30 mil (2022)",
+        "unidade": "30.000 kg",
+        "fonte": "https://www.trademo.com/companies/industria-de-calcados-wirth-limited/3313565"
+      }
+    ],
+    "fornecedores_conhecidos": "Mega Plasticos SA – composto PVC",
+    "por_que_e_prospect": "Fábrica de calçado injetado em PVC no Vale dos Sinos: alvo para sintéticos, solados e adesivos BIQ.",
+    "confianca": "baixa",
+    "fontes": [
+      "https://www.trademo.com/companies/industria-de-calcados-wirth-limited/3313565"
+    ],
+    "atualiza_existente": false
+  },
+  {
+    "empresa": "NEXT BRAZIL IMPORTACAO E COMERCIO DE COMPONENTES PARA CALCADOS LTDA",
+    "nome_fantasia": "Next Assessoria Comercial",
+    "pais": "BRASIL",
+    "cidade": "Campo Bom/RS",
+    "id_fiscal": "08.257.752/0001-44",
+    "site": null,
+    "contato": null,
+    "segmento": "distribuidor de insumos",
+    "produtos": "Importação e comércio de componentes para calçados; CNAE fabricação de calçados sintéticos e de partes para calçados",
+    "porte": null,
+    "ncms_provaveis": [
+      "6406.90",
+      "3921.90",
+      "5603.14",
+      "3921.13"
+    ],
+    "evidencias": [
+      {
+        "descricao": "Cadastro CNPJ ativo desde 2006; CNAE principal 1533-5/00 e secundária 1540-8/00 (partes para calçados)",
+        "ncm": "—",
+        "origem": "Brasil",
+        "fornecedor": null,
+        "periodo": "2026",
+        "valor": null,
+        "unidade": null,
+        "fonte": "https://cnpja.com/office/08257752000144"
+      },
+      {
+        "descricao": "Perfil de importador no 52wmb (página não pôde ser lida nesta rodada; detalhes de NCM/fornecedor pendentes)",
+        "ncm": "não lida",
+        "origem": "não lida",
+        "fornecedor": null,
+        "periodo": "não lido",
+        "valor": null,
+        "unidade": null,
+        "fonte": "https://en.52wmb.com/buyer/212671267"
+      }
+    ],
+    "fornecedores_conhecidos": null,
+    "por_que_e_prospect": "Importadora de componentes para calçado em Campo Bom: canal de distribuição para biqueira, contraforte e não-tecido da Yantai.",
+    "confianca": "baixa",
+    "fontes": [
+      "https://cnpja.com/office/08257752000144",
+      "https://en.52wmb.com/buyer/212671267"
+    ],
+    "atualiza_existente": false
+  }
+]
