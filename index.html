@@ -14595,6 +14595,12 @@ function conferirJbs2025(){
     if(yearOf(p)!=='2025') difData.push({p, n, data});
   });
   const sobra = sis25.filter(p=>!usados.has(p.id));
+  // DUPLICADOS: mesmo nº de processo e mesmo valor (qualquer ano) — fica o mais completo, os outros saem
+  const dupGrupos = []; { const m = new Map();
+    processos.forEach(p=>{ const k = confNumProc(p.processo)+'|'+r2(p.valorUsd); if(!confNumProc(p.processo)) return; (m.get(k) || m.set(k, []).get(k)).push(p); });
+    const nota = p => (String(p.fornecedor||'').trim()?4:0) + (String(p.cliente||'').trim()?2:0) + ((p.attachments||[]).length) + ((p.materiais||[]).length) + (p.status==='ENCERRADO'?1:0) + Object.values(p).filter(v=>v!==''&&v!==null&&v!==undefined).length/100;
+    m.forEach(l=>{ if(l.length>1){ const ord = l.slice().sort((a,b)=>nota(b)-nota(a)); dupGrupos.push({ fica:ord[0], saem:ord.slice(1) }); } }); }
+  const dupSaem = dupGrupos.flatMap(g=>g.saem);
   const fora = Object.keys(JBS25_FORA).map(n=>({ n, motivo:JBS25_FORA[n], ps: processos.filter(p=>confNumProc(p.processo)===n) })).filter(o=>o.ps.length);
   const tab = (cab, linhas) => linhas.length ? `<div style="overflow:auto;"><table class="mat-table" style="width:100%;"><thead><tr>${cab.map(c=>`<th style="text-align:left;">${c}</th>`).join('')}</tr></thead><tbody>${linhas.join('')}</tbody></table></div>` : '<div class="an-panel-sub" style="padding:4px 0 8px;">Nenhum. ✓</div>';
   const sec = (t, n, corpo) => `<h3 style="margin:16px 0 6px;font-size:15px;">${t} <span class="an-panel-sub">(${n})</span></h3>${corpo}`;
@@ -14606,6 +14612,9 @@ function conferirJbs2025(){
       <div class="an-panel" style="flex:1;min-width:200px;padding:10px 12px;"><div class="an-panel-sub">Sua lista</div><b style="font-size:18px;">USD ${fmt(JBS25_TOTAL)}</b><div class="an-panel-sub">106 processos</div></div>
       <div class="an-panel" style="flex:1;min-width:200px;padding:10px 12px;"><div class="an-panel-sub">Diferença (sistema − lista)</div><b style="font-size:18px;color:${Math.abs(dif)<0.01?'var(--green,#2E9E6B)':'#F87171'};">USD ${fmt(dif)}</b>${Math.abs(dif)<0.01?'<div class="an-panel-sub">✓ bate</div>':''}</div>
     </div>
+    ${sec('🔁 Duplicados (mesmo nº e mesmo valor)', dupSaem.length, dupGrupos.length ? tab(['Processo','Fica (mais completo)','Sai (duplicado)','Valor'],
+      dupGrupos.map(g=>`<tr><td><b>${esc(g.fica.processo)}</b></td><td>${esc(g.fica.cliente)} · ${esc(g.fica.fornecedor||'sem fornecedor')} · ${dBR(g.fica.data)}</td><td style="color:#F87171;">${g.saem.map(p=>`${esc(p.cliente)} · ${esc(p.fornecedor||'sem fornecedor')} · ${dBR(p.data)}`).join('<br>')}</td><td class="num">${fmt(r2(g.fica.valorUsd))}</td></tr>`))
+      + `<div style="margin:6px 0 4px;"><button class="btn btn-sm" id="j25Dup" style="background:#C0392B;color:#fff;">🗑 Excluir os ${dupSaem.length} duplicado(s)</button></div>` : tab([],[]))}
     ${sec('💲 Valor diferente da lista', difValor.length, tab(['Processo','Cliente','No sistema','Na lista','Diferença',''],
       difValor.map(o=>`<tr><td><b>${esc(o.p.processo)}</b></td><td>${esc(o.p.cliente)}</td><td class="num">${fmt(r2(o.p.valorUsd))}</td><td class="num">${fmt(o.v)}</td><td class="num" style="font-weight:700;color:${o.d>0?'#F87171':'#60A5FA'};">${o.d>0?'+':''}${fmt(o.d)}</td><td>${btn(`data-j25-valor="${o.p.id}" data-v="${o.v}"`, 'Corrigir p/ '+fmt(o.v))}</td></tr>`)))}
     ${sec('📅 Na lista de 2025, mas a data de abertura no sistema é de outro ano (não entra em 2025)', difData.length, tab(['Processo','Cliente','Data no sistema','Data na lista','Valor',''],
@@ -14630,6 +14639,12 @@ function conferirJbs2025(){
     const p = processos.find(x=>String(x.id)===String(id)); if(!p) return; fn(p); saveData(true); try{ renderAll(); }catch(e){} toast(msg(p)); root.remove(); conferirJbs2025(); };
   root.querySelectorAll('[data-j25-valor]').forEach(b=>b.onclick = ()=>aplicar(b.dataset.j25Valor, p=>{ p.valorUsd = +b.dataset.v; }, p=>'Processo '+p.processo+': valor corrigido para USD '+fmt(p.valorUsd)));
   root.querySelectorAll('[data-j25-data]').forEach(b=>b.onclick = ()=>aplicar(b.dataset.j25Data, p=>{ p.data = b.dataset.d; }, p=>'Processo '+p.processo+': data corrigida para '+fmtDateBR(p.data)));
+  { const bd = root.querySelector('#j25Dup'); if(bd) bd.onclick = ()=>{
+      if(!editMode){ toast('Digite a senha de edição para excluir.'); openEditUnlockModal(); return; }
+      const fora = new Set(dupSaem.map(p=>p.id));
+      dupSaem.forEach(p=>{ try{ window.__histExcluidos.add(p.id); }catch(e){} });
+      processos = processos.filter(p=>!fora.has(p.id)); saveData(true); try{ renderAll(); }catch(e){}
+      toast('🗑 '+fora.size+' processo(s) duplicado(s) excluído(s).'); root.remove(); conferirJbs2025(); }; }
   root.querySelectorAll('[data-j25-cancelar]').forEach(b=>b.onclick = ()=>aplicar(b.dataset.j25Cancelar, p=>{ p.status = 'CANCELADO'; }, p=>'Processo '+p.processo+' marcado como Cancelado'));
 }
 /* ===== CONFERÊNCIA DOS ENCERRADOS 2026 com a planilha "ENCERRADO EM 2026" (28 processos · USD 1.371.238,83) ===== */
