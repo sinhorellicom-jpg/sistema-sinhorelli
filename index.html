@@ -11174,9 +11174,10 @@ function renderAnalyticsFilters(){
 }
 
 function renderAnalyticsKpis(){
-  // destaque: vendido no ano corrente, por planilha e total — independe dos filtros
+  // destaque: vendido no ano, por planilha e total — o ano é o escolhido (botões ou filtro "Ano"); sem escolha, o ano corrente
   (function(){
-    const ano = String(new Date().getFullYear());
+    const anoCorrente = String(new Date().getFullYear());
+    const ano = /^\d{4}$/.test(String(anFilters.ano||'')) ? String(anFilters.ano) : anoCorrente;
     const soma = lista => (lista||[]).filter(p=>(p.status!=='CANCELADO' && p.status!=='AMOSTRA') && yearOf(p)===ano).reduce((s,p)=>s+(p.valorUsd||0),0);
     const conta = lista => (lista||[]).filter(p=>(p.status!=='CANCELADO' && p.status!=='AMOSTRA') && yearOf(p)===ano).length;
     const atualEhVendas = activeDataset==='vendas';
@@ -11198,7 +11199,8 @@ function renderAnalyticsKpis(){
       : (outraVazia ? `<div class="an-panel-sub" style="margin-top:6px;color:var(--amber,#C98A0B);">⚠ Não consegui ler a planilha ${nomeOutra} agora — o total e a meta estão sem ela. <a href="#" id="anRecarregarOutra">tentar de novo</a></div>` : '');
     document.getElementById('anDestaque').innerHTML = `
       <div class="an-destaque">
-        <div class="an-destaque-titulo">💵 Vendido em ${ano}</div>
+        <div class="an-destaque-titulo">💵 Vendido em ${ano}
+          <span class="an-anos" style="margin-left:10px;display:inline-flex;gap:6px;flex-wrap:wrap;vertical-align:middle;">${(()=>{ const ys = new Set([anoCorrente]); [jbsLista, vendasLista].forEach(l=>(l||[]).forEach(p=>{ const y = yearOf(p); if(/^\d{4}$/.test(y) && y>='2025' && y<=anoCorrente) ys.add(y); })); return [...ys].sort().reverse().map(y=>`<button class="btn btn-sm ${y===ano?'btn-primary':'btn-ghost'}" data-an-ano="${y}" title="Ver as informações de ${y}">${y}</button>`).join(''); })()}</span></div>
         <div class="an-destaque-cards">
           <div class="card accent-steel"><div class="label">Vendas JBS</div><div class="value">USD ${fmt(vJbs)}</div><div class="sub">${conta(jbsLista)} processos em ${ano}</div></div>
           <div class="card accent-violet"><div class="label">Vendas</div><div class="value">USD ${fmt(vVen)}</div><div class="sub">${conta(vendasLista)} processos em ${ano}</div></div>
@@ -11216,7 +11218,7 @@ function renderAnalyticsKpis(){
         <div class="sub">${par.map(x=>`${x.n}: USD ${fmt(x.lista.reduce((q,p)=>q+(p.valorUsd||0),0))}`).join(' · ')} · ${n} processos</div></div>`; };
     document.getElementById('anDestaque').innerHTML += `
       <div class="an-destaque an-destaque-emb">
-        <div class="an-destaque-titulo">🚢 Embarcado por ano <span class="an-panel-sub" style="font-weight:400;">pela data do embarque (sem data, vale a etapa Embarcado em diante) · acompanha o ano corrente</span></div>
+        <div class="an-destaque-titulo">🚢 Embarcado por ano <span class="an-panel-sub" style="font-weight:400;">pela data do embarque (sem data, vale a etapa Embarcado em diante) · acompanha o ano escolhido</span></div>
         <div class="an-destaque-cards">${cardEmb(ano)}${cardEmb(anoAnt)}</div>
         ${['JBS','Vendas'].map(nm=>{ const t = tudo.find(x=>x.n===nm); const titulo = nm==='JBS' ? 'Vendas JBS' : 'Vendas'; const acc = nm==='JBS' ? 'accent-steel' : 'accent-violet';
           const card = a => { const l = (t.l||[]).filter(p=>(p.status!=='CANCELADO' && p.status!=='AMOSTRA') && anoEmb(p)===a); const v = l.reduce((q,p)=>q+(p.valorUsd||0),0);
@@ -11225,6 +11227,7 @@ function renderAnalyticsKpis(){
       </div>`;
   })();
   try{ metaWire(); }catch(e){ console.warn('meta', e); }
+  document.querySelectorAll('[data-an-ano]').forEach(b=>b.onclick = ()=>{ const y = b.dataset.anAno; anFilters.ano = (y===String(new Date().getFullYear()) && anFilters.ano===y) ? '' : y; renderAnalytics(); });
   { const rl = document.getElementById('anRecarregarOutra'); if(rl) rl.onclick = (ev)=>{ ev.preventDefault(); anOutraAba = null; renderAnalyticsKpis(); anCarregarOutraAba().then(()=>renderAnalyticsKpis()); }; }
   // cards de resumo (total comprado / clientes / fornecedores / quantidade) removidos a pedido
   const kpisEl = document.getElementById('analyticsKpis'); if(kpisEl) kpisEl.innerHTML = '';
