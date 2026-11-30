@@ -1802,6 +1802,7 @@ html,body{overflow-x:hidden;overflow-x:clip;}
       <button class="btn btn-ghost btn-sm" id="exportPdfBtn">🖨 Salvar PDF</button>
       <button class="btn btn-ghost btn-sm" id="exportarTudoBtn" title="Baixa um arquivo com TODOS os dados do sistema">📦 Exportar tudo</button>
       <button class="btn btn-ghost btn-sm" id="importarTudoBtn" title="Restaura os dados de um arquivo exportado">📥 Importar tudo</button>
+      <button class="btn btn-ghost btn-sm" id="conferirJbs25Btn" title="Compara a Vendas JBS de 2025 com a sua lista (106 processos · USD 5.366.206,10) e mostra o que está diferente">✅ Conferir 2025</button>
       <button class="btn btn-ghost btn-sm" id="conferirEnc26Btn" title="Compara os encerrados de 2026 com a planilha (total USD 1.371.238,83) e mostra qual está com valor diferente">✅ Conferir encerrados 2026</button>
       <button class="btn btn-ghost btn-sm" id="conferirPlanilhaBtn" title="Compara o Valor USD, a etapa e a data de cada processo com a sua planilha de controle (Excel). Não altera nada.">🔎 Conferir com planilha</button>
       <button class="btn btn-ghost btn-sm" id="recuperarProcBtn" title="Acrescenta os processos que faltam nesta aba, a partir de um arquivo de processos">♻ Recuperar processos</button>
@@ -14570,6 +14571,67 @@ function confLerPlanilha(wb){
   return out;
 }
 
+
+/* ===== CONFERÊNCIA DA VENDAS JBS 2025 com a lista da usuária (106 processos · USD 5.366.206,10; o 018/25 não conta: sem embarque) ===== */
+const JBS25_LISTA = {"235/25":[165440.8,"PIELES AR","2025-10-20"],"259/25":[112480.95,"PIELES AR (FLEXI)","2025-11-14"],"60/25":[17706.78,"JORGE CORDOBA","2025-03-11"],"135/25":[25364.24,"TUNGURAHUA","2025-07-07"],"136/25":[25944.1,"TUNGURAHUA","2025-07-07"],"140/25":[27157.2,"TUNGURAHUA","2025-07-07"],"159/25":[283511.73,"PIELES AR","2025-07-30"],"166/25":[45712.18,"LGC LEATHER","2025-07-17"],"176/25":[254334.02,"PIELES AR","2025-08-13"],"187/25":[14698.73,"PIELES AR","2025-08-28"],"208/25":[48630.28,"TUNGURAHUA","2025-09-11"],"209/25":[50103.27,"TUNGURAHUA","2025-09-11"],"210/25":[158726.73,"TAURO","2025-09-22"],"212/25":[16002.36,"PIELES AR","2025-07-30"],"217/25":[62416.11,"TUNGURAHUA","2025-10-08"],"221/25":[4174.17,"TUNGURAHUA","2025-10-06"],"223/25":[54403.93,"ROSEN","2025-10-17"],"224/25":[221464.96,"PIELES AR","2025-10-10"],"233/25":[237887.13,"PIELES AR","2025-10-20"],"236/25":[23766.54,"TUNGURAHUA","2025-10-27"],"260/25":[47157.53,"PIELES AR (FLEXI)","2025-11-11"],"261/25":[58626.07,"PIELES AR (FLEXI)","2025-11-06"],"266/25":[151575.12,"DINNO","2025-11-21"],"272/25":[23868.46,"TUNGURAHUA","2025-10-27"],"273/25":[55108.42,"TUNGURAHUA","2025-12-03"],"282/25":[14773.09,"TUNGURAHUA","2025-12-19"],"283/25":[105176.56,"TUNGURAHUA","2025-12-18"],"284/25":[100273.54,"TUNGURAHUA","2025-12-18"],"295/25":[8415.94,"DINNO","2025-11-21"],"35/26":[26353.6,"TUNGURAHUA","2025-12-12"],"101/26":[81254.69,"TUNGURAHUA","2025-12-03"],"271/25":[70957.96,"MORBACH PERU","2025-11-29"],"234/25":[170549.53,"PIELES AR","2025-10-20"],"45/26":[76649.1,"PIELES AR","2025-10-20"],"13/25":[14180.56,"CARICIA","2025-01-13"],"18/25":[35496.45,"JBS AR","2025-01-22"],"48/25":[870.54,"PIELES AR","2025-03-05"],"42/25":[827.0,"PIELES AR","2025-02-21"],"17/25":[8357.39,"TUNGURAHUA","2025-01-21"],"21/25":[59026.45,"TUNGURAHUA","2025-01-29"],"27/25":[136241.93,"DINNO","2025-02-12"],"29/25":[3327.0,"AUSTRAL","2025-02-17"],"38/25":[28938.07,"TUNGURAHUA","2025-01-29"],"39/25":[6864.3,"CARICIA","2025-02-24"],"40/25":[5768.86,"PIELES AR","2025-01-31"],"41/25":[855.25,"PIELES AR","2025-01-31"],"44/25":[16631.48,"TUNGURAHUA","2025-02-25"],"51/25":[28217.4,"TUNGURAHUA","2025-01-29"],"52/25":[57157.23,"TUNGURAHUA","2025-01-29"],"53/25":[43051.6,"LGC LEATHER","2025-03-05"],"54/25":[28218.42,"TUNGURAHUA","2025-02-25"],"55/25":[28827.44,"TUNGURAHUA","2025-02-25"],"56/25":[55939.1,"TUNGURAHUA","2025-02-25"],"57/25":[58862.12,"TUNGURAHUA","2025-02-25"],"58/25":[54332.75,"TUNGURAHUA","2025-02-25"],"59/25":[54401.73,"TUNGURAHUA","2025-02-25"],"61/25":[26112.88,"TUNGURAHUA","2025-03-11"],"65/25":[2703.25,"PIELES AR","2025-03-18"],"66/25":[3265.86,"PIELES AR","2025-03-19"],"67/25":[15037.65,"JORGE CAMINO","2025-03-17"],"68/25":[875.41,"PIELES AR","2025-03-25"],"70/25":[1588.49,"PIELES AR","2025-03-25"],"73/25":[62676.7,"ROSEN","2025-04-01"],"75/25":[145422.83,"DINNO","2025-04-04"],"76/25":[140425.47,"ANDINNA PIELES (AUSTRAL)","2025-04-06"],"86/25":[28145.95,"TUNGURAHUA","2025-04-04"],"87/25":[53204.22,"TUNGURAHUA","2025-04-04"],"88/25":[26234.86,"TUNGURAHUA","2025-04-04"],"89/25":[40934.29,"TUNGURAHUA","2025-04-04"],"90/25":[25583.96,"TUNGURAHUA","2025-04-04"],"91/25":[25611.92,"TUNGURAHUA","2025-04-04"],"97/25":[6632.17,"PIELES AR","2025-04-30"],"99/25":[787.73,"PIELES AR","2025-05-05"],"101/25":[2050.87,"PIELES AR","2025-05-07"],"102/25":[127092.76,"TAURO","2025-05-08"],"106/25":[14819.57,"PIELES AR","2025-05-14"],"111/25":[1105.91,"PIELES AR","2025-06-17"],"112/25":[112296.13,"JUAN DELGADO / CALIMOD","2025-05-16"],"113/25":[12360.4,"PIELES AR","2025-05-26"],"116/25":[1720.96,"PIELES AR","2025-05-28"],"123/25":[4555.41,"PIELES AR","2025-05-28"],"127/25":[5439.72,"PIELES AR","2025-05-28"],"131/25":[129579.22,"PIELES AR","2025-05-07"],"132/25":[182209.84,"PIELES AR","2025-06-25"],"133/25":[55596.27,"TUNGURAHUA","2025-07-07"],"134/25":[50152.18,"TUNGURAHUA","2025-07-07"],"138/25":[50260.11,"TUNGURAHUA","2025-07-07"],"139/25":[26293.14,"TUNGURAHUA","2025-07-07"],"144/25":[79397.06,"DINNO","2025-07-16"],"148/25":[420.55,"PIELES AR","2025-07-18"],"149/25":[1105.91,"PIELES AR","2025-07-21"],"150/25":[9732.89,"PIELES AR","2025-07-21"],"151/25":[10437.24,"PIELES AR","2025-07-21"],"155/25":[22055.67,"TUNGURAHUA","2025-07-28"],"156/25":[23220.15,"TUNGURAHUA","2025-07-28"],"164/25":[31652.35,"PIELES AR","2025-06-25"],"165/25":[45550.15,"LGC LEATHER","2025-07-17"],"174/25":[43570.19,"ROSEN","2025-08-13"],"175/25":[20912.85,"PIELES AR","2025-08-13"],"179/25":[13811.59,"PIELES AR","2025-08-15"],"180/25":[26477.88,"PIELES AR","2025-08-15"],"181/25":[3939.15,"PIELES AR","2025-08-15"],"182/25":[11598.98,"PIELES AR","2025-08-15"],"186/25":[61345.86,"PIELES AR","2025-08-22"],"194/25":[10661.13,"CARICIA","2025-09-05"],"202/25":[19346.18,"JORGE CAMINO","2025-09-10"],"215/25":[18631.75,"PIELES AR","2025-08-13"]};
+const JBS25_TOTAL = 5366206.10, JBS25_FORA = { '18/25':'sem embarque (NO EMBARQUE) — não conta no total de 2025' };
+function conferirJbs2025(){
+  const r2 = v => Math.round((+v||0)*100)/100;
+  const esc = t => String(t==null?'':t).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+  const dBR = d => d ? fmtDateBR(String(d).slice(0,10)) : '—';
+  const conta = p => p.status!=='CANCELADO' && p.status!=='AMOSTRA';
+  const sis25 = processos.filter(p=>conta(p) && yearOf(p)==='2025');
+  const totSis = r2(sis25.reduce((s,p)=>s+(+p.valorUsd||0),0));
+  const difValor = [], difData = [], naoAchou = [], cancelados = [], usados = new Set();
+  Object.keys(JBS25_LISTA).forEach(n=>{
+    if(JBS25_FORA[n]) return;
+    const [v, cli, data] = JBS25_LISTA[n];
+    const ps = processos.filter(p=>confNumProc(p.processo)===n);
+    if(!ps.length){ naoAchou.push({n, v, cli, data}); return; }
+    const p = ps.find(x=>conta(x) && Math.abs(r2(x.valorUsd)-v)<0.01) || ps.find(x=>conta(x) && yearOf(x)==='2025') || ps.find(conta) || ps[0];
+    usados.add(p.id);
+    if(!conta(p)){ cancelados.push({p, n, v}); return; }
+    if(Math.abs(r2(p.valorUsd) - v) >= 0.01) difValor.push({p, n, v, d:r2(r2(p.valorUsd)-v)});
+    if(yearOf(p)!=='2025') difData.push({p, n, data});
+  });
+  const sobra = sis25.filter(p=>!usados.has(p.id));
+  const fora = Object.keys(JBS25_FORA).map(n=>({ n, motivo:JBS25_FORA[n], ps: processos.filter(p=>confNumProc(p.processo)===n) })).filter(o=>o.ps.length);
+  const tab = (cab, linhas) => linhas.length ? `<div style="overflow:auto;"><table class="mat-table" style="width:100%;"><thead><tr>${cab.map(c=>`<th style="text-align:left;">${c}</th>`).join('')}</tr></thead><tbody>${linhas.join('')}</tbody></table></div>` : '<div class="an-panel-sub" style="padding:4px 0 8px;">Nenhum. ✓</div>';
+  const sec = (t, n, corpo) => `<h3 style="margin:16px 0 6px;font-size:15px;">${t} <span class="an-panel-sub">(${n})</span></h3>${corpo}`;
+  const btn = (attr, txt) => `<button class="btn btn-ghost btn-sm" ${attr}>${txt}</button>`;
+  const dif = r2(totSis - JBS25_TOTAL);
+  const html = `
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:6px;">
+      <div class="an-panel" style="flex:1;min-width:200px;padding:10px 12px;"><div class="an-panel-sub">Vendas JBS 2025 — sistema</div><b style="font-size:18px;">USD ${fmt(totSis)}</b><div class="an-panel-sub">${sis25.length} processos (data de abertura em 2025)</div></div>
+      <div class="an-panel" style="flex:1;min-width:200px;padding:10px 12px;"><div class="an-panel-sub">Sua lista</div><b style="font-size:18px;">USD ${fmt(JBS25_TOTAL)}</b><div class="an-panel-sub">106 processos</div></div>
+      <div class="an-panel" style="flex:1;min-width:200px;padding:10px 12px;"><div class="an-panel-sub">Diferença (sistema − lista)</div><b style="font-size:18px;color:${Math.abs(dif)<0.01?'var(--green,#2E9E6B)':'#F87171'};">USD ${fmt(dif)}</b>${Math.abs(dif)<0.01?'<div class="an-panel-sub">✓ bate</div>':''}</div>
+    </div>
+    ${sec('💲 Valor diferente da lista', difValor.length, tab(['Processo','Cliente','No sistema','Na lista','Diferença',''],
+      difValor.map(o=>`<tr><td><b>${esc(o.p.processo)}</b></td><td>${esc(o.p.cliente)}</td><td class="num">${fmt(r2(o.p.valorUsd))}</td><td class="num">${fmt(o.v)}</td><td class="num" style="font-weight:700;color:${o.d>0?'#F87171':'#60A5FA'};">${o.d>0?'+':''}${fmt(o.d)}</td><td>${btn(`data-j25-valor="${o.p.id}" data-v="${o.v}"`, 'Corrigir p/ '+fmt(o.v))}</td></tr>`)))}
+    ${sec('📅 Na lista de 2025, mas a data de abertura no sistema é de outro ano (não entra em 2025)', difData.length, tab(['Processo','Cliente','Data no sistema','Data na lista','Valor',''],
+      difData.map(o=>`<tr><td><b>${esc(o.p.processo)}</b></td><td>${esc(o.p.cliente)}</td><td>${dBR(o.p.data)}</td><td>${dBR(o.data)}</td><td class="num">${fmt(r2(o.p.valorUsd))}</td><td>${btn(`data-j25-data="${o.p.id}" data-d="${o.data}"`, 'Corrigir p/ '+dBR(o.data))}</td></tr>`)))}
+    ${sec('🟦 No sistema com data de 2025, mas NÃO está na sua lista (somam a mais)', sobra.length, tab(['Processo','Cliente','Fornecedor','Data','Valor','Etapa'],
+      sobra.map(p=>`<tr><td><b>${esc(p.processo)}</b></td><td>${esc(p.cliente)}</td><td>${esc(p.fornecedor)}</td><td>${dBR(p.data)}</td><td class="num">${fmt(r2(p.valorUsd))}</td><td>${esc((STATUS_BY_KEY[p.status]||{}).label||p.status)}</td></tr>`)))}
+    ${sec('⛔ Na lista, mas no sistema está Cancelado/Amostra (não soma)', cancelados.length, tab(['Processo','Cliente','Valor na lista','Etapa'],
+      cancelados.map(o=>`<tr><td><b>${esc(o.p.processo)}</b></td><td>${esc(o.p.cliente)}</td><td class="num">${fmt(o.v)}</td><td>${esc((STATUS_BY_KEY[o.p.status]||{}).label||o.p.status)}</td></tr>`)))}
+    ${sec('🟨 Na lista, mas não existe na Vendas JBS', naoAchou.length, tab(['Processo','Cliente','Data','Valor'],
+      naoAchou.map(o=>`<tr><td><b>${esc(o.n)}</b></td><td>${esc(o.cli)}</td><td>${dBR(o.data)}</td><td class="num">${fmt(o.v)}</td></tr>`)))}
+    ${fora.length ? sec('ℹ Fora do total de 2025', fora.length, tab(['Processo','Motivo','No sistema',''],
+      fora.flatMap(o=>o.ps.map(p=>`<tr><td><b>${esc(p.processo)}</b></td><td>${esc(o.motivo)}</td><td>${esc(p.cliente)} · ${esc(p.fornecedor)} · ${dBR(p.data)} · USD ${fmt(r2(p.valorUsd))} · ${esc((STATUS_BY_KEY[p.status]||{}).label||p.status)}</td><td>${p.status!=='CANCELADO'?btn(`data-j25-cancelar="${p.id}"`, 'Marcar como Cancelado'):'✓ cancelado'}</td></tr>`))) ) : ''}
+    <div class="an-panel-sub" style="margin-top:12px;">Só mostra. Nada muda até você clicar num botão de correção.</div>`;
+  const root = document.createElement('div'); root.className='overlay'; root.style.zIndex=99999;
+  root.innerHTML = `<div class="modal" style="max-width:1000px;"><div class="modal-head"><div><h2>✅ Conferência — Vendas JBS 2025 × sua lista</h2></div></div>
+    <div class="modal-body" style="max-height:72vh;overflow:auto;">${html}</div>
+    <div class="modal-foot"><button class="btn btn-primary" id="j25Fechar">Fechar</button></div></div>`;
+  document.body.appendChild(root);
+  root.querySelector('#j25Fechar').onclick = ()=>root.remove();
+  root.addEventListener('click', e=>{ if(e.target===root) root.remove(); });
+  const aplicar = (id, fn, msg) => { if(!editMode){ toast('Digite a senha de edição para corrigir.'); openEditUnlockModal(); return; }
+    const p = processos.find(x=>String(x.id)===String(id)); if(!p) return; fn(p); saveData(true); try{ renderAll(); }catch(e){} toast(msg(p)); root.remove(); conferirJbs2025(); };
+  root.querySelectorAll('[data-j25-valor]').forEach(b=>b.onclick = ()=>aplicar(b.dataset.j25Valor, p=>{ p.valorUsd = +b.dataset.v; }, p=>'Processo '+p.processo+': valor corrigido para USD '+fmt(p.valorUsd)));
+  root.querySelectorAll('[data-j25-data]').forEach(b=>b.onclick = ()=>aplicar(b.dataset.j25Data, p=>{ p.data = b.dataset.d; }, p=>'Processo '+p.processo+': data corrigida para '+fmtDateBR(p.data)));
+  root.querySelectorAll('[data-j25-cancelar]').forEach(b=>b.onclick = ()=>aplicar(b.dataset.j25Cancelar, p=>{ p.status = 'CANCELADO'; }, p=>'Processo '+p.processo+' marcado como Cancelado'));
+}
 /* ===== CONFERÊNCIA DOS ENCERRADOS 2026 com a planilha "ENCERRADO EM 2026" (28 processos · USD 1.371.238,83) ===== */
 const ENC26_PLANILHA = {"111/26":[88923.86,"TUNGURAHUA"],"100/26":[103441.47,"TUNGURAHUA"],"128/26":[101627.28,"TUNGURAHUA"],"120/26":[51288.67,"TUNGURAHUA"],"186/26":[664.39,"TAURO"],"105/26":[68694.12,"DINNO"],"125/26":[29683.08,"PIELES AR"],"177/26":[526.19,"CUEROS VÉLEZ"],"144/26":[14121.90,"PIELES AR"],"37/26":[153855.90,"PIELES AR"],"95/26":[31876.20,"TAURO"],"83/26":[19361.75,"TAURO"],"158/26":[32204.07,"CUEROS VÉLEZ"],"99/26":[60518.71,"CURPISCO"],"11/26":[28970.61,"CURPISCO"],"13/26":[8831.41,"ARTESA"],"15/26":[49117.20,"ZARZARROSSA"],"16/26":[27492.13,"TUNGURAHUA"],"17/26":[34265.24,"TUNGURAHUA"],"18/26":[26575.25,"TUNGURAHUA"],"29/26":[33283.09,"CUEROS VÉLEZ"],"31/26":[17570.13,"CABRIPIEL"],"60/26":[28816.63,"CURPISCO"],"77/26":[27700.86,"TUNGURAHUA"],"98/26":[42531.00,"TUNGURAHUA"],"109/26":[45998.49,"TUNGURAHUA"],"110/26":[62328.44,"TUNGURAHUA"],"44/26":[180970.76,"DINNO"]};
 function conferirEncerrados2026(){
@@ -18006,6 +18068,8 @@ async function init(){
   document.getElementById('exportBtn').addEventListener('click', exportCsv);
   document.getElementById('savePartsBtn').addEventListener('click', exportarPdfAba);
   const btnConf = document.getElementById('conferirPlanilhaBtn');
+  const btnJ25 = document.getElementById('conferirJbs25Btn');
+  if(btnJ25) btnJ25.addEventListener('click', ()=>{ if(activeDataset!=='jbs'){ toast('Abra a aba Vendas JBS para conferir.'); return; } try{ conferirJbs2025(); }catch(e){ console.warn('jbs25', e); toast('Falha na conferência: '+(e.message||e)); } });
   const btnEnc26 = document.getElementById('conferirEnc26Btn');
   if(btnEnc26) btnEnc26.addEventListener('click', ()=>{ if(activeDataset!=='jbs'){ toast('Abra a aba Vendas JBS para conferir.'); return; } try{ conferirEncerrados2026(); }catch(e){ console.warn('enc26', e); toast('Falha na conferência: '+(e.message||e)); } });
   if(btnConf) btnConf.addEventListener('click', ()=>{ conferirComPlanilha().catch(e=>{ console.warn('conferir', e); toast('Falha na conferência: '+(e.message||e)); }); });
