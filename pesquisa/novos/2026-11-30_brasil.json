@@ -1,0 +1,594 @@
+[
+ {
+  "empresa": "BOMPEL INDUSTRIA DE CALCADOS LTDA",
+  "nome_fantasia": null,
+  "pais": "BRASIL",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "calçado de segurança",
+  "produtos": "Calçados de segurança com solado PU injetado",
+  "porte": "médio",
+  "ncms_provaveis": [
+   "3907.99",
+   "3909.50",
+   "4104.41",
+   "3921.13"
+  ],
+  "evidencias": [
+   {
+    "descricao": "IBITECH 221 MM 2 COL 14 ANTISTATICO / IBIFOAM 960S MM 3 COL TT4 150CM (sistema PU antiestático para solado; HS do perfil 390799)",
+    "ncm": "390799 (6 dígitos, Trademo)",
+    "origem": "Itália",
+    "fornecedor": "Euroitalia Srl",
+    "periodo": "31/10/2023",
+    "valor": null,
+    "unidade": "2.393 kg",
+    "fonte": "https://www.trademo.com/companies/bompel-industria-de-calcados-ltda/25362766"
+   },
+   {
+    "descricao": "Fornecedor de importação listado no perfil (sistema PU para solado; valor exibido como 0)",
+    "ncm": "390799 (6 dígitos, Trademo)",
+    "origem": "China",
+    "fornecedor": "Xuchuan Chemical Suzhou Co Ltd",
+    "periodo": "2023",
+    "valor": null,
+    "unidade": null,
+    "fonte": "https://www.trademo.com/companies/bompel-industria-de-calcados-ltda/25362766"
+   }
+  ],
+  "fornecedores_conhecidos": "Euroitalia Srl (Itália) – sistema PU Ibitech/Ibifoam; Xuchuan Chemical Suzhou Co Ltd (China) – sistema PU",
+  "por_que_e_prospect": "Importa sistema PU para solado da Xuchuan (que representamos) e da concorrente Euroitalia: cliente a desenvolver para Xuchuan/Miracll e demais insumos Yantai.",
+  "confianca": "média",
+  "fontes": [
+   "https://www.trademo.com/companies/bompel-industria-de-calcados-ltda/25362766"
+  ],
+  "atualiza_existente": true
+ },
+ {
+  "empresa": "CALCADOS STATUS LTDA",
+  "nome_fantasia": null,
+  "pais": "BRASIL",
+  "cidade": "Igrejinha/RS",
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "calçado geral",
+  "produtos": "Calçados femininos",
+  "porte": "médio",
+  "ncms_provaveis": [
+   "3909.50",
+   "3907.99",
+   "3921.13",
+   "3506.91"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Thermoplastic polyurethane (TPU) – desembarque em Itapoá/SC",
+    "ncm": "390900 (6 dígitos, Trademo)",
+    "origem": "não informado (top país de origem no perfil: Singapura)",
+    "fornecedor": "Wanhua",
+    "periodo": "01/09/2022",
+    "valor": null,
+    "unidade": "25.889,99 kg",
+    "fonte": "https://www.trademo.com/companies/calcados-status-limited/20644621"
+   }
+  ],
+  "fornecedores_conhecidos": "Wanhua (TPU)",
+  "por_que_e_prospect": "Compra TPU da Wanhua: prospect para TPU Miracll (3909.50) e sistema PU Xuchuan.",
+  "confianca": "média",
+  "fontes": [
+   "https://www.trademo.com/companies/calcados-status-limited/20644621"
+  ],
+  "atualiza_existente": true
+ },
+ {
+  "empresa": "CALÇADOS BEIRA RIO S.A.",
+  "nome_fantasia": null,
+  "pais": "BRASIL",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "calçado geral",
+  "produtos": "Calçados femininos/masculinos (Beira Rio, Vizzano, Moleca, Modare, Actvitta)",
+  "porte": "grande",
+  "ncms_provaveis": [
+   "3921.12",
+   "3921.13",
+   "5603.14",
+   "6005.37",
+   "3907.99",
+   "3909.50"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Importações do fornecedor Hoahi SA (amostra visível: meias, 330 kg, 24/10/2025)",
+    "ncm": "611595 (amostra)",
+    "origem": "não informado",
+    "fornecedor": "Hoahi SA",
+    "periodo": "2025",
+    "valor": "US$ 392,87 mil (2025); US$ 636,99 mil (2024); US$ 2,97 mi (2023); US$ 1,94 mi (2022)",
+    "unidade": null,
+    "fonte": "https://www.trademo.com/companies/calcados-beira-rio-sa/25361531"
+   },
+   {
+    "descricao": "Importações do fornecedor Mega Plasticos SA (laminados sintéticos)",
+    "ncm": "não informado no perfil",
+    "origem": "Paraguai (sede da Mega Plásticos; país não aparece na fonte)",
+    "fornecedor": "Mega Plasticos SA",
+    "periodo": "2022-2023",
+    "valor": "US$ 221 mil (2023); US$ 270,45 mil (2022)",
+    "unidade": null,
+    "fonte": "https://www.trademo.com/companies/calcados-beira-rio-sa/25361531"
+   }
+  ],
+  "fornecedores_conhecidos": "Hoahi SA (US$ 392,87 mil em 2025); Mega Plasticos SA – laminados sintéticos (US$ 221 mil em 2023); total importado US$ 7,31 mi (jan/2022–mar/2026)",
+  "por_que_e_prospect": "Maior fabricante de calçados do Brasil, compra laminado sintético importado do Paraguai (Mega Plásticos): prospect para microfibra/sintético PVC e PU Yantai.",
+  "confianca": "alta",
+  "fontes": [
+   "https://www.trademo.com/companies/calcados-beira-rio-sa/25361531"
+  ],
+  "atualiza_existente": true
+ },
+ {
+  "empresa": "SOLLU CALCADOS LTDA",
+  "nome_fantasia": null,
+  "pais": "BRASIL",
+  "cidade": "Franca/SP",
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "calçado geral",
+  "produtos": "Calçados masculinos de couro com solado PU",
+  "porte": "médio",
+  "ncms_provaveis": [
+   "3907.99",
+   "3909.50",
+   "4104.11",
+   "4104.41",
+   "3506.91"
+  ],
+  "evidencias": [
+   {
+    "descricao": "ISO PU BD RESIN (sistema PU – isocianato/resina para solado), desembarque em Santos",
+    "ncm": "390000 (Trademo)",
+    "origem": "Itália",
+    "fornecedor": "Epaflex Polyurethanes Spa",
+    "periodo": "18/08/2023",
+    "valor": "US$ 67 mil (2023, total do fornecedor)",
+    "unidade": "18.695 kg",
+    "fonte": "https://www.trademo.com/companies/sollu-calcados-limited/3568323"
+   },
+   {
+    "descricao": "Couro bovino wet blue (código no resumo do perfil; fornecedor não visível)",
+    "ncm": "410411 (6 dígitos, Trademo)",
+    "origem": "não informado",
+    "fornecedor": "não informado",
+    "periodo": "2022-2025",
+    "valor": "US$ 42 mil (total no período)",
+    "unidade": null,
+    "fonte": "https://www.trademo.com/companies/sollu-calcados-limited/3568323"
+   }
+  ],
+  "fornecedores_conhecidos": "Epaflex Polyurethanes Spa (Itália) – sistema PU para solado",
+  "por_que_e_prospect": "Fábrica de Franca que importa sistema PU da concorrente italiana Epaflex e também couro wet blue: prospect para Xuchuan e JBS.",
+  "confianca": "média",
+  "fontes": [
+   "https://www.trademo.com/companies/sollu-calcados-limited/3568323"
+  ],
+  "atualiza_existente": false
+ },
+ {
+  "empresa": "FREE WAY ARTEFATOS DE COURO LTDA",
+  "nome_fantasia": null,
+  "pais": "BRASIL",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "calçado geral",
+  "produtos": "Calçados (marca Freeway) com solado PU",
+  "porte": "médio",
+  "ncms_provaveis": [
+   "3907.99",
+   "3909.50",
+   "4104.41",
+   "4107",
+   "3506.91"
+  ],
+  "evidencias": [
+   {
+    "descricao": "POLYURETHANE PREPOLYMER FOR SHOE SOLE, desembarque em Santos",
+    "ncm": "não informado (pré-polímero PU: 3909.50)",
+    "origem": "China",
+    "fornecedor": "Shanghai Huidu",
+    "periodo": "28/09/2023",
+    "valor": "US$ 30,5 mil (2023, total do fornecedor)",
+    "unidade": "24.096 kg",
+    "fonte": "https://www.trademo.com/companies/free-way-artefatos-de-couro-ltda/27661185"
+   },
+   {
+    "descricao": "Importações do fornecedor TFL (produto não visível)",
+    "ncm": "não informado",
+    "origem": "não informado",
+    "fornecedor": "TFL",
+    "periodo": "2023",
+    "valor": "US$ 145 mil (2023)",
+    "unidade": null,
+    "fonte": "https://www.trademo.com/companies/free-way-artefatos-de-couro-ltda/27661185"
+   }
+  ],
+  "fornecedores_conhecidos": "Shanghai Huidu (China) – pré-polímero PU para solado; TFL (US$ 145 mil em 2023)",
+  "por_que_e_prospect": "Importa pré-polímero PU para solado de fornecedor chinês concorrente: prospect direto para o sistema PU Xuchuan.",
+  "confianca": "média",
+  "fontes": [
+   "https://www.trademo.com/companies/free-way-artefatos-de-couro-ltda/27661185"
+  ],
+  "atualiza_existente": false
+ },
+ {
+  "empresa": "PEGADA (razão social não confirmada)",
+  "nome_fantasia": null,
+  "pais": "BRASIL",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "calçado geral",
+  "produtos": "Calçados (Calçados Pegada Nordeste Ltda) com solado PU",
+  "porte": "grande",
+  "ncms_provaveis": [
+   "3907.99",
+   "3909.50",
+   "4104.41",
+   "3921.13"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Polyurethane prepolymer JF 1157 Elastopan – importador Calçados Pegada Nordeste Ltda, desembarque em Santos",
+    "ncm": "400510 (como registrado na Trademo; produto é pré-polímero PU)",
+    "origem": "China (inferido)",
+    "fornecedor": "Zhejiang Huafon New Materials Co Ltd",
+    "periodo": "23/07/2023",
+    "valor": null,
+    "unidade": "28.141 kg",
+    "fonte": "https://www.trademo.com/companies/calcados-pegada-nordeste-ltda/25412319"
+   },
+   {
+    "descricao": "Importações do fornecedor Montelur SA – importador Calçados Pegada Nordeste Ltda",
+    "ncm": "não informado",
+    "origem": "Uruguai",
+    "fornecedor": "Montelur SA",
+    "periodo": "2022",
+    "valor": "US$ 339 mil (2022)",
+    "unidade": null,
+    "fonte": "https://www.trademo.com/companies/calcados-pegada-nordeste-ltda/25412319"
+   }
+  ],
+  "fornecedores_conhecidos": "Zhejiang Huafon New Materials Co Ltd (China) – pré-polímero PU; Montelur SA (Uruguai) – US$ 339 mil em 2022",
+  "por_que_e_prospect": "Compra pré-polímero PU da Huafon (concorrente da Xuchuan) e insumos da Montelur: prospect para sistema PU e componentes Yantai.",
+  "confianca": "média",
+  "fontes": [
+   "https://www.trademo.com/companies/calcados-pegada-nordeste-ltda/25412319"
+  ],
+  "atualiza_existente": true
+ },
+ {
+  "empresa": "DAKOTA NORDESTE S.A.",
+  "nome_fantasia": null,
+  "pais": "BRASIL",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "calçado geral",
+  "produtos": "Calçados femininos (Dakota, Kolosh, Mississipi, Tanara)",
+  "porte": "grande",
+  "ncms_provaveis": [
+   "6406.20",
+   "6406.90",
+   "3921.13",
+   "3907.99"
+  ],
+  "evidencias": [
+   {
+    "descricao": "SOLA PRONTA (NCM 6406) – solados prontos",
+    "ncm": "640620 (6 dígitos, Trademo)",
+    "origem": "China",
+    "fornecedor": "Anhui Chenxin Trading Co Ltd",
+    "periodo": "19/08/2025",
+    "valor": "US$ 2,36 mil",
+    "unidade": "290 kg",
+    "fonte": "https://www.trademo.com/companies/dakota-nordeste-s-a/17068415"
+   }
+  ],
+  "fornecedores_conhecidos": "Anhui Chenxin Trading Co Ltd (China) – solados prontos",
+  "por_que_e_prospect": "Grande fabricante que importa solados prontos da China: prospect para solados Hiper Solados e componentes Yantai.",
+  "confianca": "baixa",
+  "fontes": [
+   "https://www.trademo.com/companies/dakota-nordeste-s-a/17068415"
+  ],
+  "atualiza_existente": false
+ },
+ {
+  "empresa": "CURTUME A P MULLER LTDA",
+  "nome_fantasia": null,
+  "pais": "BRASIL",
+  "cidade": "Portão/RS",
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "curtume",
+  "produtos": "Couro bovino curtido ao vegetal (crust/acabado) para marroquinaria e selaria; exporta aos EUA",
+  "porte": "médio",
+  "ncms_provaveis": [
+   "4104.11",
+   "4104.19",
+   "4104.41",
+   "4107"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Importações do fornecedor UCL Co Pty Ltd (produto não visível)",
+    "ncm": "não informado",
+    "origem": "não informado",
+    "fornecedor": "UCL Co Pty Ltd",
+    "periodo": "2023",
+    "valor": "US$ 131,1 mil (2023)",
+    "unidade": null,
+    "fonte": "https://www.trademo.com/companies/curtume-a-p-muller/25368409"
+   },
+   {
+    "descricao": "Fornecedor de importação listado (químicos para curtume)",
+    "ncm": "não informado",
+    "origem": "não informado",
+    "fornecedor": "Cromogenia Units SA",
+    "periodo": "2023",
+    "valor": null,
+    "unidade": null,
+    "fonte": "https://www.trademo.com/companies/curtume-a-p-muller/25368409"
+   },
+   {
+    "descricao": "Exportação (referência de produto): Brazilian bovine leather, vegetable tanned → Tandy Leather Co (EUA)",
+    "ncm": "410419",
+    "origem": "Brasil",
+    "fornecedor": "Curtume A P Muller (exportador)",
+    "periodo": "13/10/2026",
+    "valor": null,
+    "unidade": "4.643 kg",
+    "fonte": "https://en.52wmb.com/supplier/2188945"
+   }
+  ],
+  "fornecedores_conhecidos": "UCL Co Pty Ltd (US$ 131,1 mil em 2023); Cromogenia Units SA (químicos)",
+  "por_que_e_prospect": "Curtume exportador que compra matéria-prima/insumos no exterior: prospect para couro wet blue/crust JBS.",
+  "confianca": "média",
+  "fontes": [
+   "https://www.trademo.com/companies/curtume-a-p-muller/25368409",
+   "https://en.52wmb.com/supplier/2188945"
+  ],
+  "atualiza_existente": false
+ },
+ {
+  "empresa": "ALPHA INDUSTRIA E COMERCIO LTDA",
+  "nome_fantasia": null,
+  "pais": "BRASIL",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "curtume",
+  "produtos": "Couros (raspa/flor) – processamento e comércio",
+  "porte": "médio",
+  "ncms_provaveis": [
+   "4104.11",
+   "4104.19",
+   "4104.41",
+   "4104.49"
+  ],
+  "evidencias": [
+   {
+    "descricao": "88,000 SQFT COW SPLIT LEATHER (raspa bovina)",
+    "ncm": "410419 (6 dígitos, Trademo)",
+    "origem": "não informado",
+    "fornecedor": "Smooth Enterprise",
+    "periodo": "18/10/2025",
+    "valor": null,
+    "unidade": "22.500 kg",
+    "fonte": "https://www.trademo.com/companies/alpha-industria-comercio-de-couros-ltda/31635713"
+   },
+   {
+    "descricao": "Importações do fornecedor Brother Group Hong Kong Ltd",
+    "ncm": "não informado",
+    "origem": "Hong Kong",
+    "fornecedor": "Brother Group Hong Kong Ltd",
+    "periodo": "2023",
+    "valor": "US$ 95 mil (2023)",
+    "unidade": null,
+    "fonte": "https://www.trademo.com/companies/alpha-industria-comercio-de-couros-ltda/31635713"
+   },
+   {
+    "descricao": "Importações do fornecedor Parpelli Industrial SA",
+    "ncm": "não informado",
+    "origem": "Paraguai",
+    "fornecedor": "Parpelli Industrial SA",
+    "periodo": "2025",
+    "valor": "US$ 26,19 mil (2025); US$ 259,79 mil (2022)",
+    "unidade": null,
+    "fonte": "https://www.trademo.com/companies/alpha-industria-comercio-de-couros-ltda/31635713"
+   }
+  ],
+  "fornecedores_conhecidos": "Smooth Enterprise (raspa bovina, out/2025); Brother Group Hong Kong Ltd (US$ 95 mil 2023); Parpelli Industrial SA (Paraguai)",
+  "por_que_e_prospect": "Importa raspa/couro bovino de vários fornecedores (Paraguai, Ásia): prospect direto para wet blue/crust JBS.",
+  "confianca": "alta",
+  "fontes": [
+   "https://www.trademo.com/companies/alpha-industria-comercio-de-couros-ltda/31635713"
+  ],
+  "atualiza_existente": true
+ },
+ {
+  "empresa": "ROMPLAS INDUSTRIA E COMERCIO DE LAMINADOS PLASTICOS LTDA",
+  "nome_fantasia": null,
+  "pais": "BRASIL",
+  "cidade": "Curitiba/PR",
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "couro sintético/tecido revestido",
+  "produtos": "Laminados plásticos de PVC",
+  "porte": "médio",
+  "ncms_provaveis": [
+   "3921.12",
+   "5603.14",
+   "6005.37"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Dioctyl orthophthalates (plastificante DOP)",
+    "ncm": "291732 (6 dígitos, Trademo)",
+    "origem": "Colômbia (fornecedor)",
+    "fornecedor": "Carboquimica SAS",
+    "periodo": "13/01/2025",
+    "valor": null,
+    "unidade": "118.000 kg",
+    "fonte": "https://www.trademo.com/companies/romplas-industria-e-comercio-de-laminados-plasticos-ltd/25363200"
+   },
+   {
+    "descricao": "Importações do fornecedor (resina PVC)",
+    "ncm": "não informado",
+    "origem": "Colômbia",
+    "fornecedor": "Mexichem Resinas Colombia SAS",
+    "periodo": "2023-2024",
+    "valor": "US$ 845 mil (2024); US$ 315,62 mil (2023)",
+    "unidade": null,
+    "fonte": "https://www.trademo.com/companies/romplas-industria-e-comercio-de-laminados-plasticos-ltd/25363200"
+   },
+   {
+    "descricao": "Importações do fornecedor (resina PVC)",
+    "ncm": "não informado",
+    "origem": "não informado",
+    "fornecedor": "Inovyn",
+    "periodo": "2022-2023",
+    "valor": "US$ 3,25 mi (2023); US$ 863,3 mil (2022)",
+    "unidade": null,
+    "fonte": "https://www.trademo.com/companies/romplas-industria-e-comercio-de-laminados-plasticos-ltd/25363200"
+   }
+  ],
+  "fornecedores_conhecidos": "Inovyn; Mexichem Resinas Colombia SAS; Carboquimica SAS (DOP)",
+  "por_que_e_prospect": "Fabricante de laminados de PVC que importa resina e plastificante: prospect para bases têxteis (não-tecido/malha) e sintético PVC Yantai.",
+  "confianca": "média",
+  "fontes": [
+   "https://www.trademo.com/companies/romplas-industria-e-comercio-de-laminados-plasticos-ltd/25363200"
+  ],
+  "atualiza_existente": false
+ },
+ {
+  "empresa": "H KUNTZLER INDUSTRIA DE CALCADOS LTDA",
+  "nome_fantasia": null,
+  "pais": "BRASIL",
+  "cidade": "Dois Irmãos/RS",
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "calçado geral",
+  "produtos": "Calçados",
+  "porte": "médio",
+  "ncms_provaveis": [
+   "3921.13",
+   "5603.14",
+   "6406.90"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Polyurethane plastic sheets (laminado PU), desembarque registrado via agente CNS Intertrans",
+    "ncm": "392100 (6 dígitos, Trademo)",
+    "origem": "China (país top do perfil)",
+    "fornecedor": "CNS Intertrans (agente de carga)",
+    "periodo": "28/06/2022",
+    "valor": null,
+    "unidade": "5.985 kg",
+    "fonte": "https://www.trademo.com/companies/h-kuntzler-industria-de-calcados-ltda/25373283"
+   }
+  ],
+  "fornecedores_conhecidos": "Laminado PU da China (via agente CNS Intertrans)",
+  "por_que_e_prospect": "Fábrica do Vale dos Sinos que importa laminado PU da China: prospect para microfibra/sintético PU Yantai.",
+  "confianca": "baixa",
+  "fontes": [
+   "https://www.trademo.com/companies/h-kuntzler-industria-de-calcados-ltda/25373283"
+  ],
+  "atualiza_existente": false
+ },
+ {
+  "empresa": "OPANANKEN ANTISTRESS CALCADOS LTDA",
+  "nome_fantasia": null,
+  "pais": "BRASIL",
+  "cidade": "Franca/SP",
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "calçado geral",
+  "produtos": "Calçados de conforto/antiestresse",
+  "porte": "médio",
+  "ncms_provaveis": [
+   "6406.90",
+   "5603.14",
+   "4104.41"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Insoles (palmilhas), desembarque em Santos",
+    "ncm": "não informado (palmilhas: 6406.90)",
+    "origem": "Espanha (país top do perfil)",
+    "fornecedor": null,
+    "periodo": "01/04/2022",
+    "valor": null,
+    "unidade": "3.237 kg",
+    "fonte": "https://www.trademo.com/companies/opananken-antistress-calcados-ltda/25413786"
+   }
+  ],
+  "fornecedores_conhecidos": null,
+  "por_que_e_prospect": "Fábrica de Franca que importa palmilhas: prospect para palmilhas/não-tecido Yantai e couro JBS.",
+  "confianca": "baixa",
+  "fontes": [
+   "https://www.trademo.com/companies/opananken-antistress-calcados-ltda/25413786"
+  ],
+  "atualiza_existente": false
+ },
+ {
+  "empresa": "CALCADOS MARTE LTDA",
+  "nome_fantasia": null,
+  "pais": "BRASIL",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "calçado geral",
+  "produtos": "Calçados",
+  "porte": "médio",
+  "ncms_provaveis": [
+   "6406.90",
+   "3921.13",
+   "5603.14"
+  ],
+  "evidencias": [
+   {
+    "descricao": "FOOTWEAR CABEDAIS UTILIZADOS NA FABRICACAO DE CALCADOS (cabedais), desembarque em Navegantes/SC via agente CNS Intertrans",
+    "ncm": "640600 (6 dígitos, Trademo)",
+    "origem": "China/Hong Kong (países top do perfil)",
+    "fornecedor": "CNS Intertrans (agente de carga)",
+    "periodo": "27/09/2023",
+    "valor": null,
+    "unidade": "6.258 kg",
+    "fonte": "https://www.trademo.com/companies/calcados-marte-limited/17591028"
+   }
+  ],
+  "fornecedores_conhecidos": "Cabedais da China/Hong Kong (via agente CNS Intertrans)",
+  "por_que_e_prospect": "Importa partes de calçado (cabedais) da Ásia: prospect para componentes 6406.90 e sintéticos Yantai.",
+  "confianca": "baixa",
+  "fontes": [
+   "https://www.trademo.com/companies/calcados-marte-limited/17591028"
+  ],
+  "atualiza_existente": false
+ }
+]

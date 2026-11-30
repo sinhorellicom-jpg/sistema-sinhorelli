@@ -1,0 +1,891 @@
+[
+ {
+  "empresa": "ABOUT LEATHER SAS",
+  "nome_fantasia": null,
+  "pais": "COLOMBIA",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "marroquinaria/estofados",
+  "produtos": "Importa couro acabado (m2) da Gruppo Mastrotto (Itália); atividade exata não confirmada (provável marroquinaria/estofamento)",
+  "porte": null,
+  "ncms_provaveis": [
+   "4107"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Couro importado em m2 (NCM não mostrada na fonte) — 4 linhas em ago/2026 (20,34 a 49,54 m2)",
+    "ncm": null,
+    "origem": "Itália",
+    "fornecedor": "Gruppo Mastrotto SPA",
+    "periodo": "14/08/2026–18/08/2026",
+    "valor": null,
+    "unidade": "m2",
+    "fonte": "https://www.importgenius.com/colombia/importers/about-leather-sas"
+   }
+  ],
+  "fornecedores_conhecidos": "Gruppo Mastrotto SPA (Itália)",
+  "por_que_e_prospect": "Compra couro acabado importado da Itália em 2026 — pode ser abordada com couro acabado JBS.",
+  "confianca": "média",
+  "fontes": [
+   "https://www.importgenius.com/colombia/importers/about-leather-sas"
+  ],
+  "atualiza_existente": false
+ },
+ {
+  "empresa": "MARQUILLAS Y ACCS",
+  "nome_fantasia": null,
+  "pais": "COLOMBIA",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "distribuidor de insumos",
+  "produtos": "Marquillas/acessórios; importa laminado sintético (3921.90) da China",
+  "porte": null,
+  "ncms_provaveis": [
+   "3921.90",
+   "3921.13"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Laminado plástico/sintético (NCM 3921.90.90.00)",
+    "ncm": "3921.90",
+    "origem": "China",
+    "fornecedor": "ZHEJIANG SUNENEW SYNTHETIC LEATHER CO.LTD.",
+    "periodo": "02/06/2026",
+    "valor": "9091.5",
+    "unidade": "623 kg",
+    "fonte": "https://en.52wmb.com/supplier/8276013"
+   }
+  ],
+  "fornecedores_conhecidos": "ZHEJIANG SUNENEW SYNTHETIC LEATHER CO.LTD. (China)",
+  "por_que_e_prospect": "Importa sintético chinês concorrente da Yantai (3921.90) em 2026.",
+  "confianca": "alta",
+  "fontes": [
+   "https://en.52wmb.com/supplier/8276013"
+  ],
+  "atualiza_existente": false
+ },
+ {
+  "empresa": "Parabor Colombia SAS",
+  "nome_fantasia": null,
+  "pais": "COLOMBIA",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "adesivos/químicos",
+  "produtos": "Distribuição de químicos/adesivos; importa PU 3909.50 da Coim USA",
+  "porte": null,
+  "ncms_provaveis": [
+   "3909.50",
+   "3506.91"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Poliuretano em forma primária (3909.50)",
+    "ncm": "3909.50",
+    "origem": "EUA",
+    "fornecedor": "Coim USA Inc",
+    "periodo": "26/08/2026",
+    "valor": "3516.67",
+    "unidade": "449.06 KG",
+    "fonte": "https://www.importgenius.com/colombia/suppliers/coim-usa-inc"
+   }
+  ],
+  "fornecedores_conhecidos": "Coim USA Inc (EUA)",
+  "por_que_e_prospect": "Compra PU 3909.50 (linha Xuchuan/Miracll) e é canal de químicos para calçado.",
+  "confianca": "alta",
+  "fontes": [
+   "https://www.importgenius.com/colombia/suppliers/coim-usa-inc"
+  ],
+  "atualiza_existente": false
+ },
+ {
+  "empresa": "Confecciones Recreativas Fibran Cia. Ltda",
+  "nome_fantasia": null,
+  "pais": "EQUADOR",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "adesivos/químicos",
+  "produtos": "Confecções; importa PU 3909.50 da Bostik Mexicana (uso exato não confirmado)",
+  "porte": null,
+  "ncms_provaveis": [
+   "3909.50"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Poliuretano 3909.50",
+    "ncm": "3909.50",
+    "origem": "México",
+    "fornecedor": "Bostik Mexicana SA de CV",
+    "periodo": "21/05/2026",
+    "valor": "5915.14",
+    "unidade": "428 KILOGRAMO BRUTO",
+    "fonte": "https://www.importgenius.com/ecuador/suppliers/bostik-mexicana-s-a-de-cv"
+   }
+  ],
+  "fornecedores_conhecidos": "Bostik Mexicana SA de CV (México)",
+  "por_que_e_prospect": "Comprador de 3909.50 em 2026; volume pequeno, prospect secundário.",
+  "confianca": "média",
+  "fontes": [
+   "https://www.importgenius.com/ecuador/suppliers/bostik-mexicana-s-a-de-cv"
+  ],
+  "atualiza_existente": false
+ },
+ {
+  "empresa": "MINGO MATAILO WILSON LEONARDO",
+  "nome_fantasia": null,
+  "pais": "EQUADOR",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "distribuidor de insumos",
+  "produtos": "Pessoa física importadora de lâminas plásticas celulares (3921.19.90) da China, provável insumo para calçado",
+  "porte": null,
+  "ncms_provaveis": [
+   "3921.13",
+   "3921.90"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Lâminas plásticas 3921.19.90 — 11 linhas no mesmo dia (5 a 1203 kg), ex.: 1203 kg = 4266.15",
+    "ncm": "3921.19.90",
+    "origem": "China",
+    "fornecedor": "Xiamen Besttone Imp&export Co.ltd.",
+    "periodo": "15/10/2026",
+    "valor": "4266.15",
+    "unidade": "1203 kg",
+    "fonte": "https://en.52wmb.com/supplier/34029316"
+   }
+  ],
+  "fornecedores_conhecidos": "Xiamen Besttone Imp&export Co.ltd. (China)",
+  "por_que_e_prospect": "Importa regularmente lâminas plásticas da China — pode comprar sintético PU/PVC e contraforte da Yantai.",
+  "confianca": "alta",
+  "fontes": [
+   "https://en.52wmb.com/supplier/34029316"
+  ],
+  "atualiza_existente": false
+ },
+ {
+  "empresa": "MORGROUP CIA. LTDA",
+  "nome_fantasia": null,
+  "pais": "EQUADOR",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "adesivos/químicos",
+  "produtos": "Importa adesivo da Artecola (Brasil)",
+  "porte": null,
+  "ncms_provaveis": [
+   "3506.91"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Adesivo 3506.91",
+    "ncm": "3506.91",
+    "origem": "Brasil",
+    "fornecedor": "ARTECOLA QUIMICA S A",
+    "periodo": "12/08/2026",
+    "valor": "480.63",
+    "unidade": "79 KILOGRAMO BRUTO",
+    "fonte": "https://www.importgenius.com/ecuador/suppliers/artecola-quimica-s-a"
+   }
+  ],
+  "fornecedores_conhecidos": "ARTECOLA QUIMICA S A (Brasil)",
+  "por_que_e_prospect": "Compra adesivo brasileiro concorrente da BIQ.",
+  "confianca": "alta",
+  "fontes": [
+   "https://www.importgenius.com/ecuador/suppliers/artecola-quimica-s-a"
+  ],
+  "atualiza_existente": false
+ },
+ {
+  "empresa": "INDUBRAS ECUADOR S.A.",
+  "nome_fantasia": null,
+  "pais": "EQUADOR",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "adesivos/químicos",
+  "produtos": "Importa PU 3909.50 da Morchem",
+  "porte": null,
+  "ncms_provaveis": [
+   "3909.50"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Poliuretano 3909.50",
+    "ncm": "3909.50",
+    "origem": null,
+    "fornecedor": "morchem sa",
+    "periodo": "26/01/2026",
+    "valor": null,
+    "unidade": "2700 kg",
+    "fonte": "https://www.trademo.com/companies/indubras-ecuador-s-a/27979443"
+   }
+  ],
+  "fornecedores_conhecidos": "Morchem SA",
+  "por_que_e_prospect": "Compra PU 3909.50 em 2026 (concorrente Morchem).",
+  "confianca": "alta",
+  "fontes": [
+   "https://www.trademo.com/companies/indubras-ecuador-s-a/27979443"
+  ],
+  "atualiza_existente": false
+ },
+ {
+  "empresa": "LEAR MEXICAN TRIM OPERATIONS S. DE R.L. DE C.V.",
+  "nome_fantasia": null,
+  "pais": "MEXICO",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "marroquinaria/estofados",
+  "produtos": "Revestimento automotivo (grupo Lear); importa couro do curtume argentino Arlei",
+  "porte": "grande",
+  "ncms_provaveis": [
+   "4107",
+   "4104.41"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Couro (NCM não mostrada)",
+    "ncm": null,
+    "origem": "Argentina",
+    "fornecedor": "CURTIEMBRE ARLEI S.A.",
+    "periodo": "09/04/2026",
+    "valor": null,
+    "unidade": "1712 kg",
+    "fonte": "https://www.importinfo.com/curtiembre-arlei-s-a"
+   }
+  ],
+  "fornecedores_conhecidos": "CURTIEMBRE ARLEI S.A. (Argentina)",
+  "por_que_e_prospect": "Entidade do grupo Lear diferente da Lear Mexican Seating; compra couro argentino em 2026.",
+  "confianca": "alta",
+  "fontes": [
+   "https://www.importinfo.com/curtiembre-arlei-s-a"
+  ],
+  "atualiza_existente": false
+ },
+ {
+  "empresa": "MAXIMA DIMENSION SA DE CV",
+  "nome_fantasia": "maxima dimensionsa de cv (grafia da fonte)",
+  "pais": "MEXICO",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "solados",
+  "produtos": "Importa poliol poliéster 3907.99.10 da China (provável sistema PU)",
+  "porte": null,
+  "ncms_provaveis": [
+   "3907.99",
+   "3909.50"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Poliéster 3907.99.10",
+    "ncm": "3907.99",
+    "origem": "China",
+    "fornecedor": "shanghai yadong chemical co.ltd.",
+    "periodo": "02/09/2026",
+    "valor": "40500.02",
+    "unidade": "26400 kg (peso)",
+    "fonte": "https://en.52wmb.com/buyer/10196049"
+   }
+  ],
+  "fornecedores_conhecidos": "shanghai yadong chemical co.ltd. (China)",
+  "por_que_e_prospect": "Compra 26 t de poliol poliéster chinês em 2026 — mesmo produto da Xuchuan.",
+  "confianca": "alta",
+  "fontes": [
+   "https://en.52wmb.com/buyer/10196049"
+  ],
+  "atualiza_existente": false
+ },
+ {
+  "empresa": "TENERIA COMPANY SA DE CV",
+  "nome_fantasia": null,
+  "pais": "MEXICO",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "curtume",
+  "produtos": "Curtume; importa extrato de quebracho da Argentina",
+  "porte": null,
+  "ncms_provaveis": [
+   "4104.11",
+   "4104.19"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Extrato de quebracho atomizado UNITAN ATO (32011001) — insumo de curtume, não NCM da tabela",
+    "ncm": "3201.10",
+    "origem": "Argentina",
+    "fornecedor": "kilmecor s a",
+    "periodo": "30/09/2026",
+    "valor": "72449.98",
+    "unidade": "26040kg",
+    "fonte": "https://en.52wmb.com/supplier/62874185"
+   }
+  ],
+  "fornecedores_conhecidos": "Kilmecor S.A. (Argentina) — tanino",
+  "por_que_e_prospect": "Curtume ativo em 2026 que importa insumos; potencial para wet blue/crust JBS.",
+  "confianca": "média",
+  "fontes": [
+   "https://en.52wmb.com/supplier/62874185"
+  ],
+  "atualiza_existente": false
+ },
+ {
+  "empresa": "CUEROS Y TANINOS S.A. DE C.V.",
+  "nome_fantasia": null,
+  "pais": "MEXICO",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "curtume",
+  "produtos": "Curtume/taninos; importa extrato de quebracho da Argentina",
+  "porte": null,
+  "ncms_provaveis": [
+   "4104.11",
+   "4104.19"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Extrato de quebracho (32011001) — não NCM da tabela",
+    "ncm": "3201.10",
+    "origem": "Argentina",
+    "fornecedor": "kilmecor s a",
+    "periodo": "29/09/2026",
+    "valor": "67495.19",
+    "unidade": "24800kg",
+    "fonte": "https://en.52wmb.com/supplier/62874185"
+   }
+  ],
+  "fornecedores_conhecidos": "Kilmecor S.A. (Argentina) — tanino",
+  "por_que_e_prospect": "Curtume que importa insumos argentinos em 2026; prospect para wet blue.",
+  "confianca": "média",
+  "fontes": [
+   "https://en.52wmb.com/supplier/62874185"
+  ],
+  "atualiza_existente": false
+ },
+ {
+  "empresa": "CALZADOS SANDAK S.A. DE C.V.",
+  "nome_fantasia": null,
+  "pais": "MEXICO",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "calçado de segurança",
+  "produtos": "Fabricante de calçado de segurança com biqueira de aço e botas PVC (fornece Bata Chile)",
+  "porte": null,
+  "ncms_provaveis": [
+   "6406.90",
+   "3921.13",
+   "5603.14",
+   "5901.90",
+   "3506.91",
+   "6406.20"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Exporta CALZADO CON PUNTERA METALICA para Bata Chile (64011001) — mostra produção de calçado de segurança, não importação",
+    "ncm": "6401.10",
+    "origem": "México",
+    "fornecedor": null,
+    "periodo": "25/09/2026",
+    "valor": "23259.49",
+    "unidade": "10815.75kg (BL)",
+    "fonte": "https://en.52wmb.com/buyer/35201663"
+   }
+  ],
+  "fornecedores_conhecidos": null,
+  "por_que_e_prospect": "Fábrica de bota de segurança/PVC ativa em 2026 — usa biqueira, palmilha, sintético e adesivo.",
+  "confianca": "média",
+  "fontes": [
+   "https://en.52wmb.com/buyer/35201663",
+   "https://en.52wmb.com/supplier/20169431"
+  ],
+  "atualiza_existente": false
+ },
+ {
+  "empresa": "ALIANCA TEXTIL SAC",
+  "nome_fantasia": null,
+  "pais": "PERU",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "distribuidor de insumos",
+  "produtos": "Importa não-tecido 5603.12/5603.13 da PF Group",
+  "porte": null,
+  "ncms_provaveis": [
+   "5603.14"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Não-tecido 5603.13.00",
+    "ncm": "5603.13",
+    "origem": null,
+    "fornecedor": "PF GROUP S.A.",
+    "periodo": "26/10/2026",
+    "valor": "9498.6",
+    "unidade": "4860 kg",
+    "fonte": "https://en.52wmb.com/supplier/8346704"
+   },
+   {
+    "descricao": "Não-tecido 5603.12.90",
+    "ncm": "5603.12",
+    "origem": null,
+    "fornecedor": "PF GROUP S.A.",
+    "periodo": "26/10/2026",
+    "valor": "7106.4",
+    "unidade": "3640 kg",
+    "fonte": "https://en.52wmb.com/supplier/8346704"
+   }
+  ],
+  "fornecedores_conhecidos": "PF GROUP S.A.",
+  "por_que_e_prospect": "Compra não-tecido (5603) em volume em 2026 — produto que a Yantai oferece.",
+  "confianca": "alta",
+  "fontes": [
+   "https://en.52wmb.com/supplier/8346704"
+  ],
+  "atualiza_existente": false
+ },
+ {
+  "empresa": "EXPOPIELES S.A.C.",
+  "nome_fantasia": null,
+  "pais": "PERU",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "curtume",
+  "produtos": "Couros; foi comprador da La Hispano Argentina Curtiembre",
+  "porte": null,
+  "ncms_provaveis": [
+   "4104.11",
+   "4104.41",
+   "4107"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Comprador da S.A. La Hispano Argentina Curtiembre y Charolería (57 transações; última em 2018)",
+    "ncm": null,
+    "origem": "Argentina",
+    "fornecedor": "sa la hispano argentina curtiembre y charoleria",
+    "periodo": "2018 (última)",
+    "valor": null,
+    "unidade": null,
+    "fonte": "https://en.52wmb.com/supplier/8778772"
+   }
+  ],
+  "fornecedores_conhecidos": "S.A. La Hispano Argentina Curtiembre y Charolería",
+  "por_que_e_prospect": "Já comprou couro argentino; registro antigo, precisa confirmar se segue ativo.",
+  "confianca": "baixa",
+  "fontes": [
+   "https://en.52wmb.com/supplier/8778772"
+  ],
+  "atualiza_existente": false
+ },
+ {
+  "empresa": "BACUER S.A.",
+  "nome_fantasia": null,
+  "pais": "ARGENTINA",
+  "cidade": "Boulogne, Buenos Aires",
+  "id_fiscal": "CUIT 30-62343192-0",
+  "site": "http://www.bacuer.com",
+  "contato": null,
+  "segmento": "distribuidor de insumos",
+  "produtos": "Trader de couro bovino (LWG Trader certificado desde 03/2025): raspa e flor wet blue, flor crust, full substance; inscrita como importadora",
+  "porte": null,
+  "ncms_provaveis": [
+   "4104.11",
+   "4104.19",
+   "4104.41"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Certificação LWG como Trader (couro bovino tanned/crust), válida até 22/03/2027",
+    "ncm": null,
+    "origem": "Argentina",
+    "fornecedor": null,
+    "periodo": "2025-2027",
+    "valor": null,
+    "unidade": null,
+    "fonte": "https://www.leatherworkinggroup.com/get-involved/our-community/certified-suppliers/bacuer-sa"
+   },
+   {
+    "descricao": "Ficha cadastral marca 'Importador' (1 despacho, 1 país; sem detalhe)",
+    "ncm": null,
+    "origem": null,
+    "fornecedor": null,
+    "periodo": "até 2026",
+    "valor": null,
+    "unidade": null,
+    "fonte": "https://indicadores.ar/empresa/30623431920"
+   }
+  ],
+  "fornecedores_conhecidos": null,
+  "por_que_e_prospect": "Trader de wet blue/crust com selo LWG — pode comprar/revender couro JBS.",
+  "confianca": "média",
+  "fontes": [
+   "https://www.leatherworkinggroup.com/get-involved/our-community/certified-suppliers/bacuer-sa",
+   "https://indicadores.ar/empresa/30623431920",
+   "https://www.veritradecorp.com/en/argentina/imports-y-exports-bacuer-s-a/cuit-3062343192"
+  ],
+  "atualiza_existente": false
+ },
+ {
+  "empresa": "EMILIO ALAL S.A.C.I.F.I.",
+  "nome_fantasia": null,
+  "pais": "ARGENTINA",
+  "cidade": "Reconquista, Santa Fe",
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "curtume",
+  "produtos": "Curtume em Reconquista (Santa Fe); exporta crust 4104.41 e couro 4107.91 para EUA",
+  "porte": null,
+  "ncms_provaveis": [
+   "4104.11",
+   "4104.41",
+   "4107"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Exporta Bovine Leather HS 4104.41.30 (lado exportador — mostra que processa crust)",
+    "ncm": "4104.41",
+    "origem": "Argentina",
+    "fornecedor": null,
+    "periodo": "25/02/2025",
+    "valor": null,
+    "unidade": "3,059 kg",
+    "fonte": "https://www.importgenius.com/suppliers/emilio-alal-sacifi"
+   },
+   {
+    "descricao": "Exporta bovine leather (sem HS)",
+    "ncm": null,
+    "origem": "Argentina",
+    "fornecedor": null,
+    "periodo": "16/12/2025",
+    "valor": null,
+    "unidade": "2,283 kg",
+    "fonte": "https://www.importgenius.com/suppliers/emilio-alal-sacifi"
+   }
+  ],
+  "fornecedores_conhecidos": null,
+  "por_que_e_prospect": "Curtume exportador ativo 2024–2025 — pode complementar matéria-prima com wet blue JBS.",
+  "confianca": "média",
+  "fontes": [
+   "https://www.importgenius.com/suppliers/emilio-alal-sacifi"
+  ],
+  "atualiza_existente": false
+ },
+ {
+  "empresa": "CURTARSA CURTIEMBRE ARGENTINA SAIC",
+  "nome_fantasia": null,
+  "pais": "ARGENTINA",
+  "cidade": "Villa Flandria, Buenos Aires",
+  "id_fiscal": "CUIT 30-51707820-0",
+  "site": null,
+  "contato": null,
+  "segmento": "curtume",
+  "produtos": "Curtido e terminação de couros (CIIU 151100); inscrita como exportadora",
+  "porte": null,
+  "ncms_provaveis": [
+   "4104.11",
+   "4104.41",
+   "4107"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Cadastro ARCA: atividade curtume, exportadora registrada",
+    "ncm": null,
+    "origem": "Argentina",
+    "fornecedor": null,
+    "periodo": "2026",
+    "valor": null,
+    "unidade": null,
+    "fonte": "https://indicadores.ar/empresa/30517078200"
+   }
+  ],
+  "fornecedores_conhecidos": null,
+  "por_que_e_prospect": "Curtume exportador ativo — prospect para wet blue/crust.",
+  "confianca": "média",
+  "fontes": [
+   "https://indicadores.ar/empresa/30517078200"
+  ],
+  "atualiza_existente": false
+ },
+ {
+  "empresa": "CURTIEMBRE TORRES HNOS. S.A.",
+  "nome_fantasia": null,
+  "pais": "ARGENTINA",
+  "cidade": "Valentín Alsina, Buenos Aires",
+  "id_fiscal": "CUIT 30-71112470-1",
+  "site": null,
+  "contato": null,
+  "segmento": "curtume",
+  "produtos": "Curtido e terminação de couros (CIIU 151100)",
+  "porte": null,
+  "ncms_provaveis": [
+   "4104.11",
+   "4104.19"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Cadastro ARCA: atividade curtume desde 11/2013 (sem dados de comércio exterior)",
+    "ncm": null,
+    "origem": "Argentina",
+    "fornecedor": null,
+    "periodo": "2013-2026",
+    "valor": null,
+    "unidade": null,
+    "fonte": "https://indicadores.ar/empresa/30711124701"
+   }
+  ],
+  "fornecedores_conhecidos": null,
+  "por_que_e_prospect": "Curtume de Valentín Alsina (polo curtidor) — prospect para wet blue.",
+  "confianca": "baixa",
+  "fontes": [
+   "https://indicadores.ar/empresa/30711124701"
+  ],
+  "atualiza_existente": false
+ },
+ {
+  "empresa": "COMERCIAL HECTOR CARRASCO Y CIA",
+  "nome_fantasia": null,
+  "pais": "CHILE",
+  "cidade": null,
+  "id_fiscal": "RUT 78111260 (sem DV, conforme URL Veritrade)",
+  "site": null,
+  "contato": null,
+  "segmento": "distribuidor de insumos",
+  "produtos": "Distribuidor de couro para pequenos fabricantes (importador de couro acabado)",
+  "porte": null,
+  "ncms_provaveis": [
+   "4107",
+   "4104.41"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Pesquisa de mercado (2017, dados 2016): importador/distribuidor de couro acabado",
+    "ncm": null,
+    "origem": null,
+    "fornecedor": null,
+    "periodo": "2016",
+    "valor": null,
+    "unidade": null,
+    "fonte": "https://www.indianembassysantiago.gov.in/pdf/LEATHER%20AND%20LEATHER%20PRODUCT%20MARKET%20SURVEY.pdf"
+   },
+   {
+    "descricao": "Perfil de importador na Veritrade (página não abriu; só o título do resultado de busca)",
+    "ncm": null,
+    "origem": null,
+    "fornecedor": null,
+    "periodo": "n/d",
+    "valor": null,
+    "unidade": null,
+    "fonte": "https://www.veritradecorp.com/en/chile/imports-y-exports-comercial-hector-carrasco-y-co/rut-78111260"
+   }
+  ],
+  "fornecedores_conhecidos": null,
+  "por_que_e_prospect": "Distribuidor de couro acabado para fabricantes chilenos — canal para couro JBS.",
+  "confianca": "baixa",
+  "fontes": [
+   "https://www.indianembassysantiago.gov.in/pdf/LEATHER%20AND%20LEATHER%20PRODUCT%20MARKET%20SURVEY.pdf",
+   "https://www.veritradecorp.com/en/chile/imports-y-exports-comercial-hector-carrasco-y-co/rut-78111260"
+  ],
+  "atualiza_existente": false
+ },
+ {
+  "empresa": "JUAN BATARSE Y COMPAÑIA LTDA.",
+  "nome_fantasia": null,
+  "pais": "CHILE",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "distribuidor de insumos",
+  "produtos": "Importador de couro (nome fantasia provável CUEROBAT, San Miguel — não confirmado)",
+  "porte": null,
+  "ncms_provaveis": [
+   "4107"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Pesquisa de mercado (2017, dados 2016): importador de couro acabado",
+    "ncm": null,
+    "origem": null,
+    "fornecedor": null,
+    "periodo": "2016",
+    "valor": null,
+    "unidade": null,
+    "fonte": "https://www.indianembassysantiago.gov.in/pdf/LEATHER%20AND%20LEATHER%20PRODUCT%20MARKET%20SURVEY.pdf"
+   }
+  ],
+  "fornecedores_conhecidos": null,
+  "por_que_e_prospect": "Importador de couro acabado no Chile.",
+  "confianca": "baixa",
+  "fontes": [
+   "https://www.indianembassysantiago.gov.in/pdf/LEATHER%20AND%20LEATHER%20PRODUCT%20MARKET%20SURVEY.pdf",
+   "https://www.guiasenior.com/directorio/empresas/77497/juan-batarse-ltda.htm"
+  ],
+  "atualiza_existente": false
+ },
+ {
+  "empresa": "CALZADOS GINO S.A.",
+  "nome_fantasia": null,
+  "pais": "CHILE",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "calçado geral",
+  "produtos": "Fabricante de calçado; segundo a pesquisa, provável maior importador de couro acabado do Chile (não confirmado)",
+  "porte": null,
+  "ncms_provaveis": [
+   "4107",
+   "6406.20",
+   "3506.91"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Pesquisa de mercado (2017, dados 2016): fabricante de calçado; provável maior importador de couro acabado",
+    "ncm": null,
+    "origem": null,
+    "fornecedor": null,
+    "periodo": "2016",
+    "valor": null,
+    "unidade": null,
+    "fonte": "https://www.indianembassysantiago.gov.in/pdf/LEATHER%20AND%20LEATHER%20PRODUCT%20MARKET%20SURVEY.pdf"
+   }
+  ],
+  "fornecedores_conhecidos": null,
+  "por_que_e_prospect": "Fabricante chileno de calçado que importa couro acabado.",
+  "confianca": "baixa",
+  "fontes": [
+   "https://www.indianembassysantiago.gov.in/pdf/LEATHER%20AND%20LEATHER%20PRODUCT%20MARKET%20SURVEY.pdf"
+  ],
+  "atualiza_existente": false
+ },
+ {
+  "empresa": "MANUFACTURA DE CALZADOS SAN MIGUEL",
+  "nome_fantasia": null,
+  "pais": "CHILE",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "calçado geral",
+  "produtos": "Fabricante de calçado que importa couro acabado",
+  "porte": null,
+  "ncms_provaveis": [
+   "4107",
+   "6406.20",
+   "3506.91"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Pesquisa de mercado (2017, dados 2016): fabricante de calçado importador de couro acabado",
+    "ncm": null,
+    "origem": null,
+    "fornecedor": null,
+    "periodo": "2016",
+    "valor": null,
+    "unidade": null,
+    "fonte": "https://www.indianembassysantiago.gov.in/pdf/LEATHER%20AND%20LEATHER%20PRODUCT%20MARKET%20SURVEY.pdf"
+   }
+  ],
+  "fornecedores_conhecidos": null,
+  "por_que_e_prospect": "Fabricante chileno que compra couro importado.",
+  "confianca": "baixa",
+  "fontes": [
+   "https://www.indianembassysantiago.gov.in/pdf/LEATHER%20AND%20LEATHER%20PRODUCT%20MARKET%20SURVEY.pdf"
+  ],
+  "atualiza_existente": false
+ },
+ {
+  "empresa": "COLCHONES ROSEN S.A.I.C.",
+  "nome_fantasia": null,
+  "pais": "CHILE",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "marroquinaria/estofados",
+  "produtos": "Fabricante de colchões e móveis; importava couro acabado",
+  "porte": "grande",
+  "ncms_provaveis": [
+   "4107",
+   "3921.13"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Pesquisa de mercado (2017, dados 2016): fabricante de móveis importador de couro acabado",
+    "ncm": null,
+    "origem": null,
+    "fornecedor": null,
+    "periodo": "2016",
+    "valor": null,
+    "unidade": null,
+    "fonte": "https://www.indianembassysantiago.gov.in/pdf/LEATHER%20AND%20LEATHER%20PRODUCT%20MARKET%20SURVEY.pdf"
+   }
+  ],
+  "fornecedores_conhecidos": null,
+  "por_que_e_prospect": "Fabricante grande de móveis estofados — couro acabado e sintético PU.",
+  "confianca": "baixa",
+  "fontes": [
+   "https://www.indianembassysantiago.gov.in/pdf/LEATHER%20AND%20LEATHER%20PRODUCT%20MARKET%20SURVEY.pdf"
+  ],
+  "atualiza_existente": false
+ },
+ {
+  "empresa": "LAMINADORA TEXTIL S.A.",
+  "nome_fantasia": null,
+  "pais": "CHILE",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "couro sintético/tecido revestido",
+  "produtos": "Importador de couro (segundo pesquisa); nome indica laminação têxtil",
+  "porte": null,
+  "ncms_provaveis": [
+   "4107",
+   "3921.13"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Pesquisa de mercado (2017, dados 2016): importador de couro acabado",
+    "ncm": null,
+    "origem": null,
+    "fornecedor": null,
+    "periodo": "2016",
+    "valor": null,
+    "unidade": null,
+    "fonte": "https://www.indianembassysantiago.gov.in/pdf/LEATHER%20AND%20LEATHER%20PRODUCT%20MARKET%20SURVEY.pdf"
+   }
+  ],
+  "fornecedores_conhecidos": null,
+  "por_que_e_prospect": "Laminadora/importadora de couro — possível comprador de couro e sintético.",
+  "confianca": "baixa",
+  "fontes": [
+   "https://www.indianembassysantiago.gov.in/pdf/LEATHER%20AND%20LEATHER%20PRODUCT%20MARKET%20SURVEY.pdf"
+  ],
+  "atualiza_existente": false
+ }
+]
