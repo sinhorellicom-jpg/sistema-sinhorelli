@@ -1,0 +1,718 @@
+[
+ {
+  "empresa": "CURTIDURIA TUNGURAHUA S.A.",
+  "nome_fantasia": null,
+  "pais": "EQUADOR",
+  "cidade": "Ambato",
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "curtume",
+  "produtos": "Curtume (couro acabado, wet blue/crust); nosso cliente (JBS BR/AR)",
+  "porte": "médio",
+  "ncms_provaveis": [
+   "4104.11",
+   "4104.41",
+   "4107"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Couro bovino acabado (Cow Finished Leather), 4 caixas, 3.543 kg — origem Turquia (Gebze); CONCORRENTE de couro acabado",
+    "ncm": "4107.11",
+    "origem": "Turquia",
+    "fornecedor": "BIRGI BIRLESIK GIYIM IHRACATCILAR D",
+    "periodo": "04/07/2024",
+    "valor": null,
+    "unidade": "3.543 kg",
+    "fonte": "https://www.importgenius.com/importers/curtiduria-tungurahua-s-a"
+   },
+   {
+    "descricao": "Preparações lubrificantes/engraxantes e taninos sintéticos para couro (3403.91, 3202.10, 3202.90, 3403.11)",
+    "ncm": "3403.91",
+    "origem": "Holanda",
+    "fornecedor": "SMIT & ZOON (Handelmaatschappij A. Smit & Zoon B.V.)",
+    "periodo": "26/03/2019 a 11/10/2019",
+    "valor": null,
+    "unidade": "10.334–14.887 kg por embarque",
+    "fonte": "https://www.importgenius.com/importers/curtiduria-tungurahua-s-a"
+   },
+   {
+    "descricao": "Produtos para tratamento do couro",
+    "ncm": "3202.90",
+    "origem": "Espanha",
+    "fornecedor": "TRUMPLER ESPAÑOLA S.A.",
+    "periodo": "19/03/2021",
+    "valor": null,
+    "unidade": "17.379 kg",
+    "fonte": "https://www.importgenius.com/importers/curtiduria-tungurahua-s-a"
+   }
+  ],
+  "fornecedores_conhecidos": "BIRGI BIRLESIK GIYIM IHRACATCILAR D (Turquia, couro acabado 4107); Smit & Zoon (Holanda, químicos); Trumpler Española (Espanha, químicos)",
+  "por_que_e_prospect": "Nosso cliente comprou couro bovino acabado da Turquia em 2024 — espaço para oferecer couro acabado/crust JBS.",
+  "confianca": "alta",
+  "fontes": [
+   "https://www.importgenius.com/importers/curtiduria-tungurahua-s-a"
+  ],
+  "atualiza_existente": true
+ },
+ {
+  "empresa": "RUBBERSHOES INDUSTRIAL CIA. LTDA.",
+  "nome_fantasia": null,
+  "pais": "EQUADOR",
+  "cidade": "Ambato (Tungurahua)",
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "solados",
+  "produtos": "Solados e calçado de borracha/PVC",
+  "porte": "médio",
+  "ncms_provaveis": [
+   "3921.12",
+   "3909.50",
+   "8480.71",
+   "3506.91",
+   "3814.00"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Borracha sintética estireno-butadieno SBR (E1502, P3350), 19 volumes",
+    "ncm": "4002.19",
+    "origem": "México",
+    "fornecedor": "INDUSTRIAS NEGROMEX, S.A. DE C.V",
+    "periodo": "28/03/2022",
+    "valor": null,
+    "unidade": "23.772 kg",
+    "fonte": "https://www.importgenius.com/importers/rubber-shoes-industrial-cia-ltda"
+   },
+   {
+    "descricao": "Borracha sintética SBR (E1502, E3651) — 7 embarques totais, 147.427 kg do fornecedor",
+    "ncm": "4002.19",
+    "origem": "México",
+    "fornecedor": "INDUSTRIAS NEGROMEX, S.A. DE C.V",
+    "periodo": "06/07/2020 a 12/11/2020",
+    "valor": null,
+    "unidade": "22.779 kg",
+    "fonte": "https://www.importgenius.com/importers/rubber-shoes-industrial-cia-ltda"
+   },
+   {
+    "descricao": "Borracha sintética SBR KER 1502 (origem Polônia)",
+    "ncm": "4002.19",
+    "origem": "Polônia",
+    "fornecedor": "SYNTHOS DWORY 7 SP. Z O.O. SP. J.",
+    "periodo": "03/10/2019 a 15/02/2020",
+    "valor": null,
+    "unidade": "49.240 kg (2 embarques)",
+    "fonte": "https://www.importgenius.com/importers/rubber-shoes-industrial-cia-ltda"
+   }
+  ],
+  "fornecedores_conhecidos": "INDUSTRIAS NEGROMEX S.A. DE C.V. (México, SBR); SYNTHOS DWORY 7 (Polônia, SBR)",
+  "por_que_e_prospect": "Fábrica de solados que importa matéria-prima diretamente — prospect para sistema PU/TPU, moldes e adesivos.",
+  "confianca": "média",
+  "fontes": [
+   "https://www.importgenius.com/importers/rubber-shoes-industrial-cia-ltda"
+  ],
+  "atualiza_existente": true
+ },
+ {
+  "empresa": "SUELAS GOMA FLEX S.A.C.",
+  "nome_fantasia": null,
+  "pais": "PERU",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "solados",
+  "produtos": "Solados de borracha, EVA e PU",
+  "porte": "médio",
+  "ncms_provaveis": [
+   "3909.50",
+   "3907.99",
+   "6406.20"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Sistema de poliuretano para solado (principal fornecedor: 161.718 kg) — CONCORRENTE do sistema PU Xuchuan",
+    "ncm": "3909.50",
+    "origem": "Itália",
+    "fornecedor": "EPAFLEX POLYURETHANES SRL",
+    "periodo": "até 10/01/2018",
+    "valor": null,
+    "unidade": "161.718 kg acumulado",
+    "fonte": "https://www.importgenius.com/peru/importers/suelas-goma-flex-sac"
+   },
+   {
+    "descricao": "Sistema de poliuretano para solado (122.770 kg) — CONCORRENTE do sistema PU Xuchuan",
+    "ncm": "3909.50",
+    "origem": "Itália",
+    "fornecedor": "EPAFLEX POLYURETHANES S P A",
+    "periodo": "até 21/04/2020",
+    "valor": null,
+    "unidade": "122.770 kg acumulado",
+    "fonte": "https://www.importgenius.com/peru/importers/suelas-goma-flex-sac"
+   },
+   {
+    "descricao": "Máquina de fixação por pressão Junlong LM-237 (linha para solas de EVA)",
+    "ncm": "8477.80.00.00",
+    "origem": "China",
+    "fornecedor": "PINGTAN HUA MIN IMP.&EXP.CO LTD",
+    "periodo": "19/12/2020",
+    "valor": "USD 1.200 FOB (CIF 1.482,84)",
+    "unidade": "287 kg",
+    "fonte": "https://www.importgenius.com/peru/importers/suelas-goma-flex-sac"
+   },
+   {
+    "descricao": "Fornecedor de insumos",
+    "ncm": "n/d",
+    "origem": "Colômbia",
+    "fornecedor": "MAIN COLOMBIA S A",
+    "periodo": "até 23/09/2016",
+    "valor": null,
+    "unidade": "4.959 kg",
+    "fonte": "https://www.importgenius.com/peru/importers/suelas-goma-flex-sac"
+   }
+  ],
+  "fornecedores_conhecidos": "EPAFLEX POLYURETHANES (Itália, sistema PU, ~284 t); PINGTAN HUA MIN IMP.&EXP. (China, máquinas EVA); MAIN COLOMBIA S.A.; METALURGICA FRANKE LTDA; IMG SRL",
+  "por_que_e_prospect": "Compra sistema PU da Epaflex (Itália) — alvo direto para substituir por sistema PU Xuchuan.",
+  "confianca": "média",
+  "fontes": [
+   "https://www.importgenius.com/peru/importers/suelas-goma-flex-sac"
+  ],
+  "atualiza_existente": true
+ },
+ {
+  "empresa": "GRUPO VIVANCO S.A.C.",
+  "nome_fantasia": null,
+  "pais": "PERU",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "solados",
+  "produtos": "Solados PU / insumos para calçado",
+  "porte": "médio",
+  "ncms_provaveis": [
+   "3909.50",
+   "3907.99",
+   "6406.90"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Sistema PU (fornecedor representado pela Sinhorelli), 155.352 kg acumulados",
+    "ncm": "3909.50",
+    "origem": "China",
+    "fornecedor": "XUCHUAN CHEMICALSUZHOU CO.,LTD",
+    "periodo": "até 22/09/2022",
+    "valor": null,
+    "unidade": "155.352 kg",
+    "fonte": "https://www.importgenius.com/peru/importers/grupo-vivanco-s-a-c"
+   },
+   {
+    "descricao": "Insumos para calçado (82.212 kg)",
+    "ncm": "n/d",
+    "origem": "China",
+    "fornecedor": "WENZHOU HOW-HIGH INTERNATIONAL TRADING CO LTD",
+    "periodo": "até 19/08/2022",
+    "valor": null,
+    "unidade": "82.212 kg",
+    "fonte": "https://www.importgenius.com/peru/importers/grupo-vivanco-s-a-c"
+   },
+   {
+    "descricao": "Insumos (15.246 kg)",
+    "ncm": "n/d",
+    "origem": "China",
+    "fornecedor": "WISDOM COOPERATION LIMITED",
+    "periodo": "até 22/11/2022",
+    "valor": null,
+    "unidade": "15.246 kg",
+    "fonte": "https://www.importgenius.com/peru/importers/grupo-vivanco-s-a-c"
+   },
+   {
+    "descricao": "Insumos (13.360 kg)",
+    "ncm": "n/d",
+    "origem": "China",
+    "fornecedor": "WENZHOU DENUO TRADE CO LTD",
+    "periodo": "até 11/12/2020",
+    "valor": null,
+    "unidade": "13.360 kg",
+    "fonte": "https://www.importgenius.com/peru/importers/grupo-vivanco-s-a-c"
+   }
+  ],
+  "fornecedores_conhecidos": "XUCHUAN CHEMICAL (SUZHOU) CO., LTD (China, sistema PU); WENZHOU HOW-HIGH INTERNATIONAL TRADING; WISDOM COOPERATION LIMITED; WENZHOU DENUO TRADE",
+  "por_que_e_prospect": "Já comprou sistema PU da Xuchuan (155 t até 2022) — reativar/canalizar via Sinhorelli.",
+  "confianca": "alta",
+  "fontes": [
+   "https://www.importgenius.com/peru/importers/grupo-vivanco-s-a-c"
+  ],
+  "atualiza_existente": true
+ },
+ {
+  "empresa": "VELCAR PERU S.A.C.",
+  "nome_fantasia": null,
+  "pais": "PERU",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "adesivos/químicos",
+  "produtos": "Tintas, resinas e pigmentos (importa resinas e pastas pigmentárias)",
+  "porte": null,
+  "ncms_provaveis": [
+   "3909.50",
+   "3506.91"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Resina P 12 (resina, 3806.90)",
+    "ncm": "3806.90.90.00",
+    "origem": "Argentina",
+    "fornecedor": null,
+    "periodo": "28/09/2026",
+    "valor": "USD 430,65 FOB",
+    "unidade": "115 kg",
+    "fonte": "https://www.importgenius.com/peru/importers/velcar-peru-sociedad-anonima-cerrada-velcar-peru-s-a-c"
+   },
+   {
+    "descricao": "Pasta de colorante pigmentário Flush Yellow",
+    "ncm": "n/d",
+    "origem": "China",
+    "fornecedor": null,
+    "periodo": "25/09/2026",
+    "valor": null,
+    "unidade": "3.645 kg",
+    "fonte": "https://www.importgenius.com/peru/importers/velcar-peru-sociedad-anonima-cerrada-velcar-peru-s-a-c"
+   },
+   {
+    "descricao": "Insumos (62.594 kg)",
+    "ncm": "n/d",
+    "origem": "China",
+    "fornecedor": "LILY GROUP CO LTD",
+    "periodo": "até 07/07/2022",
+    "valor": null,
+    "unidade": "62.594 kg",
+    "fonte": "https://www.importgenius.com/peru/importers/velcar-peru-sociedad-anonima-cerrada-velcar-peru-s-a-c"
+   },
+   {
+    "descricao": "Tintas de impressão (61.099 kg)",
+    "ncm": "n/d",
+    "origem": "China",
+    "fornecedor": "SUZHOU KINGSWOOD PRINTING INK CO LTD",
+    "periodo": "até 21/04/2020",
+    "valor": null,
+    "unidade": "61.099 kg",
+    "fonte": "https://www.importgenius.com/peru/importers/velcar-peru-sociedad-anonima-cerrada-velcar-peru-s-a-c"
+   },
+   {
+    "descricao": "Insumos (36.697 kg)",
+    "ncm": "n/d",
+    "origem": "Taiwan/China",
+    "fornecedor": "HUGESTONE ENTERPRISE CO LTD",
+    "periodo": "até 16/11/2022",
+    "valor": null,
+    "unidade": "36.697 kg",
+    "fonte": "https://www.importgenius.com/peru/importers/velcar-peru-sociedad-anonima-cerrada-velcar-peru-s-a-c"
+   }
+  ],
+  "fornecedores_conhecidos": "LILY GROUP CO LTD; SUZHOU KINGSWOOD PRINTING INK CO LTD; HUGESTONE ENTERPRISE CO LTD; SUZHOU KINGSWOOD EDUCATION TECHNOLOGY (China)",
+  "por_que_e_prospect": "Importador ativo de químicos (2026), mas foco em tintas/resinas — prospect fraco para adesivos/PU.",
+  "confianca": "média",
+  "fontes": [
+   "https://www.importgenius.com/peru/importers/velcar-peru-sociedad-anonima-cerrada-velcar-peru-s-a-c"
+  ],
+  "atualiza_existente": true
+ },
+ {
+  "empresa": "INSUMOS PERU S.A.C.",
+  "nome_fantasia": null,
+  "pais": "PERU",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "distribuidor de insumos",
+  "produtos": "Distribuidor de insumos para calçado/confecção (não-tecidos, linhas)",
+  "porte": "grande",
+  "ncms_provaveis": [
+   "5603.14",
+   "6406.90",
+   "3921.13"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Tecido não-tecido resinado Fiorella, Sup Bdo MULTI40 g branco (12.000 m²) — CONCORRENTE do não-tecido Yantai",
+    "ncm": "5603.12.90.00",
+    "origem": "Brasil",
+    "fornecedor": null,
+    "periodo": "21/08/2026",
+    "valor": "USD 3.266,40 FOB",
+    "unidade": "600 kg",
+    "fonte": "https://www.importgenius.com/peru/importers/insumos-peru-sac"
+   },
+   {
+    "descricao": "Tecido não-tecido resinado Fiorella MULTI40 (100.000 m²)",
+    "ncm": "5603.12",
+    "origem": "Brasil",
+    "fornecedor": null,
+    "periodo": "21/08/2026",
+    "valor": null,
+    "unidade": "5.001 kg",
+    "fonte": "https://www.importgenius.com/peru/importers/insumos-peru-sac"
+   },
+   {
+    "descricao": "Linha de costura Triche Dinner 120",
+    "ncm": "n/d",
+    "origem": "Brasil",
+    "fornecedor": null,
+    "periodo": "21/08/2026",
+    "valor": null,
+    "unidade": "2.183 kg",
+    "fonte": "https://www.importgenius.com/peru/importers/insumos-peru-sac"
+   },
+   {
+    "descricao": "Principal fornecedor (757.194 kg acumulados)",
+    "ncm": "n/d",
+    "origem": null,
+    "fornecedor": "G^F GROUP INC",
+    "periodo": "até 30/09/2022",
+    "valor": null,
+    "unidade": "757.194 kg",
+    "fonte": "https://www.importgenius.com/peru/importers/insumos-peru-sac"
+   },
+   {
+    "descricao": "Insumos (784.665 kg acumulados)",
+    "ncm": "n/d",
+    "origem": "Colômbia",
+    "fornecedor": "PGI COLOMBIA LTDA",
+    "periodo": "até 16/03/2022",
+    "valor": null,
+    "unidade": "784.665 kg",
+    "fonte": "https://www.importgenius.com/peru/importers/insumos-peru-sac"
+   },
+   {
+    "descricao": "Não-tecidos (606.976 kg)",
+    "ncm": "5603",
+    "origem": "China/Hong Kong",
+    "fornecedor": "NEW WAH NUNG NON-WOVENS CO",
+    "periodo": "até 27/04/2020",
+    "valor": null,
+    "unidade": "606.976 kg",
+    "fonte": "https://www.importgenius.com/peru/importers/insumos-peru-sac"
+   },
+   {
+    "descricao": "Tecidos (288.290 kg)",
+    "ncm": "n/d",
+    "origem": "Hong Kong",
+    "fornecedor": "SUN KEE PIECE GOODS LIMITED",
+    "periodo": "até 12/08/2020",
+    "valor": null,
+    "unidade": "288.290 kg",
+    "fonte": "https://www.importgenius.com/peru/importers/insumos-peru-sac"
+   }
+  ],
+  "fornecedores_conhecidos": "Fiorella (Brasil, não-tecido resinado); G^F GROUP INC; PGI COLOMBIA LTDA (não-tecido); NEW WAH NUNG NON-WOVENS CO; SUN KEE PIECE GOODS LIMITED",
+  "por_que_e_prospect": "Grande importador de não-tecidos (5603) em 2026 — alvo para não-tecido/strobel e microfibra Yantai.",
+  "confianca": "alta",
+  "fontes": [
+   "https://www.importgenius.com/peru/importers/insumos-peru-sac"
+  ],
+  "atualiza_existente": true
+ },
+ {
+  "empresa": "TRADE SANDDER GROUP S.A.C.",
+  "nome_fantasia": null,
+  "pais": "PERU",
+  "cidade": "Arequipa (Cerro Colorado)",
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "calçado de segurança",
+  "produtos": "Calçado de segurança injetado em PU",
+  "porte": "médio",
+  "ncms_provaveis": [
+   "3907.99",
+   "3909.50",
+   "4107",
+   "8480.71",
+   "6406.90"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Resina de poliuretano Xuchuan Chemical XC-8280 (pré-polímero do sistema PU — fornecedor representado pela Sinhorelli)",
+    "ncm": "3909.50",
+    "origem": "China",
+    "fornecedor": "Xuchuan Chemical",
+    "periodo": "07/09/2026",
+    "valor": null,
+    "unidade": "12.618 kg",
+    "fonte": "https://www.importgenius.com/peru/importers/trade-sandder-group-sac"
+   },
+   {
+    "descricao": "Couro de búfalo acabado — CONCORRENTE do couro bovino JBS",
+    "ncm": "4107.99.00.00",
+    "origem": "Índia",
+    "fornecedor": null,
+    "periodo": "25/09/2026",
+    "valor": "USD 35.106,50 FOB",
+    "unidade": "4.445 kg",
+    "fonte": "https://www.importgenius.com/peru/importers/trade-sandder-group-sac"
+   },
+   {
+    "descricao": "Moldes de injeção Matriz Minas M 606 + anéis de cardado — CONCORRENTE de Polako",
+    "ncm": "8480.71",
+    "origem": "Brasil",
+    "fornecedor": "Matriz Minas",
+    "periodo": "08/09/2026",
+    "valor": null,
+    "unidade": "173 kg (+161 kg anéis)",
+    "fonte": "https://www.importgenius.com/peru/importers/trade-sandder-group-sac"
+   },
+   {
+    "descricao": "Calçado/partes (31.666 kg)",
+    "ncm": "6406",
+    "origem": "China",
+    "fornecedor": "PALADIN<YANGZHOU>FOOTWEAR CO LTD",
+    "periodo": "até 24/06/2022",
+    "valor": null,
+    "unidade": "31.666 kg",
+    "fonte": "https://www.importgenius.com/peru/importers/trade-sandder-group-sac"
+   },
+   {
+    "descricao": "Insumos para calçado",
+    "ncm": "n/d",
+    "origem": "Colômbia",
+    "fornecedor": "JORDAO SAS",
+    "periodo": "até 09/08/2022",
+    "valor": null,
+    "unidade": "594 kg",
+    "fonte": "https://www.importgenius.com/peru/importers/trade-sandder-group-sac"
+   }
+  ],
+  "fornecedores_conhecidos": "Xuchuan Chemical (China, PU XC-8280); couro de búfalo da Índia (fornecedor não identificado); Matriz Minas (Brasil, moldes); PALADIN (YANGZHOU) FOOTWEAR CO LTD (China); JORDAO SAS (Colômbia)",
+  "por_que_e_prospect": "Já usa PU Xuchuan (set/2026) e compra couro de búfalo indiano (USD 35 mil) e moldes brasileiros Matriz Minas — oportunidade para couro JBS e moldes Polako.",
+  "confianca": "alta",
+  "fontes": [
+   "https://www.importgenius.com/peru/importers/trade-sandder-group-sac"
+  ],
+  "atualiza_existente": true
+ },
+ {
+  "empresa": "FORESTA INTERNACIONAL S.R.L.",
+  "nome_fantasia": null,
+  "pais": "PERU",
+  "cidade": "Lima",
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "calçado geral",
+  "produtos": "Calçado de couro",
+  "porte": null,
+  "ncms_provaveis": [
+   "4107",
+   "3921.13",
+   "6406.90",
+   "5603.14"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Quadrados de couro acabado (564,5 m²) — couro brasileiro, CONCORRENTE de JBS",
+    "ncm": "4104.19.00.00",
+    "origem": "Brasil",
+    "fornecedor": "A.G.G.DE M.SANTOS COURO EIRELI",
+    "periodo": "07/11/2019",
+    "valor": "USD 869,33 FOB",
+    "unidade": "34 kg",
+    "fonte": "https://www.importgenius.com/peru/importers/foresta-internacional-srl"
+   },
+   {
+    "descricao": "Couro terminado (7.820 kg acumulados do fornecedor)",
+    "ncm": "4107",
+    "origem": "Brasil",
+    "fornecedor": "AGG DE M SANTOS COURO EIRELI",
+    "periodo": "30/09/2019 a 07/11/2019",
+    "valor": null,
+    "unidade": "7.820 kg",
+    "fonte": "https://www.importgenius.com/peru/importers/foresta-internacional-srl"
+   },
+   {
+    "descricao": "Insumos/componentes de calçado (5.228 kg)",
+    "ncm": "n/d",
+    "origem": "Brasil",
+    "fornecedor": "AREZZO INDUSTRIA E COMERCIO SA",
+    "periodo": "até 30/09/2016",
+    "valor": null,
+    "unidade": "5.228 kg",
+    "fonte": "https://www.importgenius.com/peru/importers/foresta-internacional-srl"
+   },
+   {
+    "descricao": "Componentes de calçado",
+    "ncm": "n/d",
+    "origem": "Itália",
+    "fornecedor": "FRONTONI PAOLO INDUSTRIALE SRL",
+    "periodo": "até 31/03/2017",
+    "valor": null,
+    "unidade": "135 kg",
+    "fonte": "https://www.importgenius.com/peru/importers/foresta-internacional-srl"
+   },
+   {
+    "descricao": "Componentes para calçado",
+    "ncm": "n/d",
+    "origem": "Brasil",
+    "fornecedor": "BERTEX PRODUCTOS P/CALDADOS LTDA",
+    "periodo": "até 14/09/2016",
+    "valor": null,
+    "unidade": "83 kg",
+    "fonte": "https://www.importgenius.com/peru/importers/foresta-internacional-srl"
+   }
+  ],
+  "fornecedores_conhecidos": "A.G.G. de M. Santos Couro EIRELI (Brasil, couro); Arezzo Indústria e Comércio S.A. (Brasil); Frontoni Paolo Industriale (Itália); ABC Caruso Group (Itália); Bertex (Brasil)",
+  "por_que_e_prospect": "Importa couro acabado brasileiro de curtume concorrente — prospect para couro JBS.",
+  "confianca": "baixa",
+  "fontes": [
+   "https://www.importgenius.com/peru/importers/foresta-internacional-srl"
+  ],
+  "atualiza_existente": true
+ },
+ {
+  "empresa": "MANUFACTURA BOLIVIANA S.A.",
+  "nome_fantasia": "Manaco",
+  "pais": "BOLIVIA",
+  "cidade": "Quillacollo, Cochabamba",
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "calçado geral",
+  "produtos": "Calçado (Manaco)",
+  "porte": "grande",
+  "ncms_provaveis": [
+   "4104.41",
+   "4107",
+   "3921.13",
+   "6406.20",
+   "5603.14",
+   "3506.91"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Tecidos (telas)",
+    "ncm": "n/d",
+    "origem": "Equador",
+    "fornecedor": "TEXTILES INDUSTRIALES AMBATENOS SA (TEIMSA)",
+    "periodo": "03/10/2010",
+    "valor": null,
+    "unidade": "6.343 kg",
+    "fonte": "https://www.importgenius.com/ecuador/buyers/manufactura-boliviana-s-a-manaco-bolivia"
+   },
+   {
+    "descricao": "Mercadorias em geral",
+    "ncm": "n/d",
+    "origem": "Equador",
+    "fornecedor": "TEXTILES INDUSTRIALES AMBATENOS SA (TEIMSA)",
+    "periodo": "12/12/2010",
+    "valor": "USD 0 (declarado)",
+    "unidade": "6.277 kg",
+    "fonte": "https://www.importgenius.com/ecuador/buyers/manufactura-boliviana-s-a-manaco-bolivia"
+   }
+  ],
+  "fornecedores_conhecidos": "TEXTILES INDUSTRIALES AMBATENOS S.A. – TEIMSA (Equador, tecidos)",
+  "por_que_e_prospect": "Maior fabricante de calçado da Bolívia; registro de fornecedor antigo (2010), precisa de dados novos.",
+  "confianca": "baixa",
+  "fontes": [
+   "https://www.importgenius.com/ecuador/buyers/manufactura-boliviana-s-a-manaco-bolivia"
+  ],
+  "atualiza_existente": true
+ },
+ {
+  "empresa": "ARTECOLA COLOMBIA (antes Pegatex Artecola)",
+  "nome_fantasia": null,
+  "pais": "COLOMBIA",
+  "cidade": "Mosquera (Cundinamarca)",
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "adesivos/químicos",
+  "produtos": "Adesivos e laminados para calçado (contrafortes, couraças)",
+  "porte": "grande",
+  "ncms_provaveis": [
+   "3506.91",
+   "3921.90"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Poliuretano (3909.50)",
+    "ncm": "3909.50.00.00",
+    "origem": "Brasil",
+    "fornecedor": null,
+    "periodo": "03/02/2014",
+    "valor": "USD 1.565,83 FOB",
+    "unidade": "23,94 kg",
+    "fonte": "https://www.importgenius.com/colombia/importers/artecola-colombia-s-a"
+   },
+   {
+    "descricao": "Solventes",
+    "ncm": "3814.00",
+    "origem": "África do Sul",
+    "fornecedor": "SASOL SOLVENTS",
+    "periodo": "24/01/2014",
+    "valor": null,
+    "unidade": "13.520 kg",
+    "fonte": "https://www.importgenius.com/colombia/importers/artecola-colombia-s-a"
+   },
+   {
+    "descricao": "Resinas/plásticos",
+    "ncm": "n/d",
+    "origem": "Taiwan",
+    "fornecedor": "CHANG CHUN PLASTICS CO. LTD",
+    "periodo": "09/01/2014",
+    "valor": null,
+    "unidade": "51.200 kg",
+    "fonte": "https://www.importgenius.com/colombia/importers/artecola-colombia-s-a"
+   },
+   {
+    "descricao": "Elastômeros (SBS/SIS) para adesivos",
+    "ncm": "n/d",
+    "origem": "Brasil",
+    "fornecedor": "KRATON POLYMERS DO BRASIL",
+    "periodo": "23/12/2013",
+    "valor": null,
+    "unidade": "1.000 kg",
+    "fonte": "https://www.importgenius.com/colombia/importers/artecola-colombia-s-a"
+   },
+   {
+    "descricao": "Adesivos/insumos intragrupo (639.000 kg acumulados)",
+    "ncm": "3506.91",
+    "origem": "Brasil",
+    "fornecedor": "ARTECOLA INDUSTRIAS QUIMICAS LTDA",
+    "periodo": "até 06/12/2013",
+    "valor": null,
+    "unidade": "639.000 kg",
+    "fonte": "https://www.importgenius.com/colombia/importers/artecola-colombia-s-a"
+   },
+   {
+    "descricao": "Laminados termoplásticos (contraforte/couraça)",
+    "ncm": "3921.90",
+    "origem": "Brasil",
+    "fornecedor": "ARTEBORD PLASTICOS S/A",
+    "periodo": "até 24/07/2013",
+    "valor": null,
+    "unidade": "88.406 kg",
+    "fonte": "https://www.importgenius.com/colombia/importers/artecola-colombia-s-a"
+   },
+   {
+    "descricao": "Poliuretanos/isocianatos",
+    "ncm": "3909.50",
+    "origem": "Alemanha",
+    "fornecedor": "BAYER MATERIALSCIENCE AG",
+    "periodo": "até 09/08/2013",
+    "valor": null,
+    "unidade": "176.125 kg",
+    "fonte": "https://www.importgenius.com/colombia/importers/artecola-colombia-s-a"
+   }
+  ],
+  "fornecedores_conhecidos": "Artecola Indústrias Químicas (Brasil); Artebord Plásticos (Brasil); Bayer MaterialScience (Alemanha); Mitsui & Co (Japão); Artecola México; Artecola Peru; Sasol Solvents; Chang Chun Plastics; Kraton Polymers do Brasil",
+  "por_que_e_prospect": "Concorrente/distribuidor de adesivos e laminados (concorre com BIQ e contrafortes Yantai); dados de 2013-2014, desatualizados.",
+  "confianca": "baixa",
+  "fontes": [
+   "https://www.importgenius.com/colombia/importers/artecola-colombia-s-a"
+  ],
+  "atualiza_existente": true
+ }
+]

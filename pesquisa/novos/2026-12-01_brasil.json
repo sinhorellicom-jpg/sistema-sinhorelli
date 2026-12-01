@@ -1,0 +1,439 @@
+[
+ {
+  "empresa": "MARLUVAS EQUIPAMENTOS DE SEGURANCA LTDA",
+  "nome_fantasia": "Marluvas",
+  "pais": "BRASIL",
+  "cidade": "Dores de Campos/MG",
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "calçado de segurança",
+  "produtos": "Calçados de segurança com solado PU injetado",
+  "porte": "grande",
+  "ncms_provaveis": [
+   "3909.50",
+   "3907.99"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Pré-polímero de poliuretano para solado de calçado, 1x40' com 105 tambores, 25.425 kg, desembarque Rio de Janeiro (registro como Marluvas Equipamentos de Seguranca Ltda.)",
+    "ncm": "3909.50.19",
+    "origem": "China",
+    "fornecedor": "Shanghai Huidu (China)",
+    "periodo": "05/11/2023",
+    "valor": null,
+    "unidade": "kg",
+    "fonte": "https://en.52wmb.com/supplier/141321540"
+   }
+  ],
+  "fornecedores_conhecidos": "Shanghai Huidu (China) – pré-polímero PU para solado (NOVO); já na base: Zhejiang Huafon (China), Hoyer (EUA)",
+  "por_que_e_prospect": "Importa pré-polímero PU para solado de pelo menos dois fornecedores chineses (Huidu e Huafon), concorrentes diretos de Xuchuan/Miracll.",
+  "confianca": "média",
+  "fontes": [
+   "https://en.52wmb.com/supplier/141321540"
+  ],
+  "atualiza_existente": true
+ },
+ {
+  "empresa": "INDUSTRIA E COMERCIO DE CALCADOS TOSCAFER LTDA",
+  "nome_fantasia": null,
+  "pais": "BRASIL",
+  "cidade": "Mococa/SP",
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "calçado de segurança",
+  "produtos": "Calçados de segurança com solado PU",
+  "porte": null,
+  "ncms_provaveis": [
+   "3909.50",
+   "3907.99"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Pré-polímero de poliuretano para solado de calçado, 1x40' com 245 tambores, 20.309 kg, Shanghai→Santos",
+    "ncm": "00330000 (código como aparece na fonte; produto corresponde a 3909.50)",
+    "origem": "China",
+    "fornecedor": "Shanghai Huidu (China)",
+    "periodo": "24/08/2023",
+    "valor": null,
+    "unidade": "kg",
+    "fonte": "https://en.52wmb.com/supplier/141321540"
+   }
+  ],
+  "fornecedores_conhecidos": "Shanghai Huidu (China) – pré-polímero PU para solado",
+  "por_que_e_prospect": "Importa por contêiner o pré-polímero PU para solado da China, exatamente o produto da Xuchuan (XC-8280).",
+  "confianca": "média",
+  "fontes": [
+   "https://en.52wmb.com/supplier/141321540"
+  ],
+  "atualiza_existente": true
+ },
+ {
+  "empresa": "RHINO (calçados, Cordeirópolis/SP)",
+  "nome_fantasia": "Rhino",
+  "pais": "BRASIL",
+  "cidade": "Cordeirópolis/SP",
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "calçado de segurança",
+  "produtos": "Calçados de segurança/EPI (registro como Rhino Fabricacao & Atacado de EPIs Ltda)",
+  "porte": null,
+  "ncms_provaveis": [
+   "3909.50",
+   "3907.99"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Pré-polímero de poliuretano para solado de calçado, 1x40' com 282 tambores, 25.913 kg, embarque Shanghai",
+    "ncm": "3909.00.00 (39090000 na fonte)",
+    "origem": "China",
+    "fornecedor": "Shanghai Huidu (China)",
+    "periodo": "25/08/2023",
+    "valor": null,
+    "unidade": "kg",
+    "fonte": "https://en.52wmb.com/supplier/141321540"
+   },
+   {
+    "descricao": "Pré-polímero de poliuretano para solado de calçado, 1x40' com 108 tambores, 26.089 kg, embarque Shanghai",
+    "ncm": "3909.00.00 (39090000 na fonte)",
+    "origem": "China",
+    "fornecedor": "Shanghai Huidu (China)",
+    "periodo": "22/06/2023",
+    "valor": null,
+    "unidade": "kg",
+    "fonte": "https://en.52wmb.com/supplier/141321540"
+   }
+  ],
+  "fornecedores_conhecidos": "Shanghai Huidu (China) – pré-polímero PU para solado",
+  "por_que_e_prospect": "Compra regularmente contêineres cheios de pré-polímero PU chinês para solado: alvo direto para o sistema PU Xuchuan.",
+  "confianca": "média",
+  "fontes": [
+   "https://en.52wmb.com/supplier/141321540"
+  ],
+  "atualiza_existente": true
+ },
+ {
+  "empresa": "BOOTBRAS PRODUTORA DE CALCADOS DE SEGURANCA E EPI'S LTDA",
+  "nome_fantasia": "Bootbras",
+  "pais": "BRASIL",
+  "cidade": "Barrocas/BA",
+  "id_fiscal": "34.640.554/0001-75",
+  "site": null,
+  "contato": null,
+  "segmento": "calçado de segurança",
+  "produtos": "Calçados de couro de segurança e EPIs (CNAE 15.31-9-01)",
+  "porte": null,
+  "ncms_provaveis": [
+   "3909.50",
+   "3907.99",
+   "4104.41",
+   "6406.90"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Pré-polímero de poliuretano para solado de calçado, 1x40' com 150 tambores, 19.931 kg, desembarque Salvador",
+    "ncm": "3909.00.00 (39090000 na fonte)",
+    "origem": "China",
+    "fornecedor": "Shanghai Huidu (China)",
+    "periodo": "15/11/2023",
+    "valor": null,
+    "unidade": "kg",
+    "fonte": "https://en.52wmb.com/supplier/141321540"
+   }
+  ],
+  "fornecedores_conhecidos": "Shanghai Huidu (China) – pré-polímero PU para solado",
+  "por_que_e_prospect": "Fábrica de botas de segurança na Bahia que importa pré-polímero PU chinês; atenção: CNPJ consta INAPTO desde 20/05/2026 (verificar situação antes de abordar).",
+  "confianca": "baixa",
+  "fontes": [
+   "https://en.52wmb.com/supplier/141321540",
+   "https://cnpj-api.com/en/cnpj/34640554000175"
+  ],
+  "atualiza_existente": false
+ },
+ {
+  "empresa": "CONFORFOOT INDUSTRIA E COMERCIO DE ARTEFATOS PARA CALCADOS LTDA",
+  "nome_fantasia": "Conforfoot",
+  "pais": "BRASIL",
+  "cidade": "Franca/SP",
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "solados",
+  "produtos": "Componentes para calçados (solados/palmilhas em PU)",
+  "porte": null,
+  "ncms_provaveis": [
+   "3909.50",
+   "3907.99",
+   "8480.71"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Pré-polímero de poliuretano para solado de calçado, 1x40' com 206 tambores, 25.306 kg, Shanghai→Santos",
+    "ncm": "3909.00.00 (39090000 na fonte)",
+    "origem": "China",
+    "fornecedor": "Shanghai Huidu (China)",
+    "periodo": "07/09/2023",
+    "valor": null,
+    "unidade": "kg",
+    "fonte": "https://en.52wmb.com/supplier/141321540"
+   },
+   {
+    "descricao": "Pré-polímero de poliuretano para solado de calçado, 1x40' com 207 tambores, 25.326 kg, Shanghai→Santos",
+    "ncm": "3909.00.00 (39090000 na fonte)",
+    "origem": "China",
+    "fornecedor": "Shanghai Huidu (China)",
+    "periodo": "23/08/2023",
+    "valor": null,
+    "unidade": "kg",
+    "fonte": "https://en.52wmb.com/supplier/141321540"
+   }
+  ],
+  "fornecedores_conhecidos": "Shanghai Huidu (China) – pré-polímero PU para solado",
+  "por_que_e_prospect": "Fabricante de componentes em Franca que importa 2 contêineres/mês de pré-polímero PU chinês: alvo prioritário para Xuchuan.",
+  "confianca": "média",
+  "fontes": [
+   "https://en.52wmb.com/supplier/141321540",
+   "https://www.solutudo.com.br/empresas/sp/franca/componentes-para-calcados/conforfoot-industria-e-comercio-de-artefatos-para-calcados-ltda-1081318"
+  ],
+  "atualiza_existente": false
+ },
+ {
+  "empresa": "LCS COMERCIO DE PRODUTOS QUIMICOS LTDA",
+  "nome_fantasia": null,
+  "pais": "BRASIL",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "distribuidor de insumos",
+  "produtos": "Distribuição de produtos químicos (pré-polímero PU para solados)",
+  "porte": null,
+  "ncms_provaveis": [
+   "3909.50",
+   "3907.99"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Pré-polímero PU para solado, 1x40' com 235 tambores, 25.482 kg, Shanghai→Santos",
+    "ncm": "3909.00.00 (39090000 na fonte)",
+    "origem": "China",
+    "fornecedor": "Shanghai Huidu (China)",
+    "periodo": "13/09/2023",
+    "valor": null,
+    "unidade": "kg",
+    "fonte": "https://en.52wmb.com/supplier/141321540"
+   },
+   {
+    "descricao": "Pré-polímero PU para solado, 2 contêineres de 40' (235 e 231 tambores; 25.482 kg e 25.539 kg), Shanghai→Santos",
+    "ncm": "3909.00.00 (39090000 na fonte)",
+    "origem": "China",
+    "fornecedor": "Shanghai Huidu (China)",
+    "periodo": "07/09/2023",
+    "valor": null,
+    "unidade": "kg",
+    "fonte": "https://en.52wmb.com/supplier/141321540"
+   },
+   {
+    "descricao": "Pré-polímero PU para solado, 1x40' com 191 tambores, 25.885 kg, Shanghai→Santos",
+    "ncm": "3909.00.00 (39090000 na fonte)",
+    "origem": "China",
+    "fornecedor": "Shanghai Huidu (China)",
+    "periodo": "04/08/2023",
+    "valor": null,
+    "unidade": "kg",
+    "fonte": "https://en.52wmb.com/supplier/141321540"
+   }
+  ],
+  "fornecedores_conhecidos": "Shanghai Huidu (China) – pré-polímero PU para solado (maior comprador da Huidu no Brasil na amostra de 2023)",
+  "por_que_e_prospect": "Distribuidora que revende pré-polímero PU chinês para fábricas de solado: canal para colocar o sistema Xuchuan em várias fábricas.",
+  "confianca": "média",
+  "fontes": [
+   "https://en.52wmb.com/supplier/141321540"
+  ],
+  "atualiza_existente": false
+ },
+ {
+  "empresa": "W&A PRODUTOS TERMOPLASTICOS LTDA (razão social conforme registro de importação)",
+  "nome_fantasia": null,
+  "pais": "BRASIL",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "solados",
+  "produtos": "Produtos termoplásticos / insumos para solado",
+  "porte": null,
+  "ncms_provaveis": [
+   "3909.50",
+   "3907.99"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Pré-polímero PU para solado de calçado, 1x40' com 216 tambores, 25.644 kg, Shanghai→Santos (registro: 'W&A Productos Termoplasticos Ltd.')",
+    "ncm": "00330000 (código como aparece na fonte; produto corresponde a 3909.50)",
+    "origem": "China",
+    "fornecedor": "Shanghai Huidu (China)",
+    "periodo": "24/10/2023",
+    "valor": null,
+    "unidade": "kg",
+    "fonte": "https://en.52wmb.com/supplier/141321540"
+   }
+  ],
+  "fornecedores_conhecidos": "Shanghai Huidu (China) – pré-polímero PU para solado",
+  "por_que_e_prospect": "Importa pré-polímero PU para solado em contêiner cheio; candidata ao sistema PU Xuchuan.",
+  "confianca": "baixa",
+  "fontes": [
+   "https://en.52wmb.com/supplier/141321540"
+  ],
+  "atualiza_existente": false
+ },
+ {
+  "empresa": "MERCADO MONTIBELLER LTDA (razão social conforme registro de importação)",
+  "nome_fantasia": null,
+  "pais": "BRASIL",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "distribuidor de insumos",
+  "produtos": "Não confirmado (importador de pré-polímero PU para solado)",
+  "porte": null,
+  "ncms_provaveis": [
+   "3909.50"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Pré-polímero PU para solado de calçado, 1x40' com 191 tambores, 20.073 kg, via Singapura→Santos",
+    "ncm": "00330000 (código como aparece na fonte; produto corresponde a 3909.50)",
+    "origem": "China",
+    "fornecedor": "Shanghai Huidu (China)",
+    "periodo": "04/11/2023",
+    "valor": null,
+    "unidade": "kg",
+    "fonte": "https://en.52wmb.com/supplier/141321540"
+   }
+  ],
+  "fornecedores_conhecidos": "Shanghai Huidu (China) – pré-polímero PU para solado",
+  "por_que_e_prospect": "Importou contêiner de pré-polímero PU para solado; provável trading/revenda — verificar atividade real.",
+  "confianca": "baixa",
+  "fontes": [
+   "https://en.52wmb.com/supplier/141321540"
+  ],
+  "atualiza_existente": false
+ },
+ {
+  "empresa": "INDUSTRIA DE CALCADOS KISSOL LTDA",
+  "nome_fantasia": "Kissol",
+  "pais": "BRASIL",
+  "cidade": "Franca/SP",
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "calçado geral",
+  "produtos": "Calçados de couro (exporta para EUA, ex.: Genesco)",
+  "porte": null,
+  "ncms_provaveis": [
+   "3909.50",
+   "4107",
+   "4104.41"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Elastômero de poliuretano termoplástico (TPU), 1x20' com 640 sacos, 16.176 kg, Ningbo→Santos",
+    "ncm": "3909.00.00 (39090000 na fonte)",
+    "origem": "China",
+    "fornecedor": "Shanghai Huidu (China)",
+    "periodo": "24/07/2023",
+    "valor": null,
+    "unidade": "kg",
+    "fonte": "https://en.52wmb.com/supplier/141321540"
+   },
+   {
+    "descricao": "Exportação de calçados de couro para os EUA (Genesco) — confirma Franca/SP e perfil fabricante",
+    "ncm": "6403.99",
+    "origem": "Brasil",
+    "fornecedor": null,
+    "periodo": "09/2019-08/2020",
+    "valor": null,
+    "unidade": null,
+    "fonte": "https://www.datamyne.com/supplier/1595058/industria-de-calcados-kissol-l"
+   }
+  ],
+  "fornecedores_conhecidos": "Shanghai Huidu (China) – TPU",
+  "por_que_e_prospect": "Fábrica de Franca que importa TPU chinês: prospect para TPU Miracll e couro JBS.",
+  "confianca": "média",
+  "fontes": [
+   "https://en.52wmb.com/supplier/141321540",
+   "https://www.datamyne.com/supplier/1595058/industria-de-calcados-kissol-l"
+  ],
+  "atualiza_existente": false
+ },
+ {
+  "empresa": "LUIZ FUGA S.A. INDUSTRIA DE COURO",
+  "nome_fantasia": "Luiz Fuga",
+  "pais": "BRASIL",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "curtume",
+  "produtos": "Curtume (endereço no registro: Rua Luís Pedro Daudt, 264); importa couro bovino wet blue para processar",
+  "porte": null,
+  "ncms_provaveis": [
+   "4104.11",
+   "4104.19",
+   "4104.41"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Couro bovino wet blue (cow leather), 27.146 kg",
+    "ncm": "4104.11",
+    "origem": "não informado (provável Brasil/Mercosul)",
+    "fornecedor": "Durli Leathers SA",
+    "periodo": "12/12/2025",
+    "valor": null,
+    "unidade": "kg",
+    "fonte": "https://www.trademo.com/companies/luiz-fuga-sa-industria-de-couro-ltda/25364593"
+   },
+   {
+    "descricao": "Importações do fornecedor Durli Leathers SA por ano: US$ 134,65 mil (2025), US$ 99,47 mil (2024), US$ 49,65 mil (2023)",
+    "ncm": "4104.11",
+    "origem": "não informado",
+    "fornecedor": "Durli Leathers SA",
+    "periodo": "2023-2025",
+    "valor": "US$ 283,77 mil",
+    "unidade": "USD",
+    "fonte": "https://www.trademo.com/companies/luiz-fuga-sa-industria-de-couro-ltda/25364593"
+   },
+   {
+    "descricao": "Compras da Tyson (EUA) — provável couro bovino",
+    "ncm": "4104.11",
+    "origem": "EUA",
+    "fornecedor": "Tyson",
+    "periodo": "2023",
+    "valor": "US$ 459,1 mil",
+    "unidade": "USD",
+    "fonte": "https://www.trademo.com/companies/luiz-fuga-sa-industria-de-couro-ltda/25364593"
+   },
+   {
+    "descricao": "Total importado: 70 embarques, US$ 1,31 mi; NCM 4104.11 = US$ 742,88 mil (57%); também 3403, 2915.11, 2833.29",
+    "ncm": "4104.11",
+    "origem": "EUA/Alemanha/China",
+    "fornecedor": null,
+    "periodo": "2022-2025",
+    "valor": "US$ 1,31 mi",
+    "unidade": "USD",
+    "fonte": "https://www.trademo.com/companies/luiz-fuga-sa-industria-de-couro-ltda/25364593"
+   }
+  ],
+  "fornecedores_conhecidos": "Tyson (EUA) – wet blue US$ 459 mil em 2023; Durli Leathers SA – wet blue, US$ 134,65 mil em 2025",
+  "por_que_e_prospect": "Curtume que importa wet blue (4104.11) de forma recorrente, inclusive dos EUA: candidato direto para wet blue JBS EUA/AR/UY.",
+  "confianca": "alta",
+  "fontes": [
+   "https://www.trademo.com/companies/luiz-fuga-sa-industria-de-couro-ltda/25364593"
+  ],
+  "atualiza_existente": false
+ }
+]

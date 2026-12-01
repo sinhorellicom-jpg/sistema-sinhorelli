@@ -1,0 +1,150 @@
+[
+  {
+    "empresa": "D Clase Shoes Inc.",
+    "nome_fantasia": "D Clase Shoes",
+    "pais": "REP DOMINICANA",
+    "cidade": "Santiago (Zona Franca de Gurabo)",
+    "id_fiscal": null,
+    "site": null,
+    "contato": null,
+    "segmento": "calçado geral",
+    "produtos": "Calçado e sandálias para marcas dos EUA (clientes visíveis: Club Pro Mfg, VF (Japan) Ltd.); fábrica em zona franca",
+    "porte": "médio",
+    "ncms_provaveis": ["4107", "3921.13", "5603.14", "6406.90", "6406.20", "3506.91"],
+    "evidencias": [
+      {"descricao": "Embarque de calçado da RD para Club Pro (Deer Park, NY), 264 caixas, 4.320,9 kg, via Haina → Philadelphia (comprova fábrica ativa; 1.878 embarques aos EUA desde 2007)", "ncm": "64", "origem": "República Dominicana", "fornecedor": null, "periodo": "24/11/2025", "valor": null, "unidade": "kg", "fonte": "https://panjiva.com/D-Clase-Shoes/1065139"}
+    ],
+    "fornecedores_conhecidos": null,
+    "por_que_e_prospect": "Fábrica de calçado de exportação em zona franca ativa em 2025, compradora típica de couro acabado, sintéticos, componentes e adesivos.",
+    "confianca": "média",
+    "fontes": ["https://panjiva.com/D-Clase-Shoes/1065139", "https://panjiva.com/D-Clase-Shoes/5233818"],
+    "atualiza_existente": false
+  },
+  {
+    "empresa": "Sancay S.A.",
+    "nome_fantasia": null,
+    "pais": "PARAGUAI",
+    "cidade": "Luque (Campo Grande)",
+    "id_fiscal": null,
+    "site": null,
+    "contato": null,
+    "segmento": "curtume",
+    "produtos": "Importador de couros/peles (cap. 41) e subprodutos animais (cap. 05), além de máquinas (84), plásticos (39) e químicos (38) — perfil de processador de couro",
+    "porte": "médio",
+    "ncms_provaveis": ["4104.11", "4104.19", "4104.41"],
+    "evidencias": [
+      {"descricao": "Importação Paraguai de produto de origem animal (amostra HS 0511.99.99), 2.186 kg; cap. 41 (couros) entre os principais capítulos importados; 3.131 embarques no total", "ncm": "0511.99.99", "origem": "Brasil", "fornecedor": "Frisacre Frigorífico Santo Afonso do Acre Ltda", "periodo": "12/11/2025", "valor": "CIF US$ 4.655 / FOB US$ 4.066", "unidade": "kg", "fonte": "https://panjiva.com/Sancay-S-A/35644099"}
+    ],
+    "fornecedores_conhecidos": "Frisacre Frigorífico Santo Afonso do Acre Ltda (Brasil); 57 fornecedores no total (pago)",
+    "por_que_e_prospect": "Importador recorrente de couros (cap. 41) do Brasil com embarques em 2025 — potencial comprador de wet blue JBS.",
+    "confianca": "média",
+    "fontes": ["https://panjiva.com/Sancay-S-A/35644099"],
+    "atualiza_existente": false
+  },
+  {
+    "empresa": "PAYCUEROS S.A.",
+    "nome_fantasia": "Paycueros",
+    "pais": "URUGUAI",
+    "cidade": "Paysandú",
+    "id_fiscal": null,
+    "site": null,
+    "contato": null,
+    "segmento": "curtume",
+    "produtos": "Curtume (couro acabado/crust); opera regime de admissão temporária de insumos",
+    "porte": "grande",
+    "ncms_provaveis": ["4104.11", "4104.41", "4107"],
+    "evidencias": [
+      {"descricao": "Resolução MIEM prorroga por 18 meses a operação de Admissão Temporária nº 4246901 de 1.800 kg de 'EUDERNI X-GRADE MP2' (insumo de acabamento de couro)", "ncm": null, "origem": null, "fornecedor": null, "periodo": "30/09/2025", "valor": null, "unidade": "kg", "fonte": "https://medios.presidencia.gub.uy/legal/2025/resoluciones/09/miem_70_372.pdf"},
+      {"descricao": "Reportagem El Observador sobre a situação da Paycueros e o fim do acabamento de couro no Uruguai", "ncm": null, "origem": "Uruguai", "fornecedor": null, "periodo": "01/07/2025", "valor": null, "unidade": null, "fonte": "https://www.elobservador.com.uy/economia-y-empresas/paycueros-rompio-el-silencio-terminar-cuero-uruguay-ya-no-es-una-posibilidad-n6006514"}
+    ],
+    "fornecedores_conhecidos": null,
+    "por_que_e_prospect": "Curtume uruguaio que importa insumos em admissão temporária em 2025; reportagem de 2025 indica reestruturação — avaliar se passa a comprar wet blue/crust em vez de processar couro cru.",
+    "confianca": "alta",
+    "fontes": ["https://medios.presidencia.gub.uy/legal/2025/resoluciones/09/miem_70_372.pdf", "https://www.elobservador.com.uy/economia-y-empresas/paycueros-rompio-el-silencio-terminar-cuero-uruguay-ya-no-es-una-posibilidad-n6006514"],
+    "atualiza_existente": true
+  },
+  {
+    "empresa": "T E C Tecnologia En Calzado Sociedad Anonima",
+    "nome_fantasia": "H-TEC",
+    "pais": "COSTA RICA",
+    "cidade": null,
+    "id_fiscal": null,
+    "site": null,
+    "contato": null,
+    "segmento": "calçado geral",
+    "produtos": "Calçado (marca H-TEC) e vestuário; importador com 430 fornecedores",
+    "porte": "médio",
+    "ncms_provaveis": ["6406.90", "6406.20", "3921.13"],
+    "evidencias": [
+      {"descricao": "Importação Costa Rica de calçado (HS 6402.99.90.0090), marca H-TEC, DUA 001-2025-086332, marítimo, 445 kg", "ncm": "6402.99", "origem": "China", "fornecedor": "Intl Brands Group", "periodo": "23-24/10/2025", "valor": "CIF US$ 9.215,62", "unidade": "kg", "fonte": "https://panjiva.com/T-E-C-Tecnologia-En-Calzado-Sociedad-Ano/156926912"}
+    ],
+    "fornecedores_conhecidos": "Intl Brands Group (China)",
+    "por_que_e_prospect": "Importador ativo em 2025 com sourcing chinês; registro visível é de calçado pronto, então o interesse em componentes ainda precisa ser confirmado.",
+    "confianca": "média",
+    "fontes": ["https://panjiva.com/T-E-C-Tecnologia-En-Calzado-Sociedad-Ano/156926912"],
+    "atualiza_existente": true
+  },
+  {
+    "empresa": "BOJOS TANNING INC.",
+    "nome_fantasia": "Bojos Tanning",
+    "pais": "REP DOMINICANA",
+    "cidade": "Santiago",
+    "id_fiscal": null,
+    "site": null,
+    "contato": null,
+    "segmento": "curtume",
+    "produtos": "Couro acabado; também calçado (HS 6403.91) e móveis (HS 94)",
+    "porte": "médio",
+    "ncms_provaveis": ["4104.11", "4104.41", "4107"],
+    "evidencias": [
+      {"descricao": "Exportações aos EUA (top produto: finished leather; HS 41/64/94), cliente Sas San Antonio (TX); 240 embarques no total", "ncm": "41", "origem": "República Dominicana", "fornecedor": null, "periodo": "31/05/2025; 23/08/2025; 20/10/2025", "valor": null, "unidade": null, "fonte": "https://panjiva.com/Bojos-Tanning-Inc/89112001"}
+    ],
+    "fornecedores_conhecidos": null,
+    "por_que_e_prospect": "Curtume com acabamento ativo em 2025 que exporta couro acabado aos EUA; precisa de wet blue/crust como matéria-prima.",
+    "confianca": "média",
+    "fontes": ["https://panjiva.com/Bojos-Tanning-Inc/89112001"],
+    "atualiza_existente": true
+  },
+  {
+    "empresa": "Ibex Dominicana S.A.",
+    "nome_fantasia": "Ibex",
+    "pais": "REP DOMINICANA",
+    "cidade": "Santiago",
+    "id_fiscal": null,
+    "site": null,
+    "contato": null,
+    "segmento": "calçado de segurança",
+    "produtos": "Calçado (inclusive militar), exportado para Dr. Martens Airwair USA, Footwear Industries of Tennessee e FORUS Colombia",
+    "porte": "médio",
+    "ncms_provaveis": ["4107", "6406.90", "5901.90", "3506.91", "6406.20"],
+    "evidencias": [
+      {"descricao": "Embarque de calçado aos EUA (clientes: Dr. Martens Airwair USA, Footwear Industries of Tennessee); confirma produção ativa", "ncm": "64", "origem": "República Dominicana", "fornecedor": null, "periodo": "11/06/2025", "valor": null, "unidade": null, "fonte": "https://panjiva.com/Ibex-Dominicana-SA/1130276"}
+    ],
+    "fornecedores_conhecidos": null,
+    "por_que_e_prospect": "Fábrica de calçado militar e de segurança ativa em 2025 que produz para Dr. Martens; compra couro, biqueiras, palmilhas antiperfuro e adesivos.",
+    "confianca": "média",
+    "fontes": ["https://panjiva.com/Ibex-Dominicana-SA/1130276"],
+    "atualiza_existente": true
+  },
+  {
+    "empresa": "LECOM",
+    "nome_fantasia": "Lecom",
+    "pais": "PARAGUAI",
+    "cidade": "Limpio",
+    "id_fiscal": null,
+    "site": null,
+    "contato": null,
+    "segmento": "curtume",
+    "produtos": "Curtume de ciclo completo (do couro cru ao acabado, incluindo wet blue): couro para bancos automotivos, móveis, marroquinaria e cintos; exporta para Itália e China; cerca de 300 empregados diretos",
+    "porte": "grande",
+    "ncms_provaveis": ["4104.11", "4104.41", "4107", "3506.91"],
+    "evidencias": [
+      {"descricao": "Reportagem do MIC/La Nación: Lecom processa couro bovino até o acabamento final para exportação (Itália e China)", "ncm": null, "origem": "Paraguai", "fornecedor": null, "periodo": "29/04/2026", "valor": null, "unidade": null, "fonte": "https://www.lanacion.com.py/negocios/2026/04/29/la-industria-del-cuero-reafirma-su-potencial-como-generadora-de-valor-agregado-segun-mic/"}
+    ],
+    "fornecedores_conhecidos": null,
+    "por_que_e_prospect": "Curtume grande, ativo em 2026, que pode completar o volume com wet blue ou crust e comprar adesivos para a sua linha de móveis.",
+    "confianca": "média",
+    "fontes": ["https://www.lanacion.com.py/negocios/2026/04/29/la-industria-del-cuero-reafirma-su-potencial-como-generadora-de-valor-agregado-segun-mic/"],
+    "atualiza_existente": true
+  }
+]

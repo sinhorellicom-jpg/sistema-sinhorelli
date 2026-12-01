@@ -1,0 +1,684 @@
+[
+  {
+    "empresa": "MAS PROVEEDURIA S.A. DE C.V.",
+    "nome_fantasia": null,
+    "pais": "MEXICO",
+    "cidade": null,
+    "id_fiscal": null,
+    "site": null,
+    "contato": null,
+    "segmento": "distribuidor de insumos",
+    "produtos": "Distribuidor de componentes para calçado: biqueiras de aço e alumínio, laminados termoplásticos (contraforte/couraça), tecidos revestidos, couro acabado",
+    "porte": null,
+    "ncms_provaveis": [
+      "6406.90",
+      "3921.90",
+      "4107",
+      "3921.13"
+    ],
+    "evidencias": [
+      {
+        "descricao": "Biqueiras de aço e de alumínio para calçado de segurança (7 itens, 1.045 kg; soma dos itens ~5.487,59, moeda não informada), porto Altamira",
+        "ncm": "7326.19.99",
+        "origem": "Brasil",
+        "fornecedor": "Flecksteel Indústria de Artefatos Metálicos Ltda.",
+        "periodo": "29/01/2026",
+        "valor": "5487.59 (soma de 7 linhas do B/L de 29/01/2026; só 4 linhas com HS 7326.19.99, soma 4277.90; moeda não informada)",
+        "unidade": null,
+        "fonte": "https://en.52wmb.com/buyer/10166630"
+      },
+      {
+        "descricao": "Laminados plásticos/filamento para contraforte (8 itens, 17.066 kg; soma ~36.454,09, moeda não informada)",
+        "ncm": "3921.90.99",
+        "origem": "Espanha",
+        "fornecedor": "Quinorgan S.L.",
+        "periodo": "23/12/2025",
+        "valor": "36454.09 (soma de 8 linhas HS 3921.90.99 do B/L de 23/12/2025; moeda não informada)",
+        "unidade": null,
+        "fonte": "https://en.52wmb.com/buyer/10166630"
+      },
+      {
+        "descricao": "Componentes para calçado (fornecedor italiano recorrente, 252 transações históricas)",
+        "ncm": null,
+        "origem": "Itália",
+        "fornecedor": "Scamoceria Astico S.r.l.",
+        "periodo": "última transação 25/08/2025",
+        "valor": null,
+        "unidade": null,
+        "fonte": "https://en.52wmb.com/buyer/10166630"
+      },
+      {
+        "descricao": "Também importa NCM 5903.20.02 (tecido revestido de PU) e 4107.99.99 (couro acabado); 183 transações em 2025",
+        "ncm": "4107.99.99",
+        "origem": null,
+        "fornecedor": null,
+        "periodo": "2025",
+        "valor": null,
+        "unidade": null,
+        "fonte": "https://en.52wmb.com/buyer/10166630"
+      }
+    ],
+    "fornecedores_conhecidos": "Flecksteel (BR, biqueiras); Quinorgan (ES, contrafortes); Scamoceria Astico (IT); Talamonti (IT); Boxflex (BR, histórico)",
+    "por_que_e_prospect": "Distribuidor mexicano que já compra biqueira, contraforte e couro acabado de concorrentes diretos da Yantai/JBS — alvo direto para biqueira de aço, couraça termoadesiva e microfibra.",
+    "confianca": "alta",
+    "fontes": [
+      "https://en.52wmb.com/buyer/10166630"
+    ],
+    "atualiza_existente": false
+  },
+  {
+    "empresa": "DISTRIBUIDORA ELEMENTO S.A. DE C.V.",
+    "nome_fantasia": null,
+    "pais": "MEXICO",
+    "cidade": null,
+    "id_fiscal": null,
+    "site": null,
+    "contato": null,
+    "segmento": "distribuidor de insumos",
+    "produtos": "Importa calçado feminino/sandálias e também insumos de produção: cabedais, solados, cadarços, não-tecido de forro, tecido PU, moldes de injeção e máquinas",
+    "porte": null,
+    "ncms_provaveis": [
+      "6406.90",
+      "6406.20",
+      "5609",
+      "5603.14",
+      "3921.13",
+      "8480.71"
+    ],
+    "evidencias": [
+      {
+        "descricao": "Cabedais/gáspeas para sandálias (HS 6406.10.08) + cadarços (5609.00.02, 3.699,09)",
+        "ncm": "6406.10.08",
+        "origem": "China",
+        "fornecedor": "Feng Shoes Ltd.",
+        "periodo": "20/12/2025",
+        "valor": "51293.09 + 98765.65",
+        "unidade": null,
+        "fonte": "https://en.52wmb.com/buyer/72913856"
+      },
+      {
+        "descricao": "Embarque misto 19.217 kg: solados (26.736,69), tecido PU (5903.20.02, 20.483,02), zíperes",
+        "ncm": "6406.20.01",
+        "origem": "China",
+        "fornecedor": "Feng Shoes Ltd.",
+        "periodo": "12/08/2025",
+        "valor": "26736.69",
+        "unidade": null,
+        "fonte": "https://en.52wmb.com/buyer/72913856"
+      },
+      {
+        "descricao": "Moldes de injeção (891,09) e máquina de calçado ZS320 (7.642,19)",
+        "ncm": "8480.71.03",
+        "origem": "China",
+        "fornecedor": "Feng Shoes Ltd.",
+        "periodo": "18/03/2026",
+        "valor": "891.09",
+        "unidade": null,
+        "fonte": "https://en.52wmb.com/buyer/72913856"
+      },
+      {
+        "descricao": "Não-tecido para forro (5603.93.01) e palmilhas/partes (6406.90.99) em embarques",
+        "ncm": "6406.90.99",
+        "origem": "China",
+        "fornecedor": "Feng Shoes Ltd.",
+        "periodo": "2025",
+        "valor": null,
+        "unidade": null,
+        "fonte": "https://en.52wmb.com/buyer/72913856"
+      }
+    ],
+    "fornecedores_conhecidos": "Feng Shoes Ltd. (China, 110 transações, última 18/03/2026); Longqi Europe (Portugal, até 2024)",
+    "por_que_e_prospect": "Monta calçado no México com cabedais, solados, cadarços, não-tecido e moldes importados da China — compra exatamente o mix Yantai/Polako.",
+    "confianca": "alta",
+    "fontes": [
+      "https://en.52wmb.com/buyer/72913856"
+    ],
+    "atualiza_existente": false
+  },
+  {
+    "empresa": "SUELAS Y ENSAMBLES UNION S.A. DE C.V.",
+    "nome_fantasia": null,
+    "pais": "MEXICO",
+    "cidade": "San Antonio la Isla, Estado de México",
+    "id_fiscal": null,
+    "site": null,
+    "contato": null,
+    "segmento": "solados",
+    "produtos": "Fábrica de solados/ensamble injetado; importa resina TPU expandida, moldes de injeção para calçado e peças de máquinas",
+    "porte": null,
+    "ncms_provaveis": [
+      "3909.50",
+      "8480.71",
+      "6406.20"
+    ],
+    "evidencias": [
+      {
+        "descricao": "Resina de poliuretano TPU expandida, 4.140 kg",
+        "ncm": "3909.50.99",
+        "origem": "China",
+        "fornecedor": "Fujian Fulong Supply Chain Management",
+        "periodo": "04/04/2026",
+        "valor": "18035.14",
+        "unidade": null,
+        "fonte": "https://en.52wmb.com/buyer/35304999"
+      },
+      {
+        "descricao": "Moldes metálicos de injeção, 2.132 kg (embarque misto)",
+        "ncm": "8480.71.03",
+        "origem": "China",
+        "fornecedor": "Fujian Fulong Supply Chain Management",
+        "periodo": "04/01/2025",
+        "valor": "6769.84",
+        "unidade": null,
+        "fonte": "https://en.52wmb.com/buyer/35304999"
+      },
+      {
+        "descricao": "Moldes de injeção para calçado, 459,4 kg",
+        "ncm": "8480.79.99",
+        "origem": "Taiwan",
+        "fornecedor": "JNJ Lead Shine Corp",
+        "periodo": "03/12/2024",
+        "valor": "13239.99",
+        "unidade": null,
+        "fonte": "https://en.52wmb.com/buyer/35304999"
+      }
+    ],
+    "fornecedores_conhecidos": "JNJ Lead Shine Corp (Taiwan, 256 transações); Fujian Fulong (China); Xiamen Longshunda (China, até 2024); Victory Exploitation (China)",
+    "por_que_e_prospect": "Solador que compra TPU 3909.50 e moldes de injeção da China/Taiwan — prospect direto para TPU Miracll e moldes Polako.",
+    "confianca": "alta",
+    "fontes": [
+      "https://en.52wmb.com/buyer/35304999"
+    ],
+    "atualiza_existente": false
+  },
+  {
+    "empresa": "MANUFACTURAS DE CALZADO FINO",
+    "nome_fantasia": null,
+    "pais": "MEXICO",
+    "cidade": "San Pedro Garza García, Nuevo León",
+    "id_fiscal": null,
+    "site": null,
+    "contato": null,
+    "segmento": "calçado geral",
+    "produtos": "Calçado fino de couro; importa couro acabado bovino/caprino, palmilhas de gel, cremes e acessórios",
+    "porte": null,
+    "ncms_provaveis": [
+      "4107",
+      "6406.90"
+    ],
+    "evidencias": [
+      {
+        "descricao": "Couro acabado caprino e bovino (HS 4114/4114.20 conforme registro; 5 itens de 4.106,55 a 23.960,29), 2.616 kg, porto Manzanillo",
+        "ncm": "4114.10.01",
+        "origem": "Índia",
+        "fornecedor": "Smita Export Pvt Ltd",
+        "periodo": "27/08/2026",
+        "valor": "23960.29",
+        "unidade": null,
+        "fonte": "https://en.52wmb.com/buyer/792009"
+      },
+      {
+        "descricao": "Couro bovino acabado (HS 4107.12.00, 8 transações; 4107.11.02 couro brilhante, 5 transações)",
+        "ncm": "4107.12.00",
+        "origem": "Espanha/Itália",
+        "fornecedor": null,
+        "periodo": "histórico até 2026",
+        "valor": null,
+        "unidade": null,
+        "fonte": "https://en.52wmb.com/buyer/792009"
+      },
+      {
+        "descricao": "Insumos de calçado (solas/placas — NCM não informada)",
+        "ncm": null,
+        "origem": "Espanha",
+        "fornecedor": "Rollos y Planchas S.L.",
+        "periodo": "última transação 30/07/2026",
+        "valor": null,
+        "unidade": null,
+        "fonte": "https://en.52wmb.com/buyer/792009"
+      },
+      {
+        "descricao": "Palmilhas e taloneiras de gel",
+        "ncm": "6406.90.99",
+        "origem": "Alemanha",
+        "fornecedor": "Salzenbrodt GmbH & Co. KG",
+        "periodo": "2025-2026",
+        "valor": null,
+        "unidade": null,
+        "fonte": "https://en.52wmb.com/buyer/792009"
+      }
+    ],
+    "fornecedores_conhecidos": "Salzenbrodt (DE); Rollos y Planchas S.L. (ES); Rubber Italy S.r.l. (IT, 15/06/2026); Smita Export (IN); Cuoificio La Querce (IT, até 2021)",
+    "por_que_e_prospect": "Fabricante de calçado fino que importa couro acabado da Índia/Europa — pode substituir parte por couro acabado/crust JBS.",
+    "confianca": "alta",
+    "fontes": [
+      "https://en.52wmb.com/buyer/792009"
+    ],
+    "atualiza_existente": false
+  },
+  {
+    "empresa": "MANUFACTURERA LOS ALTOS BOOTS S.A. DE C.V.",
+    "nome_fantasia": null,
+    "pais": "MEXICO",
+    "cidade": "León, Guanajuato",
+    "id_fiscal": null,
+    "site": null,
+    "contato": null,
+    "segmento": "calçado geral",
+    "produtos": "Botas vaqueiras/western de couro exótico (avestruz, réptil, veado); importa peles exóticas e máquinas de calçado",
+    "porte": null,
+    "ncms_provaveis": [
+      "4107",
+      "6406.90"
+    ],
+    "evidencias": [
+      {
+        "descricao": "Couro de avestruz/veado, 1.590 kg",
+        "ncm": "4106.92.01",
+        "origem": "África do Sul",
+        "fornecedor": "Optical Commercial International LLC",
+        "periodo": "24/08/2026",
+        "valor": "289720.95",
+        "unidade": null,
+        "fonte": "https://en.52wmb.com/buyer/20533672"
+      },
+      {
+        "descricao": "Couro de réptil, 200 kg",
+        "ncm": "4106.40.00",
+        "origem": "Colômbia",
+        "fornecedor": "C.I. Piexcol Ltd.",
+        "periodo": "27/08/2026",
+        "valor": "43000",
+        "unidade": null,
+        "fonte": "https://en.52wmb.com/buyer/20533672"
+      },
+      {
+        "descricao": "Máquinas de calçado e secador de termoplásticos, 3.041 kg",
+        "ncm": "8453.20.01",
+        "origem": "Itália",
+        "fornecedor": "BR Service S.r.l.",
+        "periodo": "02/07/2026",
+        "valor": "100317.12",
+        "unidade": null,
+        "fonte": "https://en.52wmb.com/buyer/20533672"
+      }
+    ],
+    "fornecedores_conhecidos": "Agropieles del Caribe, Reptilandia, C.I. Piexcol, Expopieles del Caribe (Colômbia); Capekaroo (África do Sul); Trendset (Indonésia); BR Service (Itália)",
+    "por_que_e_prospect": "Fábrica de botas em León que importa couro regularmente; usa couro bovino em gáspea/forro e componentes — prospect para couro acabado JBS e componentes.",
+    "confianca": "média",
+    "fontes": [
+      "https://en.52wmb.com/buyer/20533672"
+    ],
+    "atualiza_existente": false
+  },
+  {
+    "empresa": "CONTINENTAL DE PEGANTES Y SOLUCIONES LTDA.",
+    "nome_fantasia": null,
+    "pais": "COLOMBIA",
+    "cidade": null,
+    "id_fiscal": null,
+    "site": null,
+    "contato": null,
+    "segmento": "adesivos/químicos",
+    "produtos": "Fabricante de adesivos (cola de contato/policloropreno, PU); importa borracha cloropreno, acetona, poliuretano, adesivos e laminados para contraforte",
+    "porte": null,
+    "ncms_provaveis": [
+      "3506.91",
+      "3909.50",
+      "3921.90",
+      "3814.00"
+    ],
+    "evidencias": [
+      {
+        "descricao": "Laminados plásticos (contraforte), 13.667 kg",
+        "ncm": "3921.90.90",
+        "origem": "Espanha",
+        "fornecedor": "Quinorgan International S.L.",
+        "periodo": "29/05/2026",
+        "valor": "64624.76",
+        "unidade": null,
+        "fonte": "https://en.52wmb.com/buyer/8343393"
+      },
+      {
+        "descricao": "Adesivos à base de polímeros (amostras), 72 kg",
+        "ncm": "3506.91.00",
+        "origem": "China",
+        "fornecedor": "Shandong Yongguan Adhesive",
+        "periodo": "11/06/2026",
+        "valor": "594.40",
+        "unidade": null,
+        "fonte": "https://en.52wmb.com/buyer/8343393"
+      },
+      {
+        "descricao": "Borracha cloropreno Baypren, 16.000 kg",
+        "ncm": "4002.49.10",
+        "origem": "Alemanha",
+        "fornecedor": "Arlanxeo Deutschland AG",
+        "periodo": "08/07/2026",
+        "valor": "76585.19",
+        "unidade": null,
+        "fonte": "https://en.52wmb.com/buyer/8343393"
+      },
+      {
+        "descricao": "Acetona, 37.540 kg",
+        "ncm": "2914.11.00",
+        "origem": "Países Baixos",
+        "fornecedor": "KH Chemicals Co. Ltd.",
+        "periodo": "12/08/2026",
+        "valor": "51311.60",
+        "unidade": null,
+        "fonte": "https://en.52wmb.com/buyer/8343393"
+      },
+      {
+        "descricao": "Poliuretanos (HS 3909.50.00, 8 transações)",
+        "ncm": "3909.50.00",
+        "origem": null,
+        "fornecedor": null,
+        "periodo": "2025-2026",
+        "valor": null,
+        "unidade": null,
+        "fonte": "https://en.52wmb.com/buyer/8343393"
+      }
+    ],
+    "fornecedores_conhecidos": "Arlanxeo (DE); KH Chemicals (NL); Shandong Zhuoerxin (CN); Pactirol (UY); Kemi Pine Rosins (PT); Quinorgan (ES); Shandong Yongguan Adhesive (CN)",
+    "por_que_e_prospect": "Formulador colombiano de adesivos que importa PU 3909.50, contraforte e adesivos — concorrente/cliente para BIQ, Xuchuan e couraça Yantai (distinto de 'Continental de Materiales' já na base?).",
+    "confianca": "alta",
+    "fontes": [
+      "https://en.52wmb.com/buyer/8343393"
+    ],
+    "atualiza_existente": false
+  },
+  {
+    "empresa": "SUPLACOM S.A.S.",
+    "nome_fantasia": null,
+    "pais": "COLOMBIA",
+    "cidade": null,
+    "id_fiscal": null,
+    "site": null,
+    "contato": null,
+    "segmento": "marroquinaria/estofados",
+    "produtos": "Espuma de PU/colchões e estofados; importa TDI, MDI polimérico, poliéis, surfactantes, malha de urdidura e tecidos sintéticos",
+    "porte": null,
+    "ncms_provaveis": [
+      "6005.37",
+      "3909.50",
+      "3907.99"
+    ],
+    "evidencias": [
+      {
+        "descricao": "Malha de urdidura sintética tingida, 18.704,54 kg",
+        "ncm": "6005.37.00",
+        "origem": "China",
+        "fornecedor": "Guangzhou Yabao Printing Co.",
+        "periodo": "25/08/2026",
+        "valor": "66505.04",
+        "unidade": null,
+        "fonte": "https://en.52wmb.com/buyer/88365392"
+      },
+      {
+        "descricao": "Malha de urdidura sintética tingida, 19.867,37 kg",
+        "ncm": "6005.37.00",
+        "origem": "Emirados Árabes",
+        "fornecedor": "Reliance Polychem FZCO",
+        "periodo": "18/08/2026",
+        "valor": "64332.42",
+        "unidade": null,
+        "fonte": "https://en.52wmb.com/buyer/88365392"
+      },
+      {
+        "descricao": "Isocianato polimetileno polifenil (MDI), 2.552 kg",
+        "ncm": "3909.31.00",
+        "origem": "China",
+        "fornecedor": "Richwell Trading Ltd.",
+        "periodo": "31/07/2026",
+        "valor": "48488",
+        "unidade": null,
+        "fonte": "https://en.52wmb.com/buyer/88365392"
+      },
+      {
+        "descricao": "Poliéter poliol (3907.29.30), 44.000 kg",
+        "ncm": "3907.29.30",
+        "origem": "Emirados Árabes",
+        "fornecedor": "Reliance Polychem FZCO",
+        "periodo": "24/07/2026",
+        "valor": "55440",
+        "unidade": null,
+        "fonte": "https://en.52wmb.com/buyer/88365392"
+      }
+    ],
+    "fornecedores_conhecidos": "Richwell Trading (CN); Reliance Polychem FZCO (EAU); Guangzhou Yabao Printing (CN); Zhejiang United Services (CN); Al Muqadimah Trading (EAU)",
+    "por_que_e_prospect": "Grande comprador de malha 6005.37 e químicos de PU em Buenaventura — prospect para mesh Yantai e sistema PU (fora do calçado).",
+    "confianca": "alta",
+    "fontes": [
+      "https://en.52wmb.com/buyer/88365392"
+    ],
+    "atualiza_existente": false
+  },
+  {
+    "empresa": "INDUSTRIA DEL CAUCHO MRB SOCIEDAD ANONIMA CERRADA - INCAUCHO MRB S.A.C.",
+    "nome_fantasia": null,
+    "pais": "PERU",
+    "cidade": null,
+    "id_fiscal": null,
+    "site": null,
+    "contato": null,
+    "segmento": "calçado geral",
+    "produtos": "Indústria de borracha/calçado esportivo (chuteiras); importa lâminas de contraforte, fôrmas de alumínio e bolsas",
+    "porte": null,
+    "ncms_provaveis": [
+      "3921.90",
+      "3926.90",
+      "6406.20"
+    ],
+    "evidencias": [
+      {
+        "descricao": "Lâminas de contraforte, 1.680 kg",
+        "ncm": "3921.90",
+        "origem": "China",
+        "fornecedor": null,
+        "periodo": "08/11/2024",
+        "valor": null,
+        "unidade": "kg",
+        "fonte": "https://www.importgenius.com/peru/importers/industria-del-caucho-mrb-sociedad-anonima-cerrada-incaucho-mrb-s-a-c"
+      },
+      {
+        "descricao": "Fôrmas (hormas) de alumínio, 492 kg",
+        "ncm": "7616.99",
+        "origem": "China",
+        "fornecedor": null,
+        "periodo": "08/11/2024",
+        "valor": null,
+        "unidade": "kg",
+        "fonte": "https://www.importgenius.com/peru/importers/industria-del-caucho-mrb-sociedad-anonima-cerrada-incaucho-mrb-s-a-c"
+      },
+      {
+        "descricao": "Bolsas para chuteiras (FOB 3.900 USD)",
+        "ncm": "4202.99.90.00",
+        "origem": "China",
+        "fornecedor": null,
+        "periodo": "20/07/2026",
+        "valor": "3900 USD FOB",
+        "unidade": null,
+        "fonte": "https://www.importgenius.com/peru/importers/industria-del-caucho-mrb-sociedad-anonima-cerrada-incaucho-mrb-s-a-c"
+      }
+    ],
+    "fornecedores_conhecidos": null,
+    "por_que_e_prospect": "Fabricante peruano que importa contraforte e fôrmas da China — prospect para couraça termoadesiva Yantai e fôrmas Formello.",
+    "confianca": "alta",
+    "fontes": [
+      "https://www.importgenius.com/peru/importers/industria-del-caucho-mrb-sociedad-anonima-cerrada-incaucho-mrb-s-a-c"
+    ],
+    "atualiza_existente": false
+  },
+  {
+    "empresa": "LUSAD SOCIEDAD ANONIMA CERRADA",
+    "nome_fantasia": null,
+    "pais": "PERU",
+    "cidade": null,
+    "id_fiscal": null,
+    "site": null,
+    "contato": null,
+    "segmento": "distribuidor de insumos",
+    "produtos": "Importador de adesivos (colas) da Adheplast",
+    "porte": null,
+    "ncms_provaveis": [
+      "3506.91"
+    ],
+    "evidencias": [
+      {
+        "descricao": "Adesivos/colas (3 itens: 11.137,5 kg, 1.733,4 kg e 595,2 kg)",
+        "ncm": "3506.10.00.00",
+        "origem": "Peru/Equador (verificar)",
+        "fornecedor": "Adheplast S.A.",
+        "periodo": "19/09/2026",
+        "valor": null,
+        "unidade": "kg",
+        "fonte": "https://en.52wmb.com/supplier/8143514"
+      }
+    ],
+    "fornecedores_conhecidos": "Adheplast S.A.",
+    "por_que_e_prospect": "Compra mais de 13 t de adesivo em um único embarque — possível distribuidor para BIQ (a confirmar se atende o calçado).",
+    "confianca": "média",
+    "fontes": [
+      "https://en.52wmb.com/supplier/8143514"
+    ],
+    "atualiza_existente": false
+  },
+  {
+    "empresa": "BURI CARAGUAY VICTOR EMILIO",
+    "nome_fantasia": "Calzado Kleiner",
+    "pais": "EQUADOR",
+    "cidade": "Quito",
+    "id_fiscal": null,
+    "site": null,
+    "contato": null,
+    "segmento": "calçado geral",
+    "produtos": "Fábrica de calçado (Calzado Kleiner); importa solados, palmilhas, não-tecido, malha, couro sintético/microfibra, adesivos",
+    "porte": null,
+    "ncms_provaveis": [
+      "6406.20",
+      "5603.14",
+      "6005.37",
+      "3921.13",
+      "3506.91"
+    ],
+    "evidencias": [
+      {
+        "descricao": "Solados, saltos e palmilhas (HS 6406.20.00.00, 40 transações)",
+        "ncm": "6406.20.00.00",
+        "origem": "Espanha",
+        "fornecedor": "Antonio Morón de Blas S.L.",
+        "periodo": "2024-2026",
+        "valor": null,
+        "unidade": null,
+        "fonte": "https://en.52wmb.com/buyer/66477103"
+      },
+      {
+        "descricao": "Não-tecido (HS 5603.14.00.00, 27 transações) e malha (HS 6005.37.00.00, 16 transações)",
+        "ncm": "5603.14.00.00",
+        "origem": null,
+        "fornecedor": null,
+        "periodo": "2024-2026",
+        "valor": null,
+        "unidade": null,
+        "fonte": "https://en.52wmb.com/buyer/66477103"
+      },
+      {
+        "descricao": "Solados (amostra), 4,8 kg",
+        "ncm": "6406.20.00.00",
+        "origem": "EUA/Espanha",
+        "fornecedor": null,
+        "periodo": "10/06/2026",
+        "valor": "8",
+        "unidade": null,
+        "fonte": "https://en.52wmb.com/buyer/66477103"
+      },
+      {
+        "descricao": "Adesivos",
+        "ncm": "3506.91",
+        "origem": "Espanha",
+        "fornecedor": "Colas y Adhesivos Obrador SAU",
+        "periodo": "histórico",
+        "valor": null,
+        "unidade": null,
+        "fonte": "https://en.52wmb.com/buyer/66477103"
+      }
+    ],
+    "fornecedores_conhecidos": "Antonio Morón de Blas (ES); Cauchos Ruiz Alejos (ES); Hawai Italia (IT); Vibram (VN); Colas y Adhesivos Obrador (ES); RTM Ind. e Com. de Solados (BR)",
+    "por_que_e_prospect": "Fabricante de Quito que compra solado, não-tecido, malha e microfibra no exterior — mix típico Yantai/Hiper Solados/BIQ.",
+    "confianca": "alta",
+    "fontes": [
+      "https://en.52wmb.com/buyer/66477103"
+    ],
+    "atualiza_existente": false
+  },
+  {
+    "empresa": "CALDAS CUJI JOSE RIVALDO",
+    "nome_fantasia": null,
+    "pais": "EQUADOR",
+    "cidade": null,
+    "id_fiscal": null,
+    "site": null,
+    "contato": null,
+    "segmento": "calçado geral",
+    "produtos": "Fabricante de calçado (pessoa física); importa solados, saltos, palmilhas e kits de cobertura",
+    "porte": null,
+    "ncms_provaveis": [
+      "6406.20",
+      "6406.90"
+    ],
+    "evidencias": [
+      {
+        "descricao": "Solados para fabricação de calçado, saltos, palmilhas (43 transações em 2024; 14.700 un., 6.018,71 kg)",
+        "ncm": "6406.20.00.00",
+        "origem": "Colômbia",
+        "fornecedor": "Grupo Industries Sarasty S.A.S.",
+        "periodo": "10/07/2024-19/07/2024",
+        "valor": "3573",
+        "unidade": null,
+        "fonte": "https://en.52wmb.com/buyer/147764749"
+      }
+    ],
+    "fornecedores_conhecidos": "Grupo Industries Sarasty S.A.S. (Colômbia)",
+    "por_que_e_prospect": "Compra solados regularmente da Colômbia — prospect para solados Hiper Solados e componentes Yantai (homônimo de CALDAS CUJI JESUS HONORIO, já na base).",
+    "confianca": "alta",
+    "fontes": [
+      "https://en.52wmb.com/buyer/147764749"
+    ],
+    "atualiza_existente": false
+  },
+  {
+    "empresa": "SIDERCON S.A.",
+    "nome_fantasia": null,
+    "pais": "ARGENTINA",
+    "cidade": "Buenos Aires (aduana)",
+    "id_fiscal": null,
+    "site": null,
+    "contato": null,
+    "segmento": "distribuidor de insumos",
+    "produtos": "Importador com 1.769 embarques; inclui solados/partes de calçado da China (atividade principal não confirmada)",
+    "porte": null,
+    "ncms_provaveis": [
+      "6406.20"
+    ],
+    "evidencias": [
+      {
+        "descricao": "Solados e saltos de borracha/plástico, 4.032 pares, 1.049 kg",
+        "ncm": "6406.20.00.110",
+        "origem": "China",
+        "fornecedor": null,
+        "periodo": "20/10/2025",
+        "valor": "10170.72 USD FOB",
+        "unidade": "pares",
+        "fonte": "https://www.importgenius.com/argentina/importers/sidercon-s-a"
+      }
+    ],
+    "fornecedores_conhecidos": null,
+    "por_que_e_prospect": "Importa solados chineses para a Argentina — possível comprador de solados Hiper Solados/componentes (atividade da empresa a confirmar).",
+    "confianca": "média",
+    "fontes": [
+      "https://www.importgenius.com/argentina/importers/sidercon-s-a"
+    ],
+    "atualiza_existente": false
+  }
+]
