@@ -1,0 +1,47 @@
+[
+ {
+  "data": "2026-09-07",
+  "importador": "TECNOCALZA S.A.",
+  "pais": "EQUADOR",
+  "exportador": "BISCA SRL",
+  "origem": "Itália",
+  "ncm": "6406.20",
+  "produto": "Suela para calzado",
+  "quantidade": 250,
+  "unidade": "unidades",
+  "valor": null,
+  "tipo_valor": "não informado",
+  "preco_unit_fonte": null,
+  "fonte": "https://www.importgenius.com/ecuador/importers/tecnocalza-s-a"
+ },
+ {
+  "data": "2026-09-07",
+  "importador": "TECNOCALZA S.A.",
+  "pais": "EQUADOR",
+  "exportador": "BISCA SRL",
+  "origem": "Itália",
+  "ncm": "6406.20",
+  "produto": "Suela para calzado",
+  "quantidade": 275,
+  "unidade": "unidades",
+  "valor": null,
+  "tipo_valor": "não informado",
+  "preco_unit_fonte": null,
+  "fonte": "https://www.importgenius.com/ecuador/importers/tecnocalza-s-a"
+ },
+ {
+  "data": "2026-04-24",
+  "importador": "TECNOCALZA S.A.",
+  "pais": "EQUADOR",
+  "exportador": "RTM INDUSTRIA E COMERCIO DE SOLADOS LTDA",
+  "origem": "Brasil",
+  "ncm": "6406.20",
+  "produto": "Suela para calzado",
+  "quantidade": 1000,
+  "unidade": "unidades",
+  "valor": null,
+  "tipo_valor": "não informado",
+  "preco_unit_fonte": null,
+  "fonte": "https://www.importgenius.com/ecuador/importers/tecnocalza-s-a"
+ }
+]

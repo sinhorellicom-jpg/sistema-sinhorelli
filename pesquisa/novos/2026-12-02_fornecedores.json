@@ -1,0 +1,156 @@
+[
+ {
+  "empresa": "TECNOCALZA",
+  "nome_fantasia": "Tecnocalza S.A.",
+  "pais": "EQUADOR",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "calçado geral",
+  "produtos": "Calçado; importa solados prontos (Itália e Brasil) e, no passado, couro do Brasil",
+  "porte": null,
+  "ncms_provaveis": [
+   "6406.20",
+   "4107",
+   "3506.91",
+   "5603.14"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Suela para calzado (380 un.) - registro de importação Ecuador; HS 6406200000 'Suelas y tacones de caucho o plástico'",
+    "ncm": "6406.20.00.00",
+    "origem": "Itália",
+    "fornecedor": "BISCA SRL",
+    "periodo": "07/09/2026",
+    "valor": "FOB US$ 2.127,14 / CIF US$ 2.212,39",
+    "unidade": "380 unidades",
+    "fonte": "https://www.importgenius.com/ecuador/importers/tecnocalza-s-a"
+   },
+   {
+    "descricao": "Suela para calzado (mesmo fornecedor: 250 un. e 275 un. em 07/09/2026; 408 kg brutos em 02/09/2026)",
+    "ncm": "6406.20.00.00",
+    "origem": "Itália",
+    "fornecedor": "BISCA SRL",
+    "periodo": "02/09/2026 e 07/09/2026",
+    "valor": null,
+    "unidade": "250 un.; 275 un.; 408 kg",
+    "fonte": "https://www.importgenius.com/ecuador/importers/tecnocalza-s-a"
+   },
+   {
+    "descricao": "Suela para calzado",
+    "ncm": "6406.20",
+    "origem": "Brasil",
+    "fornecedor": "RTM Industria e Comercio de Solados Ltda",
+    "periodo": "24/04/2026",
+    "valor": null,
+    "unidade": "1.000 unidades",
+    "fonte": "https://www.importgenius.com/ecuador/importers/tecnocalza-s-a"
+   },
+   {
+    "descricao": "Fornecedor listado entre os principais (produto não exibido; provável solado/componente)",
+    "ncm": "não exibido",
+    "origem": "Brasil",
+    "fornecedor": "HENRICH & CIA LTDA",
+    "periodo": "último embarque 17/03/2026 (também 'HENRICH E CIA LTDA' até 19/10/2022)",
+    "valor": null,
+    "unidade": null,
+    "fonte": "https://www.importgenius.com/ecuador/importers/tecnocalza-s-a"
+   },
+   {
+    "descricao": "Fornecedor listado entre os principais (produto não exibido)",
+    "ncm": "não exibido",
+    "origem": "Itália",
+    "fornecedor": "TORRESI PLASTICHE S.R.L.",
+    "periodo": "último embarque 16/03/2020",
+    "valor": null,
+    "unidade": "261.249 kg acumulados",
+    "fonte": "https://www.importgenius.com/ecuador/importers/tecnocalza-s-a"
+   }
+  ],
+  "fornecedores_conhecidos": "BISCA SRL (Itália, solados 2026); RTM Indústria e Comércio de Solados (Brasil, 2026); Henrich & Cia (Brasil, 2026); Torresi Plastiche (Itália, até 2020)",
+  "por_que_e_prospect": "Importa solados prontos (6406.20) da Itália e do Brasil em 2026 — espaço para Hiper Solados e para sistema PU/moldes.",
+  "confianca": "alta",
+  "fontes": [
+   "https://www.importgenius.com/ecuador/importers/tecnocalza-s-a"
+  ],
+  "atualiza_existente": true
+ },
+ {
+  "empresa": "CURTIEMBRE RENACIENTE S.A.",
+  "nome_fantasia": "Renaciente",
+  "pais": "EQUADOR",
+  "cidade": "Cuenca (Azuay)",
+  "id_fiscal": null,
+  "site": "http://www.renaciente.com",
+  "contato": null,
+  "segmento": "curtume",
+  "produtos": "Couro para estofados e automotivo, revestimentos e sofás de couro; importou couro da Colômbia e químicos da Itália",
+  "porte": "médio",
+  "ncms_provaveis": [
+   "4104.11",
+   "4104.19",
+   "4104.41",
+   "4107"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Pieles, cueros y suelas (couro)",
+    "ncm": "41",
+    "origem": "Colômbia",
+    "fornecedor": "CURTIDOS DE COLOMBIA GROUP SAS",
+    "periodo": "22/10/2015",
+    "valor": null,
+    "unidade": "24.260 kg",
+    "fonte": "https://www.importgenius.com/ecuador/importers/curtiembre-renaciente-s-a-ecuador"
+   },
+   {
+    "descricao": "Pieles, cueros y suelas (couro)",
+    "ncm": "41",
+    "origem": "Colômbia",
+    "fornecedor": "INTERPELLI S.A.S",
+    "periodo": "16/07/2015",
+    "valor": null,
+    "unidade": "17.251 kg",
+    "fonte": "https://www.importgenius.com/ecuador/importers/curtiembre-renaciente-s-a-ecuador"
+   },
+   {
+    "descricao": "Productos colorantes / químicos industriais para curtume",
+    "ncm": "32/38",
+    "origem": "Itália",
+    "fornecedor": "SOMMER SPA",
+    "periodo": "2015-28/03/2016",
+    "valor": null,
+    "unidade": "177.611 kg acumulados (6.700 kg em 28/03/2016)",
+    "fonte": "https://www.importgenius.com/ecuador/importers/curtiembre-renaciente-s-a-ecuador"
+   },
+   {
+    "descricao": "Productos químicos industriales",
+    "ncm": "38",
+    "origem": "Panamá",
+    "fornecedor": "VL IMPORT-EXPORT S.A.",
+    "periodo": "02/04/2015",
+    "valor": null,
+    "unidade": "64.788 kg acumulados",
+    "fonte": "https://www.importgenius.com/ecuador/importers/curtiembre-renaciente-s-a-ecuador"
+   },
+   {
+    "descricao": "Fornecedores de químicos/corantes (produto não exibido)",
+    "ncm": "32/38",
+    "origem": null,
+    "fornecedor": "GERAN C.A.; DYSTAR L.P.; CODYECO SPA",
+    "periodo": "2009-2011",
+    "valor": null,
+    "unidade": "Geran 192.000 kg; Dystar 42.617 kg; Codyeco 3.028 kg",
+    "fonte": "https://www.importgenius.com/ecuador/importers/curtiembre-renaciente-s-a-ecuador"
+   }
+  ],
+  "fornecedores_conhecidos": "Curtidos de Colombia Group SAS e Interpelli SAS (Colômbia, couro 2015); Sommer SpA (Itália, químicos até 2016); VL Import-Export (Panamá); Geran C.A.; Dystar L.P.; Codyeco",
+  "por_que_e_prospect": "Já comprou couro semiprocessado de curtumes colombianos — pode substituir por wet blue/crust JBS; registros são antigos (2009-2016).",
+  "confianca": "baixa",
+  "fontes": [
+   "https://www.importgenius.com/ecuador/importers/curtiembre-renaciente-s-a-ecuador"
+  ],
+  "atualiza_existente": true
+ }
+]
