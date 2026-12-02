@@ -11731,7 +11731,7 @@ function renderClienteDetalhe(){
     + clientes.map(c=>`<option value="${c.replace(/"/g,'&quot;')}" ${c===cliDet?'selected':''}>${c}</option>`).join('');
 
   const lista = cliDet ? universo.filter(p=>String(p.cliente||'').trim() === cliDet) : universo;
-  if(!lista.length){ el.innerHTML = '<div class="an-panel-sub">Nenhum processo com esse filtro.</div>'; const ce0 = document.getElementById('cliClasseConteudo'); if(ce0) ce0.innerHTML = ''; return; }
+  if(!lista.length){ el.innerHTML = '<div class="an-panel-sub">Nenhum processo com esse filtro.</div>'; try{ renderQtdClasse(universo); }catch(e){} return; }
 
   const porAno = {};
   lista.forEach(p=>{
@@ -11805,28 +11805,55 @@ function renderClienteDetalhe(){
     </table>
 
 `;
-  const classeHtml = `
-    <div class="an-panel-title">📦 Quantidade por classe <span class="an-panel-sub">${cliDet? 'cliente <b>'+cliDet+'</b>' : 'todos os clientes'} · muda junto com o cliente escolhido em “Variação por cliente”</span>
-      ${topMat? `<span class="an-panel-sub">mais comprado em ${anoAnt}+${anoAtual}: <b>${topMat.n}</b> (${fmtInt(topMat.q)} un.)</span>` : ''}</div>
-    ${nomesMat.length ? `
-      <table class="mat-table" style="width:100%;">
-        <thead><tr><th style="text-align:left;">Classe</th>
-          ${anos.map(a=>`<th class="num">${a}</th>`).join('')}<th class="num">Total</th></tr></thead>
-        <tbody>
-          ${nomesMat.map(nome=>{
-            const total = anos.reduce((s,a)=>s+(mats[nome][a]||0),0);
-            return `<tr>
-              <td style="text-align:left;font-weight:600;">${nome}</td>
-              ${anos.map(a=>`<td class="num" style="${(a===anoAtual||a===anoAnt)?'':'opacity:.65;'}">${mats[nome][a]? fmtInt(mats[nome][a]) : '—'}</td>`).join('')}
-              <td class="num mt-calc">${fmtInt(total)}</td></tr>`;
-          }).join('')}
-        </tbody>
-      </table>`
-      : '<div class="an-panel-sub">Esse cliente ainda não tem materiais (com classe) lançados na tabela “Materiais do pedido”.</div>'}
-`;
-  const ce = document.getElementById('cliClasseConteudo'); if(ce) ce.innerHTML = classeHtml;
+  try{ renderQtdClasse(universo); }catch(e){ console.warn('qtd classe', e); }
 }
 
+
+// ===== 📦 Quantidade por classe — com filtros próprios (cliente, fornecedor, país, ano, classe) =====
+let qcF = { cliente:'', fornecedor:'', pais:'', ano:'', classe:'' };
+function renderQtdClasse(universo){
+  const ce = document.getElementById('cliClasseConteudo'); if(!ce) return;
+  universo = universo || anUniverso().filter(p=>(p.status!=='CANCELADO' && p.status!=='AMOSTRA') && String(p.cliente||'').trim() !== '');
+  const esc = t => String(t==null?'':t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
+  const up = t => String(t||'').trim().toUpperCase();
+  const opts = campo => [...new Set(universo.map(p=>up(p[campo])).filter(Boolean))].sort();
+  const base = universo.filter(p=>(!qcF.cliente || up(p.cliente)===qcF.cliente) && (!qcF.fornecedor || up(p.fornecedor)===qcF.fornecedor) && (!qcF.pais || up(p.pais)===qcF.pais));
+  const anosTodos = [...new Set(base.map(yearOf))].filter(a=>/^\d{4}$/.test(a)).sort();
+  const anos = qcF.ano ? [qcF.ano] : anosTodos;
+  const busca = up(qcF.classe);
+  const mats = {}, usd = {};
+  base.forEach(p=>{ const ano = yearOf(p); if(anos.indexOf(ano)<0) return;
+    (p.materiais||[]).forEach(m=>{ const nome = matChave(m); if(busca && up(nome).indexOf(busca)<0) return;
+      (mats[nome] = mats[nome]||{})[ano] = (mats[nome][ano]||0) + (+m.quantidade||0);
+      usd[nome] = (usd[nome]||0) + (typeof matTotalVenda==='function' ? matTotalVenda(m) : 0); }); });
+  const nomes = Object.keys(mats).sort((a,b)=>anos.reduce((s,y)=>s+(mats[b][y]||0),0) - anos.reduce((s,y)=>s+(mats[a][y]||0),0));
+  const tot = n => anos.reduce((s,y)=>s+(mats[n][y]||0),0);
+  const sel = (id, rot, lista, atual) => `<div class="af-field"><label>${rot}</label><select id="${id}"><option value="">Todos</option>${lista.map(v=>`<option value="${esc(v)}" ${v===atual?'selected':''}>${esc(v)}</option>`).join('')}</select></div>`;
+  const temFiltro = qcF.cliente || qcF.fornecedor || qcF.pais || qcF.ano || qcF.classe;
+  ce.innerHTML = `
+    <div class="an-panel-title">📦 Quantidade por classe <span class="an-panel-sub">quantidade lançada nos materiais dos processos · ${base.length} processo(s)</span></div>
+    <div class="an-filters" style="display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end;margin:6px 0 10px;">
+      ${sel('qcCliente','Cliente', opts('cliente'), qcF.cliente)}
+      ${sel('qcFornecedor','Fornecedor', opts('fornecedor'), qcF.fornecedor)}
+      ${sel('qcPais','País', opts('pais'), qcF.pais)}
+      ${sel('qcAno','Ano', anosTodos.slice().reverse(), qcF.ano)}
+      <div class="af-field"><label>Classe</label><input id="qcClasse" placeholder="ex.: TR2, FORRO, BIQUEIRA" value="${esc(qcF.classe)}" style="min-width:200px;"></div>
+      ${temFiltro?'<button class="btn btn-outline btn-sm" id="qcLimpar">Limpar filtros</button>':''}
+    </div>
+    ${nomes.length ? `
+      <div class="an-panel-sub" style="margin-bottom:6px;">Mais comprado: <b>${esc(nomes[0])}</b> (${fmtInt(tot(nomes[0]))} un.) · ${nomes.length} classe(s)</div>
+      <table class="mat-table" style="width:100%;">
+        <thead><tr><th style="text-align:left;">Classe</th>${anos.map(a=>`<th class="num">${a}</th>`).join('')}${anos.length>1?'<th class="num">Total</th>':''}<th class="num">Valor de venda (US$)</th></tr></thead>
+        <tbody>${nomes.map(n=>`<tr><td style="text-align:left;font-weight:600;">${esc(n)}</td>${anos.map(a=>`<td class="num">${mats[n][a]?fmtInt(mats[n][a]):'—'}</td>`).join('')}${anos.length>1?`<td class="num mt-calc">${fmtInt(tot(n))}</td>`:''}<td class="num">${usd[n]?fmt(usd[n]):'—'}</td></tr>`).join('')}
+          <tr style="border-top:2px solid rgba(255,255,255,.15);font-weight:700;"><td style="text-align:left;">Total</td>${anos.map(a=>`<td class="num">${fmtInt(nomes.reduce((s,n)=>s+(mats[n][a]||0),0))}</td>`).join('')}${anos.length>1?`<td class="num">${fmtInt(nomes.reduce((s,n)=>s+tot(n),0))}</td>`:''}<td class="num">${fmt(nomes.reduce((s,n)=>s+(usd[n]||0),0))}</td></tr>
+        </tbody></table>`
+      : '<div class="an-panel-sub">Nenhum material (com classe) lançado com esses filtros.</div>'}`;
+  const map = { qcCliente:'cliente', qcFornecedor:'fornecedor', qcPais:'pais', qcAno:'ano' };
+  Object.keys(map).forEach(id=>{ const e = document.getElementById(id); if(e) e.onchange = ()=>{ qcF[map[id]] = e.value; renderQtdClasse(); }; });
+  const ic = document.getElementById('qcClasse');
+  if(ic){ let t = null; ic.oninput = ()=>{ clearTimeout(t); t = setTimeout(()=>{ qcF.classe = ic.value; renderQtdClasse(); const n = document.getElementById('qcClasse'); if(n){ n.focus(); n.setSelectionRange(n.value.length, n.value.length); } }, 300); }; }
+  const lp = document.getElementById('qcLimpar'); if(lp) lp.onclick = ()=>{ qcF = { cliente:'', fornecedor:'', pais:'', ano:'', classe:'' }; renderQtdClasse(); };
+}
 // produto de um processo: materiais lançados (classe/nome) ou, sem eles, o campo "Material" limpo ("2 FCL TR2" → "TR2")
 function produtosDoProcesso(p){
   const mats = (p.materiais||[]).filter(m=> m && matTotalVenda(m)>0);
