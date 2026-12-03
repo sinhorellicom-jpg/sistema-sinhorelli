@@ -1,0 +1,78 @@
+[
+ {
+  "empresa": "CURTIDURIA TUNGURAHUA S.A.",
+  "nome_fantasia": "Curtiduría Tungurahua",
+  "pais": "EQUADOR",
+  "cidade": "Ambato",
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "curtume",
+  "produtos": "Couro bovino curtido/acabado a partir de wet blue importado",
+  "porte": "grande",
+  "ncms_provaveis": [
+   "4104.11",
+   "4104.41",
+   "4107"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Fornecedor de químicos de curtume (Trumpler Española S.A.); último embarque 23/07/2026; peso bruto acumulado 4.605.654 kg",
+    "ncm": "não informado",
+    "origem": "Espanha",
+    "fornecedor": "Trumpler Espanola S.A.",
+    "periodo": "23/07/2026",
+    "valor": null,
+    "unidade": "kg",
+    "fonte": "https://www.importgenius.com/ecuador/importers/curtiduria-tungurahua-s-a"
+   },
+   {
+    "descricao": "Fornecedor de químicos de curtume (Cromogenia-Units, S.A.); último embarque 26/07/2026; peso bruto acumulado 7.512.008 kg",
+    "ncm": "não informado",
+    "origem": "Espanha",
+    "fornecedor": "Cromogenia-Units, S.A",
+    "periodo": "26/07/2026",
+    "valor": null,
+    "unidade": "kg",
+    "fonte": "https://www.importgenius.com/ecuador/importers/curtiduria-tungurahua-s-a"
+   },
+   {
+    "descricao": "Fornecedor Union Specialties Inc. (insumos de acabamento); último embarque 19/09/2026; peso bruto acumulado 2.970.495 kg",
+    "ncm": "não informado",
+    "origem": "EUA",
+    "fornecedor": "Union Specialties Inc.",
+    "periodo": "19/09/2026",
+    "valor": null,
+    "unidade": "kg",
+    "fonte": "https://www.importgenius.com/ecuador/importers/curtiduria-tungurahua-s-a"
+   },
+   {
+    "descricao": "Fornecedor Mosconi S.P.A. (máquinas para curtume); último embarque 29/04/2026; 34.347 kg",
+    "ncm": "não informado",
+    "origem": "Itália",
+    "fornecedor": "Mosconi S.P.A.",
+    "periodo": "29/04/2026",
+    "valor": null,
+    "unidade": "kg",
+    "fonte": "https://www.importgenius.com/ecuador/importers/curtiduria-tungurahua-s-a"
+   },
+   {
+    "descricao": "Transportador Transmatic Tr 1 (máquina), 1 unidade",
+    "ncm": "não informado",
+    "origem": "Brasil",
+    "fornecedor": "BKS Industria e Comercio de Maquinas Ltda",
+    "periodo": "24/09/2026",
+    "valor": null,
+    "unidade": "unidade",
+    "fonte": "https://www.importgenius.com/ecuador/importers/curtiduria-tungurahua-s-a"
+   }
+  ],
+  "fornecedores_conhecidos": "JBS S.A. (Brasil) e JBS Leather Argentina (couro — nossos); Trumpler Española e Cromogenia-Units (Espanha, químicos); Union Specialties (EUA); Mosconi (Itália, máquinas); BKS (Brasil, máquinas). ImportGenius indica 10 fornecedores no total (5 visíveis) e 14.122 embarques 2008–2026; nenhum curtume concorrente de JBS visível na amostra gratuita.",
+  "por_que_e_prospect": "Cliente nosso: compra wet blue quase só da JBS; os demais fornecedores visíveis são de químicos e máquinas, sem concorrente de couro aparente.",
+  "confianca": "alta",
+  "fontes": [
+   "https://www.importgenius.com/ecuador/importers/curtiduria-tungurahua-s-a"
+  ],
+  "atualiza_existente": true
+ }
+]

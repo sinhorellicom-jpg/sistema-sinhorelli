@@ -1,0 +1,292 @@
+[
+ {
+  "empresa": "REAL COUROS LTDA",
+  "nome_fantasia": "Real Couros",
+  "pais": "BRASIL",
+  "cidade": "Portão/RS",
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "curtume",
+  "produtos": "Trader de couro bovino curtido (raspa/flor, full substance) certificado LWG (Approved, desde 2018)",
+  "porte": null,
+  "ncms_provaveis": [
+   "4104.11",
+   "4104.19"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Couro bovino curtido (wet blue) importado do Paraguai, 27.887 kg",
+    "ncm": "4104.11.24",
+    "origem": "Paraguai",
+    "fornecedor": "FRIGOMERC S.A. (Paraguai)",
+    "periodo": "11/2025",
+    "valor": "22.272,06 (moeda não informada na fonte (52wmb 'Amount'))",
+    "unidade": "kg",
+    "fonte": "https://en.52wmb.com/supplier/34768649"
+   },
+   {
+    "descricao": "Couro bovino curtido (wet blue) importado do Paraguai, 26.356 kg",
+    "ncm": "4104.11.24",
+    "origem": "Paraguai",
+    "fornecedor": "FRIGOMERC S.A. (Paraguai)",
+    "periodo": "11/2025",
+    "valor": "16.315,92 (moeda não informada na fonte (52wmb 'Amount'))",
+    "unidade": "kg",
+    "fonte": "https://en.52wmb.com/supplier/34768649"
+   },
+   {
+    "descricao": "Couro bovino curtido (wet blue) importado do Paraguai, 28.609 kg",
+    "ncm": "4104.11.24",
+    "origem": "Paraguai",
+    "fornecedor": "FRIGOMERC S.A. (Paraguai)",
+    "periodo": "10/2025",
+    "valor": "27.052,35 (moeda não informada na fonte (52wmb 'Amount'))",
+    "unidade": "kg",
+    "fonte": "https://en.52wmb.com/supplier/34768649"
+   },
+   {
+    "descricao": "Couro bovino curtido (wet blue) importado do Paraguai, 25.278 kg",
+    "ncm": "4104.11.24",
+    "origem": "Paraguai",
+    "fornecedor": "FRIGOMERC S.A. (Paraguai)",
+    "periodo": "10/2025",
+    "valor": "17.857,85 (moeda não informada na fonte (52wmb 'Amount'))",
+    "unidade": "kg",
+    "fonte": "https://en.52wmb.com/supplier/34768649"
+   },
+   {
+    "descricao": "Couro bovino curtido (wet blue) importado do Paraguai, 24.509 kg",
+    "ncm": "4104.11.24",
+    "origem": "Paraguai",
+    "fornecedor": "FRIGOMERC S.A. (Paraguai)",
+    "periodo": "07/2025",
+    "valor": "16.383,15 (moeda não informada na fonte (52wmb 'Amount'))",
+    "unidade": "kg",
+    "fonte": "https://en.52wmb.com/supplier/34768649"
+   },
+   {
+    "descricao": "Certificação LWG como trader de couro bovino curtido (flor, raspa, full substance), Rua Ipiranga 57, Portão-RS; certificado desde 12/04/2018, válido até 01/04/2027",
+    "ncm": "4104",
+    "origem": "Brasil",
+    "fornecedor": null,
+    "periodo": "2018-2027",
+    "valor": null,
+    "unidade": null,
+    "fonte": "https://leatherworkinggroup.com/get-involved/our-community/certified-suppliers/real-couros-ltda-rea002"
+   }
+  ],
+  "fornecedores_conhecidos": "FRIGOMERC S.A. (Paraguai) – wet blue 4104.11.24, ~5 cargas de 24–29 t entre 07 e 11/2025",
+  "por_que_e_prospect": "Importa wet blue do Paraguai com regularidade (cargas completas mensais em 2025) — comprador direto para o wet blue da JBS Argentina/Brasil/Uruguai.",
+  "confianca": "alta",
+  "fontes": [
+   "https://en.52wmb.com/supplier/34768649",
+   "https://leatherworkinggroup.com/get-involved/our-community/certified-suppliers/real-couros-ltda-rea002"
+  ],
+  "atualiza_existente": false
+ },
+ {
+  "empresa": "MARCA COMERCIO DE COUROS LTDA",
+  "nome_fantasia": "Marca Comércio de Couros (LWG: Marca Comercio de Couros EIRELI)",
+  "pais": "BRASIL",
+  "cidade": "Estância Velha/RS",
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "curtume",
+  "produtos": "Trader de couro bovino curtido (full substance) certificado LWG (Approved, desde 05/2023)",
+  "porte": null,
+  "ncms_provaveis": [
+   "4104.11"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Couro bovino curtido (wet blue) importado do Paraguai, 26.432 kg",
+    "ncm": "4104.11.24",
+    "origem": "Paraguai",
+    "fornecedor": "FRIGOMERC S.A. (Paraguai)",
+    "periodo": "07/2025",
+    "valor": "18.114,25 (moeda não informada na fonte (52wmb 'Amount'))",
+    "unidade": "kg",
+    "fonte": "https://en.52wmb.com/supplier/34768649"
+   },
+   {
+    "descricao": "Couro bovino curtido (wet blue) importado do Paraguai, 26.432 kg (registro com mesmo peso/valor do anterior, possível duplicata na fonte)",
+    "ncm": "4104.11.14",
+    "origem": "Paraguai",
+    "fornecedor": "FRIGOMERC S.A. (Paraguai)",
+    "periodo": "07/2025",
+    "valor": "18.114,25 (moeda não informada na fonte (52wmb 'Amount'))",
+    "unidade": "kg",
+    "fonte": "https://en.52wmb.com/supplier/34768649"
+   },
+   {
+    "descricao": "Certificação LWG (Leather Trader Standard), couro bovino curtido full substance; Rua do Tanino 90, Bairro das Rosas, Estância Velha; certificado desde 19/05/2023, válido até 19/05/2027",
+    "ncm": "4104",
+    "origem": "Brasil",
+    "fornecedor": null,
+    "periodo": "2023-2027",
+    "valor": null,
+    "unidade": null,
+    "fonte": "https://www.leatherworkinggroup.com/get-involved/our-community/certified-suppliers/marca-comercio-de-couros-eireli/"
+   }
+  ],
+  "fornecedores_conhecidos": "FRIGOMERC S.A. (Paraguai) – wet blue 4104.11.24/4104.11.14, 07/2025",
+  "por_que_e_prospect": "Trader de couro no Vale dos Sinos que importa wet blue do Paraguai — alvo para wet blue/crust JBS.",
+  "confianca": "alta",
+  "fontes": [
+   "https://en.52wmb.com/supplier/34768649",
+   "https://www.leatherworkinggroup.com/get-involved/our-community/certified-suppliers/marca-comercio-de-couros-eireli/"
+  ],
+  "atualiza_existente": false
+ },
+ {
+  "empresa": "LUIZ FUGA S.A. INDUSTRIA DE COURO",
+  "nome_fantasia": "Luiz Fuga",
+  "pais": "BRASIL",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "curtume",
+  "produtos": "Curtume (couro bovino)",
+  "porte": null,
+  "ncms_provaveis": [
+   "4104.11"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Couro bovino curtido (wet blue) importado do Paraguai, 28.371 kg (registro como 'luiz fuga industria de couro ltd.')",
+    "ncm": "4104.11.14",
+    "origem": "Paraguai",
+    "fornecedor": "FRIGOMERC S.A. (Paraguai)",
+    "periodo": "11/2025",
+    "valor": "32.008,34 (moeda não informada na fonte (52wmb 'Amount'))",
+    "unidade": "kg",
+    "fonte": "https://en.52wmb.com/supplier/34768649"
+   }
+  ],
+  "fornecedores_conhecidos": "FRIGOMERC S.A. (Paraguai) – wet blue 4104.11.14, 11/2025",
+  "por_que_e_prospect": "Evidência nova: compra wet blue paraguaio em 2025 (carga completa), concorrente direto do wet blue JBS.",
+  "confianca": "alta",
+  "fontes": [
+   "https://en.52wmb.com/supplier/34768649"
+  ],
+  "atualiza_existente": true
+ },
+ {
+  "empresa": "ALPHA INDUSTRIA E COMERCIO LTDA",
+  "nome_fantasia": "Alpha Indústria & Comércio de Couros",
+  "pais": "BRASIL",
+  "cidade": null,
+  "id_fiscal": null,
+  "site": null,
+  "contato": null,
+  "segmento": "curtume",
+  "produtos": "Curtume: importa couro cru, wet blue e máquinas de curtume",
+  "porte": null,
+  "ncms_provaveis": [
+   "4104.11",
+   "4104.19"
+  ],
+  "evidencias": [
+   {
+    "descricao": "Couro bovino curtido (wet blue), 73.243 kg",
+    "ncm": "4104.11.14",
+    "origem": "Hong Kong",
+    "fornecedor": "NAM MEI LEATHER LTD. (Hong Kong)",
+    "periodo": "10/2025",
+    "valor": "38.077,18 (moeda não informada na fonte (52wmb 'Amount'))",
+    "unidade": "kg",
+    "fonte": "https://en.52wmb.com/buyer/86367395"
+   },
+   {
+    "descricao": "Couro bovino curtido (wet blue), 25.329 kg",
+    "ncm": "4104.11.14",
+    "origem": "Paraguai",
+    "fornecedor": "FRIGOMERC S.A. (Paraguai)",
+    "periodo": "10/2025",
+    "valor": "12.562,51 (moeda não informada na fonte (52wmb 'Amount'))",
+    "unidade": "kg",
+    "fonte": "https://en.52wmb.com/buyer/86367395"
+   },
+   {
+    "descricao": "Couro bovino curtido (wet blue), 26.035 kg",
+    "ncm": "4104.11.14",
+    "origem": "Paraguai",
+    "fornecedor": "FRIGOMERC S.A. (Paraguai)",
+    "periodo": "10/2025",
+    "valor": "13.337,88 (moeda não informada na fonte (52wmb 'Amount'))",
+    "unidade": "kg",
+    "fonte": "https://en.52wmb.com/buyer/86367395"
+   },
+   {
+    "descricao": "Couro bovino curtido (wet blue), 26.088 kg",
+    "ncm": "4104.11.24",
+    "origem": "Uruguai",
+    "fornecedor": "CURTIEMBRE PARIS S.A. (Uruguai)",
+    "periodo": "10/2025",
+    "valor": "46.901,44 (moeda não informada na fonte (52wmb 'Amount'))",
+    "unidade": "kg",
+    "fonte": "https://en.52wmb.com/buyer/86367395"
+   },
+   {
+    "descricao": "Couro bovino curtido (wet blue), 25.865 kg",
+    "ncm": "4104.11.24",
+    "origem": "Uruguai",
+    "fornecedor": "CURTIEMBRE PARIS S.A. (Uruguai)",
+    "periodo": "10/2025",
+    "valor": "45.832,03 (moeda não informada na fonte (52wmb 'Amount'))",
+    "unidade": "kg",
+    "fonte": "https://en.52wmb.com/buyer/86367395"
+   },
+   {
+    "descricao": "Couro bovino curtido (wet blue), 26.580 kg",
+    "ncm": "4104.11.24",
+    "origem": "Uruguai",
+    "fornecedor": "CURTIEMBRE PARIS S.A. (Uruguai)",
+    "periodo": "09/2025",
+    "valor": "50.451,69 (moeda não informada na fonte (52wmb 'Amount'))",
+    "unidade": "kg",
+    "fonte": "https://en.52wmb.com/buyer/86367395"
+   },
+   {
+    "descricao": "Couro bovino curtido (raspa wet blue), 27.953 kg",
+    "ncm": "4104.19.40",
+    "origem": "Paraguai",
+    "fornecedor": "PARPELLI INDUSTRIAL S.A. (Paraguai)",
+    "periodo": "09/2025",
+    "valor": "26.191,95 (moeda não informada na fonte (52wmb 'Amount'))",
+    "unidade": "kg",
+    "fonte": "https://en.52wmb.com/buyer/86367395"
+   },
+   {
+    "descricao": "Couro bovino cru (salgado), 26.490 kg",
+    "ncm": "4101.50.10",
+    "origem": "Argentina",
+    "fornecedor": "HDV LEATHER SRL (Argentina)",
+    "periodo": "10/2025",
+    "valor": "17.575 (moeda não informada na fonte (52wmb 'Amount'))",
+    "unidade": "kg",
+    "fonte": "https://en.52wmb.com/buyer/86367395"
+   },
+   {
+    "descricao": "Couro bovino cru, 27.000 kg",
+    "ncm": "4101.50.10",
+    "origem": "Uruguai",
+    "fornecedor": "ACUNA JAVIER NELLY SOLANGE (Uruguai)",
+    "periodo": "11/2025",
+    "valor": "13.000 (moeda não informada na fonte (52wmb 'Amount'))",
+    "unidade": "kg",
+    "fonte": "https://en.52wmb.com/buyer/86367395"
+   }
+  ],
+  "fornecedores_conhecidos": "Curtiembre Paris S.A. (Uruguai), Frigomerc S.A. (Paraguai), Parpelli Industrial S.A. (Paraguai), Nam Mei Leather Ltd. (Hong Kong), HDV Leather SRL (Argentina), Arleather S.r.l. (Argentina), Bauce Tri Ma S.r.l. (Itália, máquinas)",
+  "por_que_e_prospect": "Evidência nova 09–11/2025: compra wet blue flor e raspa de vários curtumes do Mercosul (Uruguai/Paraguai) e Hong Kong — comprador ativo para o wet blue JBS AR/UY.",
+  "confianca": "alta",
+  "fontes": [
+   "https://en.52wmb.com/buyer/86367395"
+  ],
+  "atualiza_existente": true
+ }
+]
